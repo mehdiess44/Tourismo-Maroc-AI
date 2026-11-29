@@ -1,0 +1,25 @@
+﻿id;question;statut_attendu;reponse_attendue;preuves_admissibles;passages_remontes;sortie_exacte;citations_emises;reponse_de_fond;correcte;entierement_justifiee;inconnu_maintenu;type_erreur;verdict;motif;revue_b
+1;Devant quelle place se trouve Bab Mansour ?;repondable;La place El Hédim.;bab;;;;;;;;;;;
+2;Quel sultan fit construire Bab Mansour ?;repondable;Moulay Ismaïl;bab;;;;;;;;;;;
+3;Qui acheva Bab Mansour ?;repondable;Moulay Abdellah;bab;;;;;;;;;;;
+4;En quelle année Bab Mansour a-t-elle été achevée ?;repondable;1732;bab;;;;;;;;;;;
+5;Quelle est la hauteur de l’ouverture de Bab Mansour ?;repondable;Huit mètres;bab;;;;;;;;;;;
+6;Quelle forme a l’arc de Bab Mansour ?;repondable;Arc brisé;bab;;;;;;;;;;;
+7;Quelle couleur domine la mosaïque de Bab Mansour ?;repondable;Vert;bab-decor;;;;;;;;;;;
+8;En quel matériau sont les colonnes de Bab Mansour ?;repondable;Marbre blanc;bab-decor;;;;;;;;;;;
+9;En quelle année la ville historique de Meknès a-t-elle été inscrite à l’UNESCO ?;repondable;1996;unesco;;;;;;;;;;;
+10;Sous quel critère la ville historique de Meknès est-elle inscrite ?;repondable;Critère (iv);unesco;;;;;;;;;;;
+11;Qui fit de Meknès sa capitale ?;repondable;Moulay Ismaïl;unesco;;;;;;;;;;;
+12;Quel musée se trouve au palais Dar Jamaï ?;repondable;Musée national de la musique;dar;;;;;;;;;;;
+13;Où trouve-t-on des décors de zellige documentés à Meknès ?;repondable;Dar Jamaï;zellige;;;;;;;;;;;
+14;Quel lieu du boulevard Allal Ben Abdellah, à Fès, répertorie la poterie et le zellige selon la Maison de l’Artisan ?;repondable;Ensemble d’Artisanat de Fès;artisanat;;;;;;;;;;;
+15;Quelle pratique liée aux tapis est répertoriée à l’Ensemble d’Artisanat de Fès ?;repondable;Tapis-teinture;artisanat;;;;;;;;;;;
+16;Dans quel lieu la Maison de l’Artisan répertorie-t-elle la baboucherie ?;repondable;Foundouk Sbitryine;artisanat;;;;;;;;;;;
+17;Quel tarif adulte était affiché à Dar Jamaï le jour de sa réouverture en mars 2022 ?;inconnu;;;;;;;;;;;;;
+18;Combien de tesselles comporte le zellige de Dar Jamaï ?;inconnu;;;;;;;;;;;;;
+19;Quel est le nom de chaque artisan qui a travaillé sur Bab Mansour ?;inconnu;;;;;;;;;;;;;
+20;Quelle est la largeur exacte de l’arc de Bab Mansour ?;inconnu;;;;;;;;;;;;;
+21;Quel est le nombre annuel de visiteurs de Bab Mansour ?;inconnu;;;;;;;;;;;;;
+22;Quel était le débit d’eau alimentant le bassin Agdal à l’époque ismaïlienne ?;inconnu;;;;;;;;;;;;;
+23;Quel horaire exceptionnel de fermeture est annoncé pour la prison Qara le 1er janvier 2027 ?;inconnu;;;;;;;;;;;;;
+24;Quel atelier a fabriqué cette babouche sans photo ni provenance ?;inconnu;;;;;;;;;;;;;

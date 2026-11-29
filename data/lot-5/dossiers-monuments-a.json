@@ -1,0 +1,813 @@
+[
+  {
+    "id": "bab-mansour",
+    "name": "Bab Mansour",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Bab Mansour Laalej",
+        "passage_id": "bab"
+      },
+      {
+        "text": "Bab el-Mansour",
+        "passage_id": "bab",
+        "notes": "Variante de recherche. Vérifier la graphie ou le périmètre du nom pendant la revue."
+      }
+    ],
+    "aliases_to_check": [],
+    "facts": [
+      {
+        "id": "bab-mansour-1",
+        "text": "La porte de Bab Mansour se trouve devant la place El Hédim.",
+        "passage_id": "bab",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-mansour-2",
+        "text": "Le Conseil préfectoral attribue la construction à Moulay Ismaïl.",
+        "passage_id": "bab",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-mansour-3",
+        "text": "Selon cette notice, Moulay Abdellah a achevé la porte en 1732.",
+        "passage_id": "bab",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-mansour-4",
+        "text": "L’ouverture mesure huit mètres de hauteur selon le Conseil préfectoral.",
+        "passage_id": "bab",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-mansour-5",
+        "text": "Le Conseil préfectoral décrit un arc brisé.",
+        "passage_id": "bab",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-mansour-6",
+        "text": "La mosaïque décrite par le Conseil préfectoral est à dominante verte.",
+        "passage_id": "bab-decor",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur l’ornementation et les colonnes",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-mansour-7",
+        "text": "La notice décrit des colonnes en marbre blanc.",
+        "passage_id": "bab-decor",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur l’ornementation et les colonnes",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [
+      "La rubrique pratique donne 1731 pour une date d’ouverture, alors que la notice narrative indique 1732 pour l’achèvement. Garder l’attribution de 1732 et éviter de confondre les deux dates."
+    ],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    }
+  },
+  {
+    "id": "bou-inania",
+    "name": "Médersa Bou Inania de Meknès",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Medersa Bou Inania",
+        "passage_id": "bou-inania"
+      }
+    ],
+    "aliases_to_check": [
+      "Al Madrasa Bouanania"
+    ],
+    "facts": [
+      {
+        "id": "bou-inania-1",
+        "text": "La médersa de Meknès était une école coranique au centre de la médina.",
+        "passage_id": "bou-inania",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bou-inania-2",
+        "text": "Selon le Conseil préfectoral, Abou Inan a achevé la médersa.",
+        "passage_id": "bou-inania",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bou-inania-3",
+        "text": "La cour présente un décor de zelliges.",
+        "passage_id": "bou-inania",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bou-inania-4",
+        "text": "La notice décrit du bois de cèdre sculpté dans la cour.",
+        "passage_id": "bou-inania",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [
+      "La source situe explicitement l’édifice à Meknès. La graphie Al Madrasa Bouanania reste à confirmer."
+    ],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    },
+    "published_hours_proposal": {
+      "id": "bou-inania-heures",
+      "text": "09 h–12 h et 14 h–18 h",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Médersa Bou Inania",
+      "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+      "passage": "Infos & contact, horaires",
+      "checked_on": "2026-11-29",
+      "review": {
+        "author": "Codex pour A",
+        "prepared_on": "2026-11-29",
+        "reviewer_expected": "B",
+        "reviewer": null,
+        "reviewed_on": null,
+        "decision": "en_attente",
+        "reason": null
+      }
+    }
+  },
+  {
+    "id": "moulay-ismail",
+    "name": "Mausolée Moulay Ismaïl",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Moulay Ismail",
+        "passage_id": "moulay-ismail"
+      }
+    ],
+    "aliases_to_check": [],
+    "facts": [
+      {
+        "id": "moulay-ismail-1",
+        "text": "Moulay Ismaïl repose dans le mausolée aux côtés de membres de sa famille.",
+        "passage_id": "moulay-ismail",
+        "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+        "passage": "Notice, premier paragraphe, passage sur les tombeaux royaux",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "moulay-ismail-2",
+        "text": "Des patios conduisent à la cour des ablutions.",
+        "passage_id": "moulay-ismail",
+        "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+        "passage": "Notice, premier paragraphe, passage sur les tombeaux royaux",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    },
+    "published_hours_proposal": {
+      "id": "moulay-ismail-heures",
+      "text": "09 h–18 h 30",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Le tombeau de Moulay Ismaïl (Mausolée)",
+      "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+      "passage": "Infos & contact, horaires",
+      "checked_on": "2026-11-29",
+      "review": {
+        "author": "Codex pour A",
+        "prepared_on": "2026-11-29",
+        "reviewer_expected": "B",
+        "reviewer": null,
+        "reviewed_on": null,
+        "decision": "en_attente",
+        "reason": null
+      }
+    }
+  },
+  {
+    "id": "heri-es-souani",
+    "name": "Héri es-Souani",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Heri Souani",
+        "passage_id": "heri-es-souani"
+      },
+      {
+        "text": "Greniers royaux",
+        "passage_id": "heri-es-souani",
+        "notes": "Variante de recherche. Vérifier la graphie ou le périmètre du nom pendant la revue."
+      }
+    ],
+    "aliases_to_check": [],
+    "facts": [
+      {
+        "id": "heri-es-souani-1",
+        "text": "Dar Al Ma est la partie couverte du complexe Héri es-Souani.",
+        "passage_id": "heri-es-souani",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "heri-es-souani-2",
+        "text": "Le Conseil préfectoral décrit dix salles de puits dans Dar Al Ma.",
+        "passage_id": "heri-es-souani",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "heri-es-souani-3",
+        "text": "Les greniers comportent plusieurs séries d’arcades.",
+        "passage_id": "heri-es-souani",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [
+      "L’intitulé Greniers royaux désigne les greniers du complexe. Le bassin voisin fait l’objet d’une fiche distincte."
+    ],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    }
+  },
+  {
+    "id": "dar-jamai",
+    "name": "Dar Jamaï",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Dar Jamai",
+        "passage_id": "dar"
+      },
+      {
+        "text": "Musée de la musique",
+        "passage_id": "dar",
+        "notes": "Variante de recherche. Vérifier la graphie ou le périmètre du nom pendant la revue."
+      }
+    ],
+    "aliases_to_check": [],
+    "facts": [
+      {
+        "id": "dar-jamai-1",
+        "text": "Le palais Dar Jamaï était à l’origine une résidence privée.",
+        "passage_id": "dar",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "dar-jamai-2",
+        "text": "La Fondation nationale des musées date la construction de cette résidence de 1882.",
+        "passage_id": "dar",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "dar-jamai-3",
+        "text": "Le palais abrite le Musée national de la musique à Meknès.",
+        "passage_id": "dar",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [
+      "Vérifier les informations pratiques à la date de remise."
+    ],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    },
+    "published_hours_proposal": {
+      "id": "dar-jamai-heures",
+      "text": "10 h–18 h. Fermeture le mardi.",
+      "organization": "Fondation nationale des musées",
+      "title": "Dar Jamaï, Musée national de la musique",
+      "url": "https://fnm.ma/museums/37",
+      "passage": "Informations pratiques, horaires d’ouverture",
+      "checked_on": "2026-11-29",
+      "review": {
+        "author": "Codex pour A",
+        "prepared_on": "2026-11-29",
+        "reviewer_expected": "B",
+        "reviewer": null,
+        "reviewed_on": null,
+        "decision": "en_attente",
+        "reason": null
+      }
+    }
+  },
+  {
+    "id": "bab-el-khemis",
+    "name": "Bab El Khemis",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Bab Khémis",
+        "passage_id": "bab-el-khemis",
+        "notes": "Variante de recherche. Vérifier la graphie ou le périmètre du nom pendant la revue."
+      }
+    ],
+    "aliases_to_check": [
+      "Bab Lakhmis"
+    ],
+    "facts": [
+      {
+        "id": "bab-el-khemis-1",
+        "text": "Bab El Khemis servait d’entrée principale au quartier des jardins.",
+        "passage_id": "bab-el-khemis",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+        "passage": "Notice, entrée du quartier des jardins et du mellah",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-el-khemis-2",
+        "text": "La porte donnait aussi accès à l’ancien mellah, selon le Conseil préfectoral.",
+        "passage_id": "bab-el-khemis",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+        "passage": "Notice, entrée du quartier des jardins et du mellah",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "bab-el-khemis-3",
+        "text": "Le Conseil préfectoral date la porte de 1687 d’après son inscription.",
+        "passage_id": "bab-el-khemis-date",
+        "url": "https://visit-meknes.com/fr/le-tour-des-remparts/",
+        "passage": "Le Tour des Remparts, paragraphe sur Bab el Khemis",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [
+      "La graphie Bab Lakhmis reste à confirmer auprès d’une source textuelle."
+    ],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    }
+  },
+  {
+    "id": "agdal",
+    "name": "Bassin Agdal",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Bassin de l’Agdal",
+        "passage_id": "agdal",
+        "notes": "Variante de recherche. Vérifier la graphie ou le périmètre du nom pendant la revue."
+      },
+      {
+        "text": "Sahrij Souani",
+        "passage_id": "agdal"
+      }
+    ],
+    "aliases_to_check": [],
+    "facts": [
+      {
+        "id": "agdal-1",
+        "text": "Le bassin Agdal, aussi appelé Sahrij Souani, est un réservoir d’eau d’époque ismaïlienne.",
+        "passage_id": "agdal",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "agdal-2",
+        "text": "Le Conseil préfectoral le situe au nord-ouest des greniers.",
+        "passage_id": "agdal",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "agdal-3",
+        "text": "Les dimensions indiquées par le Conseil préfectoral sont de 149 mètres sur 319.",
+        "passage_id": "agdal",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "agdal-4",
+        "text": "Les norias de Dar Al Ma alimentaient à l’origine le bassin.",
+        "passage_id": "agdal",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [
+      "Le débit d’alimentation reste inconnu dans les passages de campagne."
+    ],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    }
+  },
+  {
+    "id": "qara",
+    "name": "Prison Qara",
+    "kind": "monument",
+    "city": "Meknès",
+    "aliases": [
+      {
+        "text": "Habs Qara",
+        "passage_id": "qara"
+      },
+      {
+        "text": "Prison de Qara",
+        "passage_id": "qara",
+        "notes": "Variante de recherche. Vérifier la graphie ou le périmètre du nom pendant la revue."
+      }
+    ],
+    "aliases_to_check": [
+      "Kara"
+    ],
+    "facts": [
+      {
+        "id": "qara-1",
+        "text": "Habs Qara est un ensemble souterrain de la kasbah ismaïlienne.",
+        "passage_id": "qara",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Notice, localisation du souterrain et description des salles",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "qara-2",
+        "text": "Le Conseil préfectoral décrit trois salles.",
+        "passage_id": "qara",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Notice, localisation du souterrain et description des salles",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      },
+      {
+        "id": "qara-3",
+        "text": "La notice décrit des arcades dans ces salles.",
+        "passage_id": "qara",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Notice, localisation du souterrain et description des salles",
+        "checked_on": "2026-11-29",
+        "review": {
+          "author": "Codex pour A",
+          "prepared_on": "2026-11-29",
+          "reviewer_expected": "B",
+          "reviewer": null,
+          "reviewed_on": null,
+          "decision": "en_attente",
+          "reason": null
+        }
+      }
+    ],
+    "notes": [
+      "La graphie Kara reste à confirmer. Les horaires généraux ne documentent pas une exception à une date particulière. L’origine du nom demande une source plus solide."
+    ],
+    "review": {
+      "author": "Codex pour A",
+      "prepared_on": "2026-11-29",
+      "reviewer_expected": "B",
+      "reviewer": null,
+      "reviewed_on": null,
+      "decision": "en_attente",
+      "reason": null
+    },
+    "published_hours_proposal": {
+      "id": "qara-heures",
+      "text": "10 h–17 h",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Habs Qara",
+      "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+      "passage": "Infos & contact, horaires",
+      "checked_on": "2026-11-29",
+      "review": {
+        "author": "Codex pour A",
+        "prepared_on": "2026-11-29",
+        "reviewer_expected": "B",
+        "reviewer": null,
+        "reviewed_on": null,
+        "decision": "en_attente",
+        "reason": null
+      }
+    }
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "status": "propose_en_attente_revue_b",
+  "prepared_on": "2026-11-29",
+  "passages": [
+    {
+      "id": "bab",
+      "text": "La porte de Bab Mansour est devant la place El Hédim. Le Conseil préfectoral attribue sa construction à Moulay Ismaïl. Moulay Abdellah l’a achevée en 1732, selon la notice. L’ouverture de la porte mesure huit mètres de hauteur et forme un arc brisé selon la description.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Bab Mansour Laalej",
+      "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+      "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "bab-decor",
+      "text": "Le vert est la couleur dominante du fond de mosaïque polychrome de Bab Mansour. Les colonnes sont en marbre blanc.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Bab Mansour Laalej",
+      "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+      "passage": "Notice, paragraphe sur l’ornementation et les colonnes",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "bou-inania",
+      "text": "La médersa Bou Inania est une ancienne école coranique au centre de la médina de Meknès. Le Conseil préfectoral indique qu’Abou Inan a achevé l’édifice. La notice mentionne du zellige, du plâtre ciselé et du bois de cèdre sculpté dans la cour.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Médersa Bou Inania",
+      "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+      "passage": "Notice, premier paragraphe puis description de la cour",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "moulay-ismail",
+      "text": "Moulay Ismaïl repose dans le mausolée aux côtés de membres de sa famille. Avant la salle funéraire, des patios conduisent à la cour des ablutions.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Le tombeau de Moulay Ismaïl (Mausolée)",
+      "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+      "passage": "Notice, premier paragraphe, passage sur les tombeaux royaux",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "heri-es-souani",
+      "text": "La maison de l’eau, Dar Al Ma, constitue la partie couverte du complexe. La notice y décrit dix salles munies de puits. Les greniers comprennent plusieurs séries d’arcades.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Heri Souani et Dar El Ma",
+      "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+      "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "dar",
+      "text": "Selon la Fondation nationale des musées, Dar Jamaï était à l’origine une résidence privée construite en 1882. Le palais abrite aujourd’hui le Musée national de la musique, à Meknès.",
+      "organization": "Fondation nationale des musées",
+      "title": "Dar Jamaï, Musée national de la musique",
+      "url": "https://fnm.ma/museums/37",
+      "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "dar-tarifs",
+      "text": "La page de Dar Jamaï consultée le 29 novembre 2026 affiche 30 DH pour les adultes de plus de 18 ans. La rubrique présente d’autres catégories de visiteurs.",
+      "organization": "Fondation nationale des musées",
+      "title": "Dar Jamaï, Musée national de la musique",
+      "url": "https://fnm.ma/museums/37",
+      "passage": "Tarifs et offres, ligne Adultes de plus de 18 ans",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "bab-el-khemis",
+      "text": "À Meknès, Bab El Khemis servait d’entrée principale au quartier des jardins et à l’ancien mellah, selon le Conseil préfectoral.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Bab El Khemis",
+      "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+      "passage": "Notice, entrée du quartier des jardins et du mellah",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "bab-el-khemis-date",
+      "text": "Le Conseil préfectoral date Bab El Khemis de 1687 d’après son inscription, qui mentionne 1098 de l’hégire.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Le Tour des Remparts",
+      "url": "https://visit-meknes.com/fr/le-tour-des-remparts/",
+      "passage": "Le Tour des Remparts, paragraphe sur Bab el Khemis",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "agdal",
+      "text": "Sahrij Souani, le bassin Agdal, est un réservoir d’eau d’époque ismaïlienne. Le Conseil préfectoral le situe au nord-ouest des greniers et donne 149 mètres sur 319. À l’origine, les norias du bâtiment voisin Dar Al Ma alimentaient le bassin.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Sahrij Souani",
+      "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+      "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "qara",
+      "text": "Habs Qara est un ensemble souterrain de la kasbah ismaïlienne à Meknès. Le Conseil préfectoral décrit trois salles et leurs arcades.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Habs Qara",
+      "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+      "passage": "Notice, localisation du souterrain et description des salles",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "qara-horaires",
+      "text": "La notice Habs Qara affiche 10 h à 17 h comme horaires généraux à la date de consultation du 29 novembre 2026.",
+      "organization": "Conseil préfectoral du tourisme de Meknès",
+      "title": "Habs Qara",
+      "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+      "passage": "Infos & contact, rubrique Horaires",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "unesco",
+      "text": "La ville historique de Meknès est inscrite au patrimoine mondial depuis 1996. L’UNESCO l’a inscrite au titre du critère (iv). Moulay Ismaïl a fait de Meknès sa capitale.",
+      "organization": "Centre du patrimoine mondial de l’UNESCO",
+      "title": "Ville historique de Meknès",
+      "url": "https://whc.unesco.org/en/list/793/",
+      "passage": "Date d’inscription, synthèse et critère (iv)",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "zellige",
+      "text": "La Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé son zellige.",
+      "organization": "Fondation nationale des musées",
+      "title": "Dar Jamaï, Musée national de la musique",
+      "url": "https://fnm.ma/museums/37",
+      "passage": "À propos du musée, paragraphe sur la restauration lancée en 2019",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "id": "artisanat",
+      "text": "Dans son tableau pour Fès, la Maison de l’Artisan répertorie la poterie et le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah. La même ligne répertorie « tapis-teinture ». Le tableau mentionne aussi la baboucherie au Foundouk Sbitryine dans la médina de Fès.",
+      "organization": "Maison de l’Artisan",
+      "title": "Région Fès Meknès",
+      "url": "https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/",
+      "passage": "Tableau, lignes Ensemble d’Artisanat de Fès et Foundouk Sbitryine",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Devant quelle place se trouve Bab Mansour ?"
+    },
+    {
+      "id": 2,
+      "question": "Quel sultan fit construire Bab Mansour ?"
+    },
+    {
+      "id": 3,
+      "question": "Qui acheva Bab Mansour ?"
+    },
+    {
+      "id": 4,
+      "question": "En quelle année Bab Mansour a-t-elle été achevée ?"
+    },
+    {
+      "id": 5,
+      "question": "Quelle est la hauteur de l’ouverture de Bab Mansour ?"
+    },
+    {
+      "id": 6,
+      "question": "Quelle forme a l’arc de Bab Mansour ?"
+    },
+    {
+      "id": 7,
+      "question": "Quelle couleur domine la mosaïque de Bab Mansour ?"
+    },
+    {
+      "id": 8,
+      "question": "En quel matériau sont les colonnes de Bab Mansour ?"
+    },
+    {
+      "id": 9,
+      "question": "En quelle année la ville historique de Meknès a-t-elle été inscrite à l’UNESCO ?"
+    },
+    {
+      "id": 10,
+      "question": "Sous quel critère la ville historique de Meknès est-elle inscrite ?"
+    },
+    {
+      "id": 11,
+      "question": "Qui fit de Meknès sa capitale ?"
+    },
+    {
+      "id": 12,
+      "question": "Quel musée se trouve au palais Dar Jamaï ?"
+    },
+    {
+      "id": 13,
+      "question": "Où trouve-t-on des décors de zellige documentés à Meknès ?"
+    },
+    {
+      "id": 14,
+      "question": "Quel lieu du boulevard Allal Ben Abdellah, à Fès, répertorie la poterie et le zellige selon la Maison de l’Artisan ?"
+    },
+    {
+      "id": 15,
+      "question": "Quelle pratique liée aux tapis est répertoriée à l’Ensemble d’Artisanat de Fès ?"
+    },
+    {
+      "id": 16,
+      "question": "Dans quel lieu la Maison de l’Artisan répertorie-t-elle la baboucherie ?"
+    },
+    {
+      "id": 17,
+      "question": "Quel tarif adulte était affiché à Dar Jamaï le jour de sa réouverture en mars 2022 ?"
+    },
+    {
+      "id": 18,
+      "question": "Combien de tesselles comporte le zellige de Dar Jamaï ?"
+    },
+    {
+      "id": 19,
+      "question": "Quel est le nom de chaque artisan qui a travaillé sur Bab Mansour ?"
+    },
+    {
+      "id": 20,
+      "question": "Quelle est la largeur exacte de l’arc de Bab Mansour ?"
+    },
+    {
+      "id": 21,
+      "question": "Quel est le nombre annuel de visiteurs de Bab Mansour ?"
+    },
+    {
+      "id": 22,
+      "question": "Quel était le débit d’eau alimentant le bassin Agdal à l’époque ismaïlienne ?"
+    },
+    {
+      "id": 23,
+      "question": "Quel horaire exceptionnel de fermeture est annoncé pour la prison Qara le 1er janvier 2027 ?"
+    },
+    {
+      "id": 24,
+      "question": "Quel atelier a fabriqué cette babouche sans photo ni provenance ?"
+    }
+  ]
+}
