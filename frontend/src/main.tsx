@@ -14,7 +14,7 @@ type Place = {name:string;position:Point};
 type Route = {
   status:string; reason?:string; warnings:string[]; minutes?:number;
   geometry?:Point[]; departure_position?:Point;
-  steps:{id:string;name:string;position:Point;start:string;walk:number;wait:number;visit:number}[];
+  steps:{id:string;name:string;position:Point;start:string;end:string;walk:number;wait:number;visit:number}[];
 };
 type Recognition = {status:string;candidates:{id:string;score:number}[]};
 const interests = [['architecture','Architecture'],['histoire','Histoire'],['musees','Musées'],['artisanat','Artisanat']];
@@ -23,7 +23,12 @@ async function api<T>(url:string, init?:RequestInit):Promise<T>{
   const response = await fetch(url, init);
   if (!response.ok) {
     const value = await response.json().catch(()=>({}));
-    throw new Error(typeof value.detail==='string' ? value.detail : 'La demande a échoué. Vérifiez les champs et réessayez.');
+    const message = response.status === 422
+      ? 'Demande invalide. Vérifiez les champs saisis.'
+      : response.status >= 500
+        ? 'Erreur technique du service. Réessayez plus tard.'
+        : 'La demande a échoué. Réessayez.';
+    throw new Error(typeof value.detail==='string' ? value.detail : message);
   }
   return response.json();
 }
@@ -132,6 +137,7 @@ function App(){
         <button className="primary" disabled={pending||!options.length}>{pending?'Calcul en cours…':'Calculer la promenade'}</button>
       </form><section className="panel"><h2>Votre parcours</h2><MapView places={places} route={route}/>
         <div aria-live="polite">{route?.status==='ok'?<><h3>{route.minutes} min estimées</h3>
+        <p>Fin du parcours à {route.steps.at(-1)?.end.slice(11,16)}</p>
         <ol>{route.steps.map((step,i)=><li key={i}><strong>{step.name}</strong> · {step.start.slice(11,16)}<br/><small>Marche {step.walk} min · Attente {step.wait} min · Visite {step.visit} min</small></li>)}</ol>
         {route.warnings.map(w=><p className="notice" key={w}>{w}</p>)}</>:<p>{route?.reason??'Indiquez votre départ, votre arrivée et le temps disponible.'}</p>}</div>
       </section></div>}

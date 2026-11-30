@@ -1,0 +1,387 @@
+{
+  "references": [
+    {
+      "id": "architecture-1h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 3,
+        "interests": [
+          "architecture"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "11:00"
+      }
+    },
+    {
+      "id": "architecture-3h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 3,
+        "interests": [
+          "architecture"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "13:00"
+      }
+    },
+    {
+      "id": "architecture-6h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 6,
+        "speed": 3,
+        "interests": [
+          "architecture"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "16:00"
+      }
+    },
+    {
+      "id": "artisanat-1h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "bab-el-khemis",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 4,
+        "interests": [
+          "artisanat"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "11:00"
+      }
+    },
+    {
+      "id": "artisanat-3h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "bab-el-khemis",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 4,
+        "interests": [
+          "artisanat"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "13:00"
+      }
+    },
+    {
+      "id": "artisanat-6h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "bab-el-khemis",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 6,
+        "speed": 4,
+        "interests": [
+          "artisanat"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "16:00"
+      }
+    },
+    {
+      "id": "musees-1h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "bab-el-khemis",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 5,
+        "interests": [
+          "musees"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "11:00"
+      }
+    },
+    {
+      "id": "musees-3h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "bab-el-khemis",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 5,
+        "interests": [
+          "musees"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "13:00"
+      }
+    },
+    {
+      "id": "musees-6h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "bab-el-khemis",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 6,
+        "speed": 5,
+        "interests": [
+          "musees"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "16:00"
+      }
+    },
+    {
+      "id": "histoire-1h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 4,
+        "interests": [
+          "histoire"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "11:00"
+      }
+    },
+    {
+      "id": "histoire-3h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 4,
+        "interests": [
+          "histoire"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "13:00"
+      }
+    },
+    {
+      "id": "histoire-6h",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 6,
+        "speed": 4,
+        "interests": [
+          "histoire"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "16:00"
+      }
+    }
+  ],
+  "controlled": [
+    {
+      "id": "ouverture-budget-court",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 4,
+        "interests": [],
+        "required": [
+          "bou-inania"
+        ]
+      },
+      "hours": [
+        [
+          630,
+          720
+        ]
+      ],
+      "expected": {
+        "status": "infeasible",
+        "minimum_unconstrained_minutes": 65
+      }
+    },
+    {
+      "id": "attente-permise",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 4,
+        "interests": [],
+        "required": [
+          "bou-inania"
+        ]
+      },
+      "hours": [
+        [
+          630,
+          720
+        ]
+      ],
+      "expected": {
+        "status": "ok",
+        "minutes": 65,
+        "walking": 20,
+        "waiting": 20,
+        "visiting": 25,
+        "finish": "11:05"
+      }
+    },
+    {
+      "id": "horaire-inconnu",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 4,
+        "interests": [],
+        "required": [
+          "bou-inania"
+        ]
+      },
+      "hours": null,
+      "expected": {
+        "status": "ok",
+        "minutes": 45,
+        "walking": 20,
+        "waiting": 0,
+        "visiting": 25,
+        "finish": "10:45",
+        "unknown": "bou-inania"
+      }
+    },
+    {
+      "id": "fermeture-connue",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 6,
+        "speed": 4,
+        "interests": [],
+        "required": [
+          "bou-inania"
+        ]
+      },
+      "hours": [],
+      "expected": {
+        "status": "infeasible"
+      }
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "temoin-arrivee-simple",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 4,
+        "interests": [
+          "architecture"
+        ],
+        "required": []
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "13:00",
+        "arrival_visit": 0
+      }
+    },
+    {
+      "id": "temoin-arrivee-visitee",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 4,
+        "interests": [
+          "architecture"
+        ],
+        "required": [
+          "dar-jamai"
+        ]
+      },
+      "expected": {
+        "status": "ok",
+        "finish_by": "13:00",
+        "arrival_visit": 40,
+        "unknown": "dar-jamai"
+      }
+    }
+  ],
+  "simulation": {
+    "place_ids": [
+      "bab-mansour",
+      "bou-inania",
+      "dar-jamai"
+    ],
+    "opening_place": "bou-inania",
+    "meters_per_leg": 650,
+    "note": "Liaisons et horaires simulés. Dix minutes par liaison à 4 km/h."
+  }
+}
