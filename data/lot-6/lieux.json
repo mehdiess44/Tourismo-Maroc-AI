@@ -1,0 +1,173 @@
+{
+  "campaign_day": "2026-11-22",
+  "prepared_on": "2026-11-30",
+  "places": [
+    {
+      "id": "bab-mansour",
+      "name": "Bab Mansour",
+      "visit_kind": "exterieur",
+      "visit_minutes": 10,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "architecture",
+        "histoire"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": "24 h/24 selon la notice",
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "organization": "Conseil préfectoral du tourisme de Meknès",
+        "section": "Infos & contact",
+        "consulted_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "bou-inania",
+      "name": "Médersa Bou Inania de Meknès",
+      "visit_kind": "interieur",
+      "visit_minutes": 25,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "architecture",
+        "histoire"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": "09 h–12 h et 14 h–18 h",
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "organization": "Conseil préfectoral du tourisme de Meknès",
+        "section": "Infos & contact",
+        "consulted_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "moulay-ismail",
+      "name": "Mausolée Moulay Ismaïl",
+      "visit_kind": "interieur",
+      "visit_minutes": 20,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "architecture",
+        "histoire"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": "09 h–18 h 30",
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+        "organization": "Conseil préfectoral du tourisme de Meknès",
+        "section": "Infos & contact",
+        "consulted_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "heri-es-souani",
+      "name": "Héri es-Souani",
+      "visit_kind": "interieur",
+      "visit_minutes": 25,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "architecture",
+        "histoire"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": "09 h–12 h et 15 h–18 h 30",
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "organization": "Conseil préfectoral du tourisme de Meknès",
+        "section": "Infos & contact",
+        "consulted_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "dar-jamai",
+      "name": "Dar Jamaï",
+      "visit_kind": "interieur",
+      "visit_minutes": 40,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "architecture",
+        "musees",
+        "artisanat"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": "10 h–18 h, fermé le mardi",
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://fnm.ma/museums/37",
+        "organization": "Fondation nationale des musées",
+        "section": "Informations pratiques, contact et accès",
+        "consulted_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "agdal",
+      "name": "Bassin Agdal",
+      "visit_kind": "exterieur",
+      "visit_minutes": 15,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "histoire"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": "24 h/24 selon la notice",
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "organization": "Conseil préfectoral du tourisme de Meknès",
+        "section": "Infos & contact",
+        "consulted_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "qara",
+      "name": "Prison Qara",
+      "visit_kind": "interieur",
+      "visit_minutes": 15,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "histoire"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": "10 h–17 h",
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "organization": "Conseil préfectoral du tourisme de Meknès",
+        "section": "Infos & contact",
+        "consulted_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "bab-el-khemis",
+      "name": "Bab El Khemis",
+      "visit_kind": "exterieur",
+      "visit_minutes": 10,
+      "estimate_basis": "Estimation du pilote conservée.",
+      "interests": [
+        "architecture",
+        "histoire"
+      ],
+      "interest_basis": "Thèmes du catalogue pilote. La notice de ce lieu sert de repère pour leur revue.",
+      "opening": {
+        "displayed_hours": null,
+        "applicable_period": null,
+        "campaign_status": "unknown",
+        "source": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+        "organization": "Conseil préfectoral du tourisme de Meknès",
+        "section": "Infos & contact",
+        "consulted_on": "2026-11-30"
+      }
+    }
+  ]
+}

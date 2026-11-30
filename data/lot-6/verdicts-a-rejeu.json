@@ -1,0 +1,660 @@
+{
+  "git_commit": "e98e5931338f87396e819204e9acdb3e4d9c113b",
+  "campaign_combinations": 48,
+  "witness_combinations": 6,
+  "falsifications": {
+    "marche_7_a_6_minutes": [
+      "Étape 1 (moulay-ismail) : marche annoncée 6 min ; calcul 7 min pour 415.51 m."
+    ],
+    "suppression_visite_dar_jamai_40_minutes": [
+      "Étape 5 (dar-jamai) : fin annoncée 2026-11-22T12:40:00+00:00 ; calcul 2026-11-22T12:00:00+00:00.",
+      "Visite obligatoire manquante : dar-jamai.",
+      "Durée totale annoncée 160 min ; calcul 120 min."
+    ]
+  },
+  "results": [
+    {
+      "group": "references",
+      "scenario": "architecture-1h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 8,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-1h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 37,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-1h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 37,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-3h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 102,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-3h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 135,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bab-el-khemis",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-3h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 135,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bab-el-khemis",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-6h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 102,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-6h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 234,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "bab-el-khemis",
+        "heri-es-souani",
+        "agdal",
+        "moulay-ismail",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "architecture-6h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 234,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "bab-el-khemis",
+        "heri-es-souani",
+        "agdal",
+        "moulay-ismail",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-1h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 14,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-1h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 58,
+      "violations": [],
+      "unknown_openings": [
+        "dar-jamai"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-1h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 58,
+      "violations": [],
+      "unknown_openings": [
+        "dar-jamai"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-3h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 14,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-3h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 141,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "bou-inania",
+        "dar-jamai",
+        "qara"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-3h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 109,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania",
+        "dar-jamai",
+        "qara"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-6h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 14,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-6h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 229,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "dar-jamai",
+        "bou-inania",
+        "moulay-ismail",
+        "agdal",
+        "heri-es-souani"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "artisanat-6h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 109,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania",
+        "dar-jamai",
+        "qara"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "musees-1h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 11,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "references",
+      "scenario": "musees-1h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 59,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "musees-1h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 55,
+      "violations": [],
+      "unknown_openings": [
+        "dar-jamai"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "musees-3h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 11,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "references",
+      "scenario": "musees-3h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 132,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "bou-inania",
+        "dar-jamai",
+        "qara"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "musees-3h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 103,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania",
+        "dar-jamai",
+        "qara"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "musees-6h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 11,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "references",
+      "scenario": "musees-6h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 211,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "dar-jamai",
+        "bou-inania",
+        "moulay-ismail",
+        "agdal",
+        "heri-es-souani"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "musees-6h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 103,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania",
+        "dar-jamai",
+        "qara"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-1h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 59,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-1h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 59,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-1h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 59,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-3h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 93,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-3h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 179,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "heri-es-souani",
+        "agdal",
+        "moulay-ismail",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-3h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 179,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "heri-es-souani",
+        "agdal",
+        "moulay-ismail",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-6h",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 93,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-6h",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 205,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "bab-el-khemis",
+        "heri-es-souani",
+        "agdal",
+        "moulay-ismail",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "references",
+      "scenario": "histoire-6h",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 205,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "bab-el-khemis",
+        "heri-es-souani",
+        "agdal",
+        "moulay-ismail",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "controlled",
+      "scenario": "ouverture-budget-court",
+      "strategy": "geographic",
+      "status": "infeasible",
+      "reason": "Aucun parcours ne respecte les contraintes."
+    },
+    {
+      "group": "controlled",
+      "scenario": "ouverture-budget-court",
+      "strategy": "network",
+      "status": "infeasible",
+      "reason": "Aucun parcours ne respecte les contraintes."
+    },
+    {
+      "group": "controlled",
+      "scenario": "ouverture-budget-court",
+      "strategy": "personalized",
+      "status": "infeasible",
+      "reason": "Aucun parcours ne respecte les contraintes."
+    },
+    {
+      "group": "controlled",
+      "scenario": "attente-permise",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 65,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "controlled",
+      "scenario": "attente-permise",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 65,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "controlled",
+      "scenario": "attente-permise",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 65,
+      "violations": [],
+      "unknown_openings": []
+    },
+    {
+      "group": "controlled",
+      "scenario": "horaire-inconnu",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 45,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "controlled",
+      "scenario": "horaire-inconnu",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 45,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "controlled",
+      "scenario": "horaire-inconnu",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 45,
+      "violations": [],
+      "unknown_openings": [
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "controlled",
+      "scenario": "fermeture-connue",
+      "strategy": "geographic",
+      "status": "infeasible",
+      "reason": "Une étape obligatoire est fermée ou inaccessible."
+    },
+    {
+      "group": "controlled",
+      "scenario": "fermeture-connue",
+      "strategy": "network",
+      "status": "infeasible",
+      "reason": "Une étape obligatoire est fermée ou inaccessible."
+    },
+    {
+      "group": "controlled",
+      "scenario": "fermeture-connue",
+      "strategy": "personalized",
+      "status": "infeasible",
+      "reason": "Une étape obligatoire est fermée ou inaccessible."
+    },
+    {
+      "group": "witnesses",
+      "scenario": "temoin-arrivee-simple",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 93,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "witnesses",
+      "scenario": "temoin-arrivee-simple",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 179,
+      "violations": [],
+      "unknown_openings": [
+        "qara",
+        "heri-es-souani",
+        "agdal",
+        "moulay-ismail",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "witnesses",
+      "scenario": "temoin-arrivee-simple",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 167,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "heri-es-souani",
+        "bab-el-khemis",
+        "bou-inania"
+      ]
+    },
+    {
+      "group": "witnesses",
+      "scenario": "temoin-arrivee-visitee",
+      "strategy": "geographic",
+      "status": "ok",
+      "minutes": 133,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bou-inania",
+        "dar-jamai"
+      ],
+      "dar_jamai_visit_minutes": 40
+    },
+    {
+      "group": "witnesses",
+      "scenario": "temoin-arrivee-visitee",
+      "strategy": "network",
+      "status": "ok",
+      "minutes": 160,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bab-el-khemis",
+        "bou-inania",
+        "dar-jamai"
+      ],
+      "dar_jamai_visit_minutes": 40
+    },
+    {
+      "group": "witnesses",
+      "scenario": "temoin-arrivee-visitee",
+      "strategy": "personalized",
+      "status": "ok",
+      "minutes": 160,
+      "violations": [],
+      "unknown_openings": [
+        "moulay-ismail",
+        "qara",
+        "bab-el-khemis",
+        "bou-inania",
+        "dar-jamai"
+      ],
+      "dar_jamai_visit_minutes": 40
+    }
+  ]
+}

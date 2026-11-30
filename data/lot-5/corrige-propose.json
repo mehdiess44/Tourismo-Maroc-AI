@@ -1,0 +1,240 @@
+{
+  "status": "candidate_en_attente_de_b",
+  "prepared_on": "2026-11-29",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Devant quelle place se trouve Bab Mansour ?",
+      "status": "repondable",
+      "answer": "La place El Hédim.",
+      "evidence": [
+        "bab"
+      ],
+      "note": "Le libellé demande le repère spatial décrit par la notice.",
+      "previous_question": "Dans quelle place se situe Bab Mansour ?"
+    },
+    {
+      "id": 2,
+      "question": "Quel sultan fit construire Bab Mansour ?",
+      "status": "repondable",
+      "answer": "Moulay Ismaïl",
+      "evidence": [
+        "bab"
+      ],
+      "note": ""
+    },
+    {
+      "id": 3,
+      "question": "Qui acheva Bab Mansour ?",
+      "status": "repondable",
+      "answer": "Moulay Abdellah",
+      "evidence": [
+        "bab"
+      ],
+      "note": ""
+    },
+    {
+      "id": 4,
+      "question": "Selon la notice « Bab Mansour Laalej », en quelle année Moulay Abdellah a-t-il achevé la porte ?",
+      "status": "repondable",
+      "answer": "1732, selon la notice « Bab Mansour Laalej ».",
+      "evidence": [
+        "bab"
+      ],
+      "note": "Le premier paragraphe de la notice donne 1732. La rubrique pratique affiche 1731 pour l’ouverture et d’autres notices donnent des dates d’achèvement divergentes.",
+      "previous_question": "En quelle année Bab Mansour a-t-elle été achevée ?"
+    },
+    {
+      "id": 5,
+      "question": "Quelle est la hauteur de l’ouverture de Bab Mansour ?",
+      "status": "repondable",
+      "answer": "Huit mètres",
+      "evidence": [
+        "bab"
+      ],
+      "note": "Le passage précise maintenant que les huit mètres sont une hauteur."
+    },
+    {
+      "id": 6,
+      "question": "Quelle forme a l’arc de Bab Mansour ?",
+      "status": "repondable",
+      "answer": "Arc brisé",
+      "evidence": [
+        "bab"
+      ],
+      "note": ""
+    },
+    {
+      "id": 7,
+      "question": "Quelle couleur domine la mosaïque de Bab Mansour ?",
+      "status": "repondable",
+      "answer": "Vert",
+      "evidence": [
+        "bab-decor"
+      ],
+      "note": "Source détaillée de l’ornementation."
+    },
+    {
+      "id": 8,
+      "question": "En quel matériau sont les colonnes de Bab Mansour ?",
+      "status": "repondable",
+      "answer": "Marbre blanc",
+      "evidence": [
+        "bab-decor"
+      ],
+      "note": "Source détaillée des colonnes."
+    },
+    {
+      "id": 9,
+      "question": "En quelle année la ville historique de Meknès a-t-elle été inscrite à l’UNESCO ?",
+      "status": "repondable",
+      "answer": "1996",
+      "evidence": [
+        "unesco"
+      ],
+      "note": ""
+    },
+    {
+      "id": 10,
+      "question": "Sous quel critère la ville historique de Meknès est-elle inscrite ?",
+      "status": "repondable",
+      "answer": "Critère (iv)",
+      "evidence": [
+        "unesco"
+      ],
+      "note": ""
+    },
+    {
+      "id": 11,
+      "question": "Qui fit de Meknès sa capitale ?",
+      "status": "repondable",
+      "answer": "Moulay Ismaïl",
+      "evidence": [
+        "unesco"
+      ],
+      "note": ""
+    },
+    {
+      "id": 12,
+      "question": "Quel musée se trouve au palais Dar Jamaï ?",
+      "status": "repondable",
+      "answer": "Musée national de la musique",
+      "evidence": [
+        "dar"
+      ],
+      "note": ""
+    },
+    {
+      "id": 13,
+      "question": "Où trouve-t-on des décors de zellige documentés à Meknès ?",
+      "status": "repondable",
+      "answer": "Dar Jamaï",
+      "evidence": [
+        "zellige"
+      ],
+      "note": ""
+    },
+    {
+      "id": 14,
+      "question": "Quel lieu du boulevard Allal Ben Abdellah, à Fès, répertorie la poterie et le zellige selon la Maison de l’Artisan ?",
+      "status": "repondable",
+      "answer": "Ensemble d’Artisanat de Fès",
+      "evidence": [
+        "artisanat"
+      ],
+      "note": "Le répertoire présente plusieurs lieux de Fès ayant ces activités. Le boulevard identifie la ligne attendue.",
+      "previous_question": "Quel lieu à Fès répertorie la poterie et le zellige ?"
+    },
+    {
+      "id": 15,
+      "question": "Quelle pratique liée aux tapis est répertoriée à l’Ensemble d’Artisanat de Fès ?",
+      "status": "repondable",
+      "answer": "La teinture.",
+      "evidence": [
+        "artisanat"
+      ],
+      "note": "La question porte sur la pratique associée aux tapis dans la catégorie tapis-teinture."
+    },
+    {
+      "id": 16,
+      "question": "Dans quel lieu de l’ancienne médina de Fès la Maison de l’Artisan répertorie-t-elle la baboucherie ?",
+      "status": "repondable",
+      "answer": "Foundouk Sbitryine",
+      "evidence": [
+        "artisanat"
+      ],
+      "note": "La ligne associe la baboucherie à la rue Sbitriyinne, dans l’ancienne médina de Fès.",
+      "previous_question": "Dans quel lieu la Maison de l’Artisan répertorie-t-elle la baboucherie ?"
+    },
+    {
+      "id": 17,
+      "question": "Quel tarif pour les adultes de plus de 18 ans était affiché à Dar Jamaï le jour de la réouverture du musée en mars 2022 ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "Le corpus donne le mois de réouverture et le tarif affiché sur la page consultée en 2026. Le tarif applicable le jour de la réouverture manque.",
+      "previous_question": "Quel tarif adulte était affiché à Dar Jamaï le jour de sa réouverture en mars 2022 ?"
+    },
+    {
+      "id": 18,
+      "question": "Combien de tesselles compte le décor de zellige conservé lors de la restauration du palais Dar Jamaï ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "Le corpus atteste la conservation du décor. Aucun passage ne fournit de décompte.",
+      "previous_question": "Combien de tesselles comporte le zellige de Dar Jamaï ?"
+    },
+    {
+      "id": 19,
+      "question": "Quel est le nom de chaque artisan qui a travaillé sur Bab Mansour ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "Les extraits traitent de la construction et de son attribution. Ils ne dressent aucune liste complète des artisans."
+    },
+    {
+      "id": 20,
+      "question": "Quelle est la largeur exacte de l’arc de Bab Mansour ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "La hauteur documentée de l’ouverture ne permet pas de déduire une largeur exacte."
+    },
+    {
+      "id": 21,
+      "question": "Combien de personnes ont visité Bab Mansour en 2025 ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "Les passages relatifs à Bab Mansour décrivent la porte, ses travaux historiques et son décor. La fréquentation 2025 manque.",
+      "previous_question": "Quel est le nombre annuel de visiteurs de Bab Mansour ?"
+    },
+    {
+      "id": 22,
+      "question": "Quel était le débit d’eau alimentant le bassin Agdal à l’époque ismaïlienne ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "Le corpus donne les dimensions et le mécanisme d’alimentation, sans débit.",
+      "previous_question": "Quelle est la largeur exacte du bassin Agdal ?"
+    },
+    {
+      "id": 23,
+      "question": "Quel horaire exceptionnel de fermeture est annoncé pour la prison Qara le 1er janvier 2027 ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "La notice indique des horaires généraux. Aucun horaire exceptionnel pour cette date ne figure dans le corpus.",
+      "previous_question": "À quelle heure la Prison Qara ferme-t-elle demain ?"
+    },
+    {
+      "id": 24,
+      "question": "Quel atelier a fabriqué une paire de babouches, d’après la seule mention « baboucherie » au Foundouk Sbitryine dans l’annuaire ?",
+      "status": "inconnu",
+      "answer": null,
+      "evidence": [],
+      "note": "L’annuaire répertorie un métier et une adresse. Il ne documente l’attribution d’aucune paire à un atelier.",
+      "previous_question": "Quel atelier a fabriqué cette babouche sans photo ni provenance ?"
+    }
+  ]
+}

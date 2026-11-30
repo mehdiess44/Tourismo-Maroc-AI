@@ -1,0 +1,54 @@
+# Lot 5 — moteur documentaire CPU (préparation B)
+
+État au 2026-11-30. **Essai de développement uniquement ; aucune des 24 questions officielles n'a été lancée.** Les quatre dossiers artisanaux, `data/history-evaluation.json` et `scripts/history.py` restent inchangés.
+
+## Contrat du script existant
+
+`scripts.history` lit le JSON, normalise les mots de chaque question et de chaque passage via `tourismo.store.normalize`, puis trie les passages par nombre de mots communs, dans l'ordre décroissant. Il garde les **quatre premiers** parmi les cinq passages existants. Il envoie un seul message utilisateur contenant les quatre textes préfixés par `[id]`, puis la question. Il fait un POST sur `http://127.0.0.1:<port>/v1/chat/completions` avec `messages`, `temperature: 0`, `max_tokens: 160`, sans champ `model`. La réponse attendue est `choices[0].message.content`. Le fichier de sortie JSONL contient `id`, `retrieved` (quatre identifiants) et `raw`. Le script ouvre ce fichier en écriture et l'écrase s'il existe.
+
+## Moteur retenu
+
+| Paramètre | Valeur constatée |
+| --- | --- |
+| Système | Windows 11 Pro, AMD Ryzen 7 PRO 5850U, 8 cœurs / 16 processeurs logiques, 15,31 Gio de RAM utilisable (16 057 412 Kio indiqués par Windows) |
+| Moteur | Ollama 0.40.19, exécution `llamacpp` |
+| Modèle installé | `qwen2.5:1.5b`, Qwen2.5-1.5B-Instruct, GGUF `Q4_K_M` |
+| Empreinte de révision Ollama | `65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b` |
+| Taille sur disque annoncée | 986 061 892 octets |
+| Service Ollama | `127.0.0.1:11434` |
+| Pont du Lot 5 | `127.0.0.1:8080`, [script](../scripts/lot5_ollama_bridge.py) |
+| Utilisation vérifiée | `ollama ps` : `100% CPU`, contexte 4096, environ 1,2 Go chargés ; processus `llama-server` observé à environ 1 131 Mio de mémoire résidente après le test. Ces valeurs sont ponctuelles, pas un benchmark. |
+
+Le pont refuse de démarrer si le nom et l'empreinte du modèle local ne correspondent pas aux valeurs ci-dessus. Il ajoute le champ `model` et `stream: false` au corps envoyé par `scripts.history`, puis transmet la requête à l'API OpenAI compatible d'Ollama. Il écoute uniquement sur l'interface locale. Aucun téléchargement n'a été nécessaire : le modèle était déjà présent.
+
+## Démarrer et arrêter
+
+Depuis la racine du dépôt, dans PowerShell, vérifier qu'Ollama répond avec `ollama list`. L'application Ollama était déjà lancée pendant le test. Si elle ne tourne pas, lancer `ollama serve` dans un terminal distinct. Dans un autre terminal :
+
+```powershell
+python -m scripts.lot5_ollama_bridge --port 8080
+```
+
+Arrêter le pont par **Ctrl+C** dans son terminal. Décharger le modèle de la mémoire, si souhaité :
+
+```powershell
+ollama stop qwen2.5:1.5b
+```
+
+L'arrêt de l'application Ollama elle-même n'est pas nécessaire. Le port 8080 doit être libre ; le pont émet une erreur d'écoute s'il est occupé.
+
+## Résultat du test technique
+
+Un jeu temporaire, créé hors dépôt puis supprimé, comportait cinq passages **fictifs** (`dev-a` à `dev-e`) et une question `dev-1` sur la couleur d'un banc fictif. Il a été envoyé par `python -m scripts.history <jeu-temporaire> <sortie-temporaire> --port 8080`. La sortie comportait une ligne JSONL avec `retrieved: ["dev-a", "dev-d", "dev-b", "dev-c"]` et un champ `raw` non vide : `Le passage utilisé est [dev-a].` La recherche a donc fourni quatre passages et la chaîne HTTP/JSON a fonctionné. La réponse n'indiquait pas la couleur demandée ; cet essai ne valide **pas** la fidélité documentaire du modèle. Aucun fait historique ni passage officiel n'a été envoyé au modèle.
+
+Sous Windows PowerShell, `Set-Content -Encoding utf8` a d'abord créé un BOM dans le jeu de développement et `read_json` l'a rejeté. Le jeu a été réécrit en UTF-8 **sans BOM** et le test a réussi. Le corpus officiel existant n'a pas ce problème ; aucun changement du lecteur JSON n'a été nécessaire.
+
+## Lancement officiel, après gel commun seulement
+
+Après réception du **commit du corpus et du corrigé gelés**, des 24 questions et passages convenus et de la confirmation de Mehdi que la campagne peut commencer, relever de nouveau `ollama --version`, `ollama ps`, l'empreinte du modèle et le commit. Démarrer le pont, puis exécuter depuis la racine du dépôt :
+
+```powershell
+python -m scripts.history data/history-evaluation.json lot5-brut-01.jsonl --port 8080
+```
+
+Vérifier d'abord que `lot5-brut-01.jsonl` n'existe pas : le script l'écraserait. En cas d'interruption, garder la sortie partielle et relancer avec **un autre nom**. Pour une campagne complète, vérifier 24 lignes à identifiants distincts, chacune avec quatre passages retrouvés et un texte `raw`, puis remettre la sortie brute, les versions et la commande à A. Aucune commande de cette section n'a été exécutée pendant la préparation.

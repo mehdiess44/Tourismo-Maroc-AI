@@ -28,11 +28,12 @@ def write_manifest(tmp_path, *, leak=False, missing_decision=False):
         {"id": "test", "status": "approved", "partition": "test", "group": "g-test",
          "sha256": "e" * 64, "kind": "monument", "label": "known", "file": "test.jpg"},
     ]
-    decisions = [{"label": "known", "kind": "monument", "admissible": True}]
+    decisions = ["label;kind;decision", "known;monument;Admise"]
     if not missing_decision:
-        decisions.append({"label": "manual-only", "kind": "monument", "admissible": False})
+        decisions.append("manual-only;monument;Non admissible à cette date")
+    (tmp_path / "class-decisions.csv").write_text("\n".join(decisions) + "\n", encoding="utf-8")
     path = tmp_path / "manifest.json"
-    path.write_text(json.dumps({"photos": photos, "class_decisions": decisions}), encoding="utf-8")
+    path.write_text(json.dumps(photos), encoding="utf-8")
     return path, hashlib.sha256(path.read_bytes()).hexdigest()
 
 
@@ -58,17 +59,21 @@ def test_manifest_rejects_unconfirmed_schema_and_wrong_hash(tmp_path):
     path, digest = write_manifest(tmp_path)
     with pytest.raises(ValueError, match="SHA-256 mismatch"):
         manifest_rows(path, "0" * 64)
-    path.write_text(json.dumps([{"id": "train"}]), encoding="utf-8")
+    legacy = {"photos": json.loads(path.read_text(encoding="utf-8")), "class_decisions": [
+        {"label": "known", "kind": "monument", "admissible": True},
+        {"label": "manual-only", "kind": "monument", "admissible": False},
+    ]}
+    path.write_text(json.dumps(legacy), encoding="utf-8")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    with pytest.raises(ValueError, match="schema unconfirmed"):
+    with pytest.raises(ValueError, match="Manifest schema incompatible"):
         manifest_rows(path, digest)
 
 
 def test_calibration_uses_validation_onnx_scores_and_unknowns():
     records = [
-        {"id": "known", "partition": "validation", "kind": "monument",
+        {"id": "known", "group": "g-known", "partition": "validation", "kind": "monument",
          "expected": "known", "onnx_top1": "known", "onnx_score": 2.0},
-        {"id": "unknown", "partition": "validation", "kind": "monument",
+        {"id": "unknown", "group": "g-unknown", "partition": "validation", "kind": "monument",
          "expected": None, "onnx_top1": "known", "onnx_score": 0.5},
     ]
     assert calibrate(records, {"known": "monument"}) == {"monument": 2.0}

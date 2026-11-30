@@ -1,0 +1,3447 @@
+{
+  "git_commit": "e98e5931338f87396e819204e9acdb3e4d9c113b",
+  "methode": "Extrémités et segments exacts partagés avec les corridors à examiner, dans les deux sens. Le recoupement entier d'un corridor sert au repérage, sans établir qu'un segment est interdit ou impraticable. Les quatre scénarios simulés sont exclus de cette cartographie.",
+  "paires_distinctes": 56,
+  "liaisons_prioritaires": [
+    {
+      "depart": "bab-mansour",
+      "arrivee": "dar-jamai",
+      "depart_lat_lon": [
+        33.8928645,
+        -5.564607
+      ],
+      "arrivee_lat_lon": [
+        33.8936211,
+        -5.5666012
+      ],
+      "distance_m": 374.78,
+      "recalcul_haversine_m": 374.7839
+    },
+    {
+      "depart": "dar-jamai",
+      "arrivee": "bab-mansour",
+      "depart_lat_lon": [
+        33.8936211,
+        -5.5666012
+      ],
+      "arrivee_lat_lon": [
+        33.8928645,
+        -5.564607
+      ],
+      "distance_m": 374.78,
+      "recalcul_haversine_m": 374.7839
+    },
+    {
+      "depart": "agdal",
+      "arrivee": "heri-es-souani",
+      "depart_lat_lon": [
+        33.8817728,
+        -5.559317
+      ],
+      "arrivee_lat_lon": [
+        33.8807973,
+        -5.5572796
+      ],
+      "distance_m": 275.99,
+      "recalcul_haversine_m": 275.988
+    },
+    {
+      "depart": "heri-es-souani",
+      "arrivee": "agdal",
+      "depart_lat_lon": [
+        33.8807973,
+        -5.5572796
+      ],
+      "arrivee_lat_lon": [
+        33.8817728,
+        -5.559317
+      ],
+      "distance_m": 275.99,
+      "recalcul_haversine_m": 275.988
+    },
+    {
+      "depart": "qara",
+      "arrivee": "moulay-ismail",
+      "depart_lat_lon": [
+        33.891017,
+        -5.5654262
+      ],
+      "arrivee_lat_lon": [
+        33.891171,
+        -5.562879
+      ],
+      "distance_m": 742.1,
+      "recalcul_haversine_m": 742.1045
+    },
+    {
+      "depart": "moulay-ismail",
+      "arrivee": "qara",
+      "depart_lat_lon": [
+        33.891171,
+        -5.562879
+      ],
+      "arrivee_lat_lon": [
+        33.891017,
+        -5.5654262
+      ],
+      "distance_m": 742.1,
+      "recalcul_haversine_m": 742.1045
+    },
+    {
+      "depart": "heri-es-souani",
+      "arrivee": "agdal",
+      "depart_lat_lon": [
+        33.8807973,
+        -5.5572796
+      ],
+      "arrivee_lat_lon": [
+        33.8817728,
+        -5.559317
+      ],
+      "distance_m": 275.99,
+      "recalcul_haversine_m": 275.988
+    },
+    {
+      "depart": "agdal",
+      "arrivee": "heri-es-souani",
+      "depart_lat_lon": [
+        33.8817728,
+        -5.559317
+      ],
+      "arrivee_lat_lon": [
+        33.8807973,
+        -5.5572796
+      ],
+      "distance_m": 275.99,
+      "recalcul_haversine_m": 275.988
+    },
+    {
+      "depart": "heri-es-souani",
+      "arrivee": "bou-inania",
+      "depart_lat_lon": [
+        33.8807973,
+        -5.5572796
+      ],
+      "arrivee_lat_lon": [
+        33.8950318,
+        -5.5653307
+      ],
+      "distance_m": 2351.66,
+      "recalcul_haversine_m": 2351.6603
+    },
+    {
+      "depart": "bou-inania",
+      "arrivee": "heri-es-souani",
+      "depart_lat_lon": [
+        33.8950318,
+        -5.5653307
+      ],
+      "arrivee_lat_lon": [
+        33.8807973,
+        -5.5572796
+      ],
+      "distance_m": 2351.66,
+      "recalcul_haversine_m": 2351.6603
+    }
+  ],
+  "reserves": {
+    "bab-mansour": {
+      "verdict_acces_public": "réserve ouverte",
+      "point_graphe_lat_lon": [
+        33.8928645,
+        -5.564607
+      ],
+      "ecart_raccordement_m": 31,
+      "segments_adjacents_point_graphe": [
+        [
+          [
+            33.8924811,
+            -5.5654684
+          ],
+          [
+            33.8928645,
+            -5.564607
+          ]
+        ],
+        [
+          [
+            33.8928645,
+            -5.564607
+          ],
+          [
+            33.8930229,
+            -5.5643797
+          ]
+        ]
+      ],
+      "corridors_a_examiner": [
+        {
+          "depart": "bab-mansour",
+          "arrivee": "dar-jamai",
+          "distance_m": 374.78,
+          "segments": 27
+        }
+      ],
+      "paires_orientees": [
+        {
+          "depart": "agdal",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 12
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 3
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 1
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 27
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 1
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "qara",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 12
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 3
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 27
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 1
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 12
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 21
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "qara",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 12
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 12
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 1
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 21
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "qara",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "qara",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "qara",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "qara",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 12
+        },
+        {
+          "depart": "qara",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        }
+      ],
+      "resultats_acceptes_a_examiner": [
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        }
+      ]
+    },
+    "agdal": {
+      "verdict_acces_public": "réserve ouverte",
+      "point_graphe_lat_lon": [
+        33.8817728,
+        -5.559317
+      ],
+      "ecart_raccordement_m": 81,
+      "segments_adjacents_point_graphe": [
+        [
+          [
+            33.8807846,
+            -5.558408
+          ],
+          [
+            33.8817728,
+            -5.559317
+          ]
+        ],
+        [
+          [
+            33.8817728,
+            -5.559317
+          ],
+          [
+            33.8818831,
+            -5.5591636
+          ]
+        ]
+      ],
+      "corridors_a_examiner": [
+        {
+          "depart": "agdal",
+          "arrivee": "heri-es-souani",
+          "distance_m": 275.99,
+          "segments": 5
+        }
+      ],
+      "paires_orientees": [
+        {
+          "depart": "agdal",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "qara",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "qara",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "qara",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        }
+      ],
+      "resultats_acceptes_a_examiner": [
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "moulay-ismail",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "moulay-ismail",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "moulay-ismail",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "bab-el-khemis"
+            ]
+          ]
+        }
+      ]
+    },
+    "qara": {
+      "verdict_acces_public": "réserve ouverte",
+      "point_graphe_lat_lon": [
+        33.891017,
+        -5.5654262
+      ],
+      "ecart_raccordement_m": 42,
+      "segments_adjacents_point_graphe": [
+        [
+          [
+            33.8905422,
+            -5.5659375
+          ],
+          [
+            33.891017,
+            -5.5654262
+          ]
+        ],
+        [
+          [
+            33.891017,
+            -5.5654262
+          ],
+          [
+            33.891338,
+            -5.5650663
+          ]
+        ]
+      ],
+      "corridors_a_examiner": [
+        {
+          "depart": "qara",
+          "arrivee": "moulay-ismail",
+          "distance_m": 742.1,
+          "segments": 60
+        }
+      ],
+      "paires_orientees": [
+        {
+          "depart": "agdal",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 35
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 9
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 43
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 35
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 2
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 35
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 44
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 16
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 2
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 42
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 18
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 43
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 11
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 35
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 9
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 9
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 43
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 44
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 42
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 43
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 9
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 60
+        },
+        {
+          "depart": "qara",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "qara",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "qara",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 16
+        },
+        {
+          "depart": "qara",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 18
+        },
+        {
+          "depart": "qara",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 11
+        },
+        {
+          "depart": "qara",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 0
+        },
+        {
+          "depart": "qara",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 60
+        }
+      ],
+      "resultats_acceptes_a_examiner": [
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "dar-jamai"
+            ],
+            [
+              "bou-inania",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "agdal"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "dar-jamai"
+            ],
+            [
+              "bou-inania",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "agdal"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "dar-jamai",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "qara"
+            ],
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "heri-es-souani"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bab-el-khemis"
+            ]
+          ]
+        }
+      ]
+    },
+    "heri-es-souani": {
+      "verdict_acces_public": "réserve ouverte",
+      "point_graphe_lat_lon": [
+        33.8807973,
+        -5.5572796
+      ],
+      "ecart_raccordement_m": 6,
+      "segments_adjacents_point_graphe": [
+        [
+          [
+            33.8807973,
+            -5.5572796
+          ],
+          [
+            33.8808359,
+            -5.557244
+          ]
+        ]
+      ],
+      "corridors_a_examiner": [
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "agdal",
+          "distance_m": 275.99,
+          "segments": 5
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bou-inania",
+          "distance_m": 2351.66,
+          "segments": 85
+        }
+      ],
+      "paires_orientees": [
+        {
+          "depart": "agdal",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 6
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 62
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 80
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 6
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 29
+        },
+        {
+          "depart": "agdal",
+          "arrivee": "qara",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 6
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 6
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "bab-el-khemis",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 62
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 18
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 67
+        },
+        {
+          "depart": "bab-mansour",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 80
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 18
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 3
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 85
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 51
+        },
+        {
+          "depart": "bou-inania",
+          "arrivee": "qara",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 18
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 6
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 3
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "dar-jamai",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "agdal",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 5
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 67
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 85
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 34
+        },
+        {
+          "depart": "heri-es-souani",
+          "arrivee": "qara",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 29
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bab-el-khemis",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bab-mansour",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 51
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "dar-jamai",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 34
+        },
+        {
+          "depart": "moulay-ismail",
+          "arrivee": "qara",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        },
+        {
+          "depart": "qara",
+          "arrivee": "agdal",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 6
+        },
+        {
+          "depart": "qara",
+          "arrivee": "bou-inania",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 18
+        },
+        {
+          "depart": "qara",
+          "arrivee": "heri-es-souani",
+          "lieu_en_extremite": true,
+          "segments_communs_aux_corridors": 4
+        },
+        {
+          "depart": "qara",
+          "arrivee": "moulay-ismail",
+          "lieu_en_extremite": false,
+          "segments_communs_aux_corridors": 33
+        }
+      ],
+      "resultats_acceptes_a_examiner": [
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "architecture-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "dar-jamai",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "artisanat-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "dar-jamai",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "bab-el-khemis"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "musees-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-1h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-3h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "references",
+          "scenario": "histoire-6h",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-el-khemis",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "qara",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "agdal"
+            ],
+            [
+              "agdal",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-simple",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "heri-es-souani"
+            ],
+            [
+              "heri-es-souani",
+              "bab-el-khemis"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "geographic",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "qara",
+              "bou-inania"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "network",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        },
+        {
+          "groupe": "witnesses",
+          "scenario": "temoin-arrivee-visitee",
+          "strategie": "personalized",
+          "liaisons": [
+            [
+              "bab-mansour",
+              "moulay-ismail"
+            ],
+            [
+              "moulay-ismail",
+              "qara"
+            ],
+            [
+              "bou-inania",
+              "dar-jamai"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

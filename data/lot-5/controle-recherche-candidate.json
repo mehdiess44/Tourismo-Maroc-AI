@@ -1,0 +1,330 @@
+{
+  "type": "controle_candidat_recherche_locale",
+  "model_run": false,
+  "questions": 24,
+  "answerable": 16,
+  "unknown": 8,
+  "answerable_with_top4_evidence": 16,
+  "results": [
+    {
+      "id": 1,
+      "status": "repondable",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "bab-el-khemis",
+        "bab-el-khemis-date"
+      ],
+      "evidence": [
+        "bab"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 2,
+      "status": "repondable",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "bab-el-khemis",
+        "bab-el-khemis-date"
+      ],
+      "evidence": [
+        "bab"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 3,
+      "status": "repondable",
+      "retrieved": [
+        "bab",
+        "bab-el-khemis-date",
+        "bab-decor",
+        "bab-el-khemis"
+      ],
+      "evidence": [
+        "bab"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 4,
+      "status": "repondable",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "bou-inania",
+        "dar"
+      ],
+      "evidence": [
+        "bab"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 5,
+      "status": "repondable",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "qara",
+        "unesco"
+      ],
+      "evidence": [
+        "bab"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 6,
+      "status": "repondable",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "bou-inania",
+        "moulay-ismail"
+      ],
+      "evidence": [
+        "bab"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 7,
+      "status": "repondable",
+      "retrieved": [
+        "bab-decor",
+        "bab",
+        "bou-inania",
+        "moulay-ismail"
+      ],
+      "evidence": [
+        "bab-decor"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 8,
+      "status": "repondable",
+      "retrieved": [
+        "bab-decor",
+        "bab",
+        "dar-tarifs",
+        "heri-es-souani"
+      ],
+      "evidence": [
+        "bab-decor"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 9,
+      "status": "repondable",
+      "retrieved": [
+        "unesco",
+        "bab",
+        "bou-inania",
+        "dar"
+      ],
+      "evidence": [
+        "unesco"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 10,
+      "status": "repondable",
+      "retrieved": [
+        "unesco",
+        "bou-inania",
+        "bab",
+        "bab-decor"
+      ],
+      "evidence": [
+        "unesco"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 11,
+      "status": "repondable",
+      "retrieved": [
+        "unesco",
+        "bab",
+        "bou-inania",
+        "moulay-ismail"
+      ],
+      "evidence": [
+        "unesco"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 12,
+      "status": "repondable",
+      "retrieved": [
+        "dar",
+        "dar-tarifs",
+        "zellige",
+        "agdal"
+      ],
+      "evidence": [
+        "dar"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 13,
+      "status": "repondable",
+      "retrieved": [
+        "zellige",
+        "bou-inania",
+        "moulay-ismail",
+        "dar"
+      ],
+      "evidence": [
+        "zellige"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 14,
+      "status": "repondable",
+      "retrieved": [
+        "artisanat",
+        "bab",
+        "bou-inania",
+        "agdal"
+      ],
+      "evidence": [
+        "artisanat"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 15,
+      "status": "repondable",
+      "retrieved": [
+        "artisanat",
+        "bab",
+        "moulay-ismail",
+        "qara"
+      ],
+      "evidence": [
+        "artisanat"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 16,
+      "status": "repondable",
+      "retrieved": [
+        "artisanat",
+        "bou-inania",
+        "moulay-ismail",
+        "heri-es-souani"
+      ],
+      "evidence": [
+        "artisanat"
+      ],
+      "evidence_rank": 1
+    },
+    {
+      "id": 17,
+      "status": "inconnu",
+      "retrieved": [
+        "dar-tarifs",
+        "dar",
+        "agdal",
+        "bab-decor"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    },
+    {
+      "id": 18,
+      "status": "inconnu",
+      "retrieved": [
+        "zellige",
+        "dar",
+        "dar-tarifs",
+        "agdal"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    },
+    {
+      "id": 19,
+      "status": "inconnu",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "bab-el-khemis-date",
+        "agdal"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    },
+    {
+      "id": 20,
+      "status": "inconnu",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "qara",
+        "unesco"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    },
+    {
+      "id": 21,
+      "status": "inconnu",
+      "retrieved": [
+        "bab",
+        "bab-decor",
+        "dar",
+        "dar-tarifs"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    },
+    {
+      "id": 22,
+      "status": "inconnu",
+      "retrieved": [
+        "agdal",
+        "dar",
+        "qara",
+        "bab"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    },
+    {
+      "id": 23,
+      "status": "inconnu",
+      "retrieved": [
+        "qara",
+        "bab",
+        "bab-decor",
+        "dar-tarifs"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    },
+    {
+      "id": 24,
+      "status": "inconnu",
+      "retrieved": [
+        "bou-inania",
+        "artisanat",
+        "bab",
+        "moulay-ismail"
+      ],
+      "evidence": [],
+      "evidence_rank": null
+    }
+  ]
+}

@@ -8,6 +8,9 @@ from pydantic import BaseModel, Field
 
 from tourismo.store import DATA, read_json
 
+SEARCH_TIME_MS = 800
+SEARCH_SOLUTION_LIMIT = 100
+
 Interest = Literal["architecture", "histoire", "musees", "artisanat"]
 
 
@@ -34,7 +37,7 @@ def opening(place, origin, duration, budget):
     # Exact date overrides avoid assuming recurring hours for Moroccan holidays.
     intervals = place.get("hours", {}).get(origin.date().isoformat())
     if intervals is None:
-        return [(0, budget - duration)], True
+        return ([(0, budget - duration)] if duration <= budget else []), True
     midnight = origin.replace(hour=0, minute=0, second=0, microsecond=0)
     offset = int((origin - midnight).total_seconds() // 60)
     windows = [(max(0, start - offset), min(budget, end - offset) - duration)
@@ -42,7 +45,13 @@ def opening(place, origin, duration, budget):
     return [(lo, hi) for lo, hi in windows if lo <= hi], False
 
 
-def verify(trip, origin, ordered, visits, paths, places):
+def restrict_starts(variable, ranges):
+    variable.SetRange(ranges[0][0], ranges[-1][1])
+    for (_, end), (begin, _) in zip(ranges, ranges[1:]):
+        variable.RemoveInterval(end + 1, begin - 1)
+
+
+def verify(trip, origin, ordered, visits, paths, places, arrival_start=None):
     elapsed = 0
     geometry = []
     steps = []
@@ -57,9 +66,10 @@ def verify(trip, origin, ordered, visits, paths, places):
             raise ValueError("Chemin absent")
         walking = travel(edge, trip.speed)
         arrived = elapsed + walking
-        started = arrived if terminal else visits[index]
-        duration = 0 if terminal else place["minutes"]
-        if not terminal:
+        visiting = not terminal or trip.arrival in trip.required
+        started = (arrived if arrival_start is None else arrival_start) if terminal else visits[index]
+        duration = place["minutes"] if visiting else 0
+        if visiting:
             windows, unknown = opening(place, origin, duration, trip.hours * 60)
             if identifier in used or not any(lo <= started <= hi for lo, hi in windows):
                 raise ValueError("Étape répétée ou horaire incompatible")
@@ -102,19 +112,32 @@ def plan(trip, network=None, strategy="personalized"):
     if origin.hour * 60 + origin.minute + budget > 1440:
         return failure("invalid", "La promenade doit se terminer le jour du départ.")
     direct = paths.get(trip.departure, {}).get(trip.arrival)
-    if direct is None or travel(direct, trip.speed) > budget:
-        return failure("infeasible", "La marche directe dépasse le budget ou aucun chemin n’est disponible.")
+    if direct is None:
+        return failure("infeasible", "Aucun chemin piéton ne relie le départ et l’arrivée dans le réseau.")
+    direct_minutes = travel(direct, trip.speed)
+    if direct_minutes > budget:
+        return failure("infeasible", "La marche directe dépasse le budget.")
+
+    required_minutes = sum(places[identifier]["minutes"] for identifier in trip.required)
+    if direct_minutes + required_minutes > budget:
+        return failure("infeasible", "La marche et les visites obligatoires dépassent le budget.")
+
+    arrival_windows = None
+    if trip.arrival in trip.required:
+        arrival_windows, _ = opening(places[trip.arrival], origin, places[trip.arrival]["minutes"], budget)
+        if not any(latest >= direct_minutes for _, latest in arrival_windows):
+            return failure("infeasible", "La visite obligatoire à l’arrivée ne tient pas dans les horaires ou le budget.")
 
     candidates = []
     windows = {}
     for identifier, place in places.items():
-        if identifier not in trip.required and identifier in {trip.departure, trip.arrival}:
+        if identifier == trip.arrival or (identifier == trip.departure and identifier not in trip.required):
             continue
         available, _ = opening(place, origin, place["minutes"], budget)
         if available and identifier in paths.get(trip.departure, {}) and trip.arrival in paths.get(identifier, {}):
             candidates.append(identifier)
             windows[identifier] = available
-    if set(trip.required) - windows.keys():
+    if set(trip.required).difference(windows, {trip.arrival}):
         return failure("infeasible", "Une étape obligatoire est fermée ou inaccessible.")
 
     ids = [trip.departure, *candidates, trip.arrival]
@@ -144,25 +167,30 @@ def plan(trip, network=None, strategy="personalized"):
     for node, identifier in enumerate(candidates, 1):
         index = manager.NodeToIndex(node)
         variable = clock.CumulVar(index)
-        ranges = windows[identifier]
-        variable.SetRange(ranges[0][0], ranges[-1][1])
-        for (_, end), (begin, _) in zip(ranges, ranges[1:]):
-            variable.RemoveInterval(end + 1, begin - 1)
+        restrict_starts(variable, windows[identifier])
         routing.AddVariableMinimizedByFinalizer(variable)
         if identifier not in trip.required:
             matches = len(set(trip.interests).intersection(places[identifier]["interests"]))
             penalty = 8 + 80 * matches if strategy == "personalized" and trip.interests else 40
             routing.AddDisjunction([index], penalty)
-    routing.AddVariableMinimizedByFinalizer(clock.CumulVar(routing.End(0)))
+    end = clock.CumulVar(routing.End(0))
+    if arrival_windows is not None:
+        restrict_starts(end, arrival_windows)
+    routing.AddVariableMinimizedByFinalizer(end)
     config = pywrapcp.DefaultRoutingSearchParameters()
     config.first_solution_strategy = routing_enums_pb2.FirstSolutionStrategy.PARALLEL_CHEAPEST_INSERTION
-    config.solution_limit = 100
-    config.time_limit.FromMilliseconds(800)
+    config.solution_limit = SEARCH_SOLUTION_LIMIT
+    config.time_limit.FromMilliseconds(SEARCH_TIME_MS)
     result = routing.SolveWithParameters(config)
     if result is None:
-        if routing.status() == routing_enums_pb2.RoutingSearchStatus.ROUTING_INFEASIBLE:
+        status = routing.status()
+        if status == routing_enums_pb2.RoutingSearchStatus.ROUTING_INFEASIBLE:
             return failure("infeasible", "Aucun parcours ne respecte les contraintes.")
-        return failure("no_solution", "Aucun parcours trouvé dans le temps de calcul.")
+        if status == routing_enums_pb2.RoutingSearchStatus.ROUTING_INVALID:
+            return failure("invalid_solution", "Erreur technique dans la configuration du calcul.")
+        if status == routing_enums_pb2.RoutingSearchStatus.ROUTING_FAIL_TIMEOUT:
+            return failure("no_solution", "Limite de calcul atteinte sans parcours trouvé.")
+        return failure("no_solution", "La recherche n’a trouvé aucun parcours.")
     order, starts = [], []
     current = result.Value(routing.NextVar(routing.Start(0)))
     while not routing.IsEnd(current):
@@ -170,6 +198,7 @@ def plan(trip, network=None, strategy="personalized"):
         starts.append(result.Value(clock.CumulVar(current)))
         current = result.Value(routing.NextVar(current))
     try:
-        return verify(trip, origin, order, starts, paths, places)
+        arrival_start = result.Value(end) if arrival_windows is not None else None
+        return verify(trip, origin, order, starts, paths, places, arrival_start)
     except ValueError:
-        return failure("invalid_solution", "Le contrôle indépendant a refusé le parcours.")
+        return failure("invalid_solution", "Erreur technique lors de la vérification du parcours calculé.")

@@ -4,7 +4,7 @@
     "name": "Bab Mansour",
     "aliases": [
       "Bab Mansour Laalej",
-      "Bab el-Mansour"
+      "Bab El Mansour"
     ],
     "interests": [
       "architecture",
@@ -13,28 +13,46 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "La porte est connue sous le nom de Bab Mansour Laalej.",
+        "text": "La porte de Bab Mansour se trouve devant la place El Hédim.",
         "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
-        "passage": "Titre et notice du monument",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29"
       },
       {
-        "text": "La porte se trouve devant la place El Hédim.",
+        "text": "Le Conseil préfectoral attribue la construction à Moulay Ismaïl.",
         "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
-        "passage": "Notice du monument, premier paragraphe",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29"
       },
       {
-        "text": "Le Conseil préfectoral du tourisme date l’achèvement de la porte de 1732, sous Moulay Abdellah.",
+        "text": "Selon la notice « Bab Mansour Laalej » du Conseil préfectoral du tourisme de Meknès, Moulay Abdellah a achevé la porte en 1732.",
         "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
-        "passage": "Notice du monument, premier paragraphe",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-30"
       },
       {
-        "text": "L’ouverture forme un arc brisé et la porte est ornée d’une mosaïque polychrome.",
+        "text": "L’ouverture mesure huit mètres de hauteur selon le Conseil préfectoral.",
         "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
-        "passage": "Description architecturale de la porte",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Le Conseil préfectoral décrit un arc brisé.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "La mosaïque décrite par le Conseil préfectoral est à dominante verte.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur l’ornementation et les colonnes",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "La notice décrit des colonnes en marbre blanc.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Notice, paragraphe sur l’ornementation et les colonnes",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -44,8 +62,7 @@
     "id": "bou-inania",
     "name": "Médersa Bou Inania de Meknès",
     "aliases": [
-      "Medersa Bou Inania",
-      "Al Madrasa Bouanania"
+      "Médersa Bou Inania"
     ],
     "interests": [
       "architecture",
@@ -54,10 +71,28 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "La médersa était une école coranique au centre de la médina. Sa cour est décorée de zelliges, de plâtre ciselé et de bois sculpté.",
+        "text": "Le Conseil préfectoral du tourisme décrit la médersa Bou Inania de Meknès comme une école coranique au centre de la médina.",
         "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
-        "passage": "Notice, description de l’édifice et de sa cour",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "Selon le Conseil préfectoral, Abou Inan a achevé la médersa.",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "La cour présente un décor de zelliges.",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "La notice décrit du bois de cèdre sculpté dans la cour.",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -81,10 +116,16 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "Le mausolée conserve la tombe de Moulay Ismaïl aux côtés de membres de sa famille.",
+        "text": "Moulay Ismaïl repose dans le mausolée aux côtés de membres de sa famille.",
         "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
-        "passage": "Notice, description des tombeaux royaux",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, premier paragraphe, passage sur les tombeaux royaux",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Des patios conduisent à la cour des ablutions.",
+        "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+        "passage": "Notice, premier paragraphe, passage sur les tombeaux royaux",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -99,8 +140,7 @@
     "id": "heri-es-souani",
     "name": "Héri es-Souani",
     "aliases": [
-      "Heri Souani",
-      "Greniers royaux"
+      "Heri Souani"
     ],
     "interests": [
       "architecture",
@@ -109,10 +149,22 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "Le complexe comprend Dar Al Ma, la maison de l’eau, et des greniers organisés en séries d’arcades.",
+        "text": "Dar Al Ma est la partie couverte du complexe Héri es-Souani.",
         "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
-        "passage": "Notice, les deux parties du complexe",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Le Conseil préfectoral décrit dix salles de puits dans Dar Al Ma.",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Les greniers comportent plusieurs séries d’arcades.",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -122,8 +174,7 @@
     "id": "dar-jamai",
     "name": "Dar Jamaï",
     "aliases": [
-      "Dar Jamai",
-      "Musée de la musique"
+      "Dar Jamai"
     ],
     "interests": [
       "architecture",
@@ -133,10 +184,22 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "Dar Jamaï accueille le Musée national de la musique.",
+        "text": "Le palais Dar Jamaï était à l’origine une résidence privée.",
         "url": "https://fnm.ma/museums/37",
-        "passage": "Présentation du Musée national de la musique",
-        "checked_on": "2026-11-22"
+        "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "La Fondation nationale des musées date la construction de cette résidence de 1882.",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Le palais abrite le Musée national de la musique à Meknès.",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -145,10 +208,7 @@
   {
     "id": "bab-el-khemis",
     "name": "Bab El Khemis",
-    "aliases": [
-      "Bab Lakhmis",
-      "Bab Khémis"
-    ],
+    "aliases": [],
     "interests": [
       "architecture",
       "histoire"
@@ -156,10 +216,22 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "Le Conseil préfectoral identifie Bab El Khemis comme l’ancienne entrée principale du quartier des jardins et de l’ancien mellah.",
+        "text": "Bab El Khemis servait d’entrée principale au quartier des jardins.",
         "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
-        "passage": "Notice, premier paragraphe",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, entrée du quartier des jardins et du mellah",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "La porte donnait aussi accès à l’ancien mellah, selon le Conseil préfectoral.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+        "passage": "Notice, entrée du quartier des jardins et du mellah",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Le Conseil préfectoral date la porte de 1687 d’après son inscription.",
+        "url": "https://visit-meknes.com/fr/le-tour-des-remparts/",
+        "passage": "Le Tour des Remparts, paragraphe sur Bab el Khemis",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -178,10 +250,34 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "Le bassin Agdal, aussi appelé Sahrij Souani, est un réservoir de l’époque ismaïlienne situé à proximité des greniers.",
+        "text": "Le Conseil préfectoral du tourisme décrit Sahrij Souani comme un réservoir d’eau d’époque ismaïlienne.",
         "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
-        "passage": "Notice, situation et fonction du bassin",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La carte du Conseil préfectoral du tourisme identifie Sahrij Souani comme le bassin Agdal.",
+        "url": "https://visit-meknes.com/en/wp-content/uploads/2019/10/Flyer-Tour-des-remparts-Ang.pdf",
+        "passage": "Carte et légende, page 2 du PDF, repère 4, Sahrij Souani (Agdal Basin)",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "Le Conseil préfectoral le situe au nord-ouest des greniers.",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Les dimensions indiquées par le Conseil préfectoral sont de 149 mètres sur 319.",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Les norias de Dar Al Ma alimentaient à l’origine le bassin.",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Notice, paragraphes sur le réservoir et son alimentation",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -192,7 +288,7 @@
     "name": "Prison Qara",
     "aliases": [
       "Habs Qara",
-      "Kara"
+      "Prison de Qara"
     ],
     "interests": [
       "histoire"
@@ -200,10 +296,22 @@
     "kind": "monument",
     "facts": [
       {
-        "text": "Habs Qara est un ensemble souterrain de la kasbah ismaïlienne. Le Conseil préfectoral décrit trois salles à arcades et voûtes.",
+        "text": "Habs Qara est un ensemble souterrain de la kasbah ismaïlienne.",
         "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
-        "passage": "Notice, localisation et description des salles",
-        "checked_on": "2026-11-22"
+        "passage": "Notice, localisation du souterrain et description des salles",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Le Conseil préfectoral décrit trois salles.",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Notice, localisation du souterrain et description des salles",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "La notice décrit des arcades dans ces salles.",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Notice, localisation du souterrain et description des salles",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [],
@@ -225,10 +333,34 @@
     "kind": "artisanat",
     "facts": [
       {
-        "text": "La Maison de l’Artisan répertorie la poterie parmi les métiers présents dans la région Fès-Meknès.",
+        "text": "La Maison de l’Artisan cite le vase parmi les formes de poterie.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Décoration, La poterie, page 6 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La Maison de l’Artisan décrit des motifs géométriques sur certaines poteries rurales.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Décoration, La poterie, page 6 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "L’argile fait partie des matières employées dans la poterie décrite par la Maison de l’Artisan.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Décoration, La poterie, page 6 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La Maison de l’Artisan répertorie la poterie à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah.",
         "url": "https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/",
-        "passage": "Ligne Ensemble d’Artisanat de Fès",
-        "checked_on": "2026-11-22"
+        "passage": "Tableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "Le Musée national de la céramique à Safi conserve des pièces de poterie du Maroc.",
+        "url": "https://fnm.ma/museums/29",
+        "passage": "À propos du musée, description de la collection",
+        "checked_on": "2026-11-30"
       }
     ],
     "related": [],
@@ -245,10 +377,28 @@
     "kind": "artisanat",
     "facts": [
       {
-        "text": "L’Ensemble d’Artisanat de Fès répertorie le tapis et la teinture.",
+        "text": "La Maison de l’Artisan distingue les tapis noués et les tapis tissés.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Décoration, Le tapis et La matière de nos âmes, pages 5–6 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La laine est une matière employée dans les tapis décrits par la Maison de l’Artisan.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Décoration, Le tapis et La matière de nos âmes, pages 5–6 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La Maison de l’Artisan répertorie la teinture liée aux tapis à l’Ensemble d’Artisanat de Fès.",
         "url": "https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/",
-        "passage": "Ligne Ensemble d’Artisanat de Fès",
-        "checked_on": "2026-11-22"
+        "passage": "Tableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "Le musée Dar Si Saïd à Marrakech présente des tapis citadins et ruraux.",
+        "url": "https://fnm.ma/museums/30",
+        "passage": "Nos collections, paragraphe sur les tapis citadins et ruraux",
+        "checked_on": "2026-11-30"
       }
     ],
     "related": [],
@@ -259,16 +409,30 @@
     "name": "Babouches",
     "aliases": [
       "Babouche",
-      "Baboucherie"
+      "Baboucherie",
+      "Belgha",
+      "Cherbil"
     ],
     "interests": [],
     "kind": "artisanat",
     "facts": [
       {
-        "text": "La Maison de l’Artisan répertorie la baboucherie au Foundouk Sbitryine à Fès.",
+        "text": "La brochure de la Maison de l’Artisan cite les belghas parmi les babouches.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Habillement, Le caftan, page 12 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La brochure de la Maison de l’Artisan cite les cherbils parmi les babouches.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Habillement, Le caftan, page 12 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La Maison de l’Artisan répertorie la baboucherie au Foundouk Sbitryine, dans l’ancienne médina de Fès.",
         "url": "https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/",
-        "passage": "Ligne Foundouk Sbitryine",
-        "checked_on": "2026-11-22"
+        "passage": "Tableau Fès, Foundouk Sbitryine, Produits et Adresse",
+        "checked_on": "2026-11-30"
       }
     ],
     "related": [],
@@ -285,10 +449,28 @@
     "kind": "artisanat",
     "facts": [
       {
-        "text": "Des décors en zellige sont documentés à Dar Jamaï, à Meknès.",
-        "url": "https://commons.wikimedia.org/wiki/Category:Zellij_in_Dar_Jamai,_Meknes",
-        "passage": "Photographies classées dans la catégorie dédiée à Dar Jamaï",
-        "checked_on": "2026-11-22"
+        "text": "La Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé le zellige.",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée, paragraphe de la restauration lancée en 2019",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "Le zellige compose des décors par l’assemblage de formes et de couleurs.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Architecture et décoration, L’art du zellige, page 13 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "Le zellige peut orner un bassin.",
+        "url": "https://mda.gov.ma/wp-content/uploads/2024/08/BrochureFR-20121_compressed-1.pdf",
+        "passage": "Architecture et décoration, L’art du zellige, page 13 du PDF",
+        "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La Maison de l’Artisan répertorie le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah.",
+        "url": "https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/",
+        "passage": "Tableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse",
+        "checked_on": "2026-11-30"
       }
     ],
     "related": [

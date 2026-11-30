@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "type": "repetition_export_de_a",
+  "sha_source": "cc894423b8127391de6e98dd7a7c193879f0cee6",
+  "base_source": "tourismo-lot8-a/tourismo",
+  "port_source": 15482,
+  "base_cible": "tourismo-lot8-restauration/tourismo_restore",
+  "port_cible": 15483,
+  "cible_vierge": true,
+  "creation": "createdb -U tourismo -T template0 -O tourismo tourismo_restore",
+  "archive_locale": "output/lot-8/recette-a.dump",
+  "octets": 9693,
+  "sha256": "9e484dca8f03bda2f10b64e453c8ba30e32ca02552e4428b5fc88d6f8832256e",
+  "empreinte_verifiee_dans_la_cible": true,
+  "format": "pg_dump custom",
+  "export": "pg_dump -U tourismo -d tourismo -Fc --file=/tmp/recette-a.dump",
+  "restauration": "pg_restore --exit-on-error --single-transaction --no-owner --no-privileges -U tourismo -d tourismo_restore /tmp/tourismo.dump",
+  "postgresql": "17.5 (Debian 17.5-1.pgdg110+1)",
+  "postgis": "3.5.2",
+  "version_pg_dump": "pg_dump (PostgreSQL) 17.5 (Debian 17.5-1.pgdg110+1)",
+  "lignes": "12",
+  "premier_essai": "Le schéma tiger préchargé est entré en conflit. Nouvelle cible créée depuis template0."
+}

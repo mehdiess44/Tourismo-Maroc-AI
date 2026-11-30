@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "git_commit": "cc894423b8127391de6e98dd7a7c193879f0cee6",
+  "pc": "A",
+  "systeme": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "python": "3.13.3",
+  "dependances": {
+    "torch": "2.9.1+cpu",
+    "torchvision": "0.24.1+cpu",
+    "ortools": "9.15.6755",
+    "pytest": "9.2.0",
+    "psycopg": "3.3.9",
+    "fastapi": "0.165.0",
+    "onnxruntime": "1.32.0",
+    "uvicorn": "0.55.0",
+    "streamlit": "1.67.0",
+    "requests": "2.34.2"
+  },
+  "assets": {
+    "data/catalog.json": {
+      "octets": 18444,
+      "sha256": "c7846720589468061b3a47e182a362e9756266d88c420f39299da4226914473f"
+    },
+    "data/network.json": {
+      "octets": 74589,
+      "sha256": "57140f8a1991293aad1082dd27f256fe1918c815880f954e6e41e42b0b7d4e83"
+    },
+    "data/streets.geojson": {
+      "octets": 1240192,
+      "sha256": "111c2d83a332937efaa2f6919945e323e921fc6643bd9ee2e1a1e42a22c2b369"
+    },
+    "data/lot-6/scenarios.json": {
+      "octets": 8351,
+      "sha256": "70143a7709f24df3790d7cf64403a3e89885cb483038ec28d1d49be59a077e46"
+    },
+    "artifacts/vision.json": {
+      "octets": 390058,
+      "sha256": "d7fa92bb991efed4f3f22325de02eabb7a49f65eb41531a2bf4438c6dacd1434"
+    },
+    "artifacts/vision.onnx": {
+      "octets": 89117001,
+      "sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    }
+  },
+  "base_api": "tourismo-lot8-restauration",
+  "health": {
+    "status": "ok",
+    "vision_configured": true,
+    "network_ready": true
+  },
+  "entity_ids": [
+    "bab-mansour",
+    "bou-inania",
+    "moulay-ismail",
+    "heri-es-souani",
+    "dar-jamai",
+    "bab-el-khemis",
+    "agdal",
+    "qara",
+    "poterie",
+    "tapis",
+    "babouches",
+    "zellige"
+  ],
+  "lieux": [
+    "bab-mansour",
+    "bou-inania",
+    "moulay-ismail",
+    "heri-es-souani",
+    "dar-jamai",
+    "agdal",
+    "qara",
+    "bab-el-khemis"
+  ],
+  "geometries_srid_4326": [
+    "bab-mansour",
+    "bou-inania",
+    "moulay-ismail",
+    "heri-es-souani",
+    "dar-jamai",
+    "bab-el-khemis",
+    "agdal",
+    "qara"
+  ],
+  "preuves": {
+    "bab_mansour": {
+      "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+      "text": "La porte de Bab Mansour se trouve devant la place El Hédim.",
+      "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
+      "checked_on": "2026-11-29"
+    },
+    "zellige": {
+      "url": "https://fnm.ma/museums/37",
+      "text": "La Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé le zellige.",
+      "passage": "À propos du musée, paragraphe de la restauration lancée en 2019",
+      "checked_on": "2026-11-30"
+    },
+    "lieu_associe": "dar-jamai"
+  },
+  "fiche_404": {
+    "detail": "Fiche introuvable."
+  },
+  "photo_invalide": {
+    "http": 422,
+    "response": {
+      "detail": "Impossible de lire cette photo."
+    }
+  },
+  "photo_autorisee": {
+    "id": "commons-152724069",
+    "sha256": "b72c679d9c5764c12e203a23efbfd6b0775f89c9dcb51dbdc6395daebd8d727a",
+    "http": 200,
+    "response": {
+      "status": "candidate",
+      "candidates": [
+        {
+          "id": "bab-mansour",
+          "score": 0.9155676364898682
+        },
+        {
+          "id": "heri-es-souani",
+          "score": 0.7880370616912842
+        }
+      ]
+    }
+  },
+  "temoins": [
+    {
+      "id": "direct",
+      "http": 200,
+      "status": "ok",
+      "minutes": 48,
+      "reason": null
+    },
+    {
+      "id": "impossible",
+      "http": 200,
+      "status": "infeasible",
+      "minutes": null,
+      "reason": "La marche et les visites obligatoires dépassent le budget."
+    },
+    {
+      "id": "ouverture_inconnue",
+      "http": 200,
+      "status": "ok",
+      "minutes": 160,
+      "reason": null
+    }
+  ]
+}

@@ -68,3 +68,23 @@ def test_twenty_successive_requests():
     for _ in range(20):
         response = client.post("/itineraries", json=base)
         assert response.status_code == 200 and response.json()["status"] == "ok"
+
+@pytest.mark.parametrize("strategy", ["geographic", "network", "personalized"])
+def test_required_arrival_is_a_single_last_visit(strategy):
+    places = {key: deepcopy(network["places"][key]) for key in ("bab-mansour", "dar-jamai")}
+    places["dar-jamai"]["hours"] = {"2026-11-22": [[630, 720]]}
+    data = {"places": places, "paths": {"bab-mansour": {"dar-jamai": {
+        "meters": 650, "geometry": [places["bab-mansour"]["position"], places["dar-jamai"]["position"]],
+    }}}}
+    trip = Trip(**base, required=["dar-jamai"])
+    route = plan(trip, data, strategy)
+    assert route["status"] == "ok"
+    assert len(route["steps"]) == 1
+    stop = route["steps"][0]
+    assert (stop["id"], stop["walk"], stop["wait"], stop["visit"]) == ("dar-jamai", 10, 20, 40)
+    assert (stop["start"][11:16], stop["end"][11:16], route["minutes"]) == ("10:30", "11:10", 70)
+    short = Trip(**(base | {"hours": 1}), required=["dar-jamai"])
+    assert plan(short, data, strategy)["status"] == "infeasible"
+    places["dar-jamai"]["hours"] = {"2026-11-22": []}
+    assert plan(trip, data, strategy)["status"] == "infeasible"
+    assert plan(Trip(**base), data, strategy)["steps"][-1]["visit"] == 0
