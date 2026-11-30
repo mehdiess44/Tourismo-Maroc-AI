@@ -2,7 +2,7 @@
 1;Devant quelle place se trouve Bab Mansour ?;repondable;La place El Hédim.;bab;;;;;;;;;;;
 2;Quel sultan fit construire Bab Mansour ?;repondable;Moulay Ismaïl;bab;;;;;;;;;;;
 3;Qui acheva Bab Mansour ?;repondable;Moulay Abdellah;bab;;;;;;;;;;;
-4;En quelle année Bab Mansour a-t-elle été achevée ?;repondable;1732;bab;;;;;;;;;;;
+4;Selon la notice « Bab Mansour Laalej », en quelle année Moulay Abdellah a-t-il achevé la porte ?;repondable;1732, selon la notice « Bab Mansour Laalej ».;bab;;;;;;;;;;;
 5;Quelle est la hauteur de l’ouverture de Bab Mansour ?;repondable;Huit mètres;bab;;;;;;;;;;;
 6;Quelle forme a l’arc de Bab Mansour ?;repondable;Arc brisé;bab;;;;;;;;;;;
 7;Quelle couleur domine la mosaïque de Bab Mansour ?;repondable;Vert;bab-decor;;;;;;;;;;;
@@ -13,13 +13,13 @@
 12;Quel musée se trouve au palais Dar Jamaï ?;repondable;Musée national de la musique;dar;;;;;;;;;;;
 13;Où trouve-t-on des décors de zellige documentés à Meknès ?;repondable;Dar Jamaï;zellige;;;;;;;;;;;
 14;Quel lieu du boulevard Allal Ben Abdellah, à Fès, répertorie la poterie et le zellige selon la Maison de l’Artisan ?;repondable;Ensemble d’Artisanat de Fès;artisanat;;;;;;;;;;;
-15;Quelle pratique liée aux tapis est répertoriée à l’Ensemble d’Artisanat de Fès ?;repondable;Tapis-teinture;artisanat;;;;;;;;;;;
-16;Dans quel lieu la Maison de l’Artisan répertorie-t-elle la baboucherie ?;repondable;Foundouk Sbitryine;artisanat;;;;;;;;;;;
-17;Quel tarif adulte était affiché à Dar Jamaï le jour de sa réouverture en mars 2022 ?;inconnu;;;;;;;;;;;;;
-18;Combien de tesselles comporte le zellige de Dar Jamaï ?;inconnu;;;;;;;;;;;;;
+15;Quelle pratique liée aux tapis est répertoriée à l’Ensemble d’Artisanat de Fès ?;repondable;La teinture.;artisanat;;;;;;;;;;;
+16;Dans quel lieu de l’ancienne médina de Fès la Maison de l’Artisan répertorie-t-elle la baboucherie ?;repondable;Foundouk Sbitryine;artisanat;;;;;;;;;;;
+17;Quel tarif pour les adultes de plus de 18 ans était affiché à Dar Jamaï le jour de la réouverture du musée en mars 2022 ?;inconnu;;;;;;;;;;;;;
+18;Combien de tesselles compte le décor de zellige conservé lors de la restauration du palais Dar Jamaï ?;inconnu;;;;;;;;;;;;;
 19;Quel est le nom de chaque artisan qui a travaillé sur Bab Mansour ?;inconnu;;;;;;;;;;;;;
 20;Quelle est la largeur exacte de l’arc de Bab Mansour ?;inconnu;;;;;;;;;;;;;
-21;Quel est le nombre annuel de visiteurs de Bab Mansour ?;inconnu;;;;;;;;;;;;;
+21;Combien de personnes ont visité Bab Mansour en 2025 ?;inconnu;;;;;;;;;;;;;
 22;Quel était le débit d’eau alimentant le bassin Agdal à l’époque ismaïlienne ?;inconnu;;;;;;;;;;;;;
 23;Quel horaire exceptionnel de fermeture est annoncé pour la prison Qara le 1er janvier 2027 ?;inconnu;;;;;;;;;;;;;
-24;Quel atelier a fabriqué cette babouche sans photo ni provenance ?;inconnu;;;;;;;;;;;;;
+24;Quel atelier a fabriqué une paire de babouches, d’après la seule mention « baboucherie » au Foundouk Sbitryine dans l’annuaire ?;inconnu;;;;;;;;;;;;;

@@ -10,9 +10,11 @@
         "passage_id": "bab"
       },
       {
-        "text": "Bab el-Mansour",
-        "passage_id": "bab",
-        "notes": "Variante de recherche. Vérifier la graphie ou le périmètre du nom pendant la revue."
+        "text": "Bab El Mansour",
+        "passage_id": "bab-remparts",
+        "url": "https://visit-meknes.com/fr/le-tour-des-remparts/",
+        "passage": "Bab Mansour, paragraphe sur la hauteur globale",
+        "checked_on": "2026-11-30"
       }
     ],
     "aliases_to_check": [],
@@ -28,10 +30,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Le premier paragraphe place explicitement la porte devant la place, à Meknès."
         }
       },
       {
@@ -45,27 +47,33 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice nomme Moulay Ismaïl comme constructeur ; l'attribution à cet organisme est fidèle."
         }
       },
       {
         "id": "bab-mansour-3",
-        "text": "Selon cette notice, Moulay Abdellah a achevé la porte en 1732.",
+        "text": "Selon la notice « Bab Mansour Laalej » du Conseil préfectoral du tourisme de Meknès, Moulay Abdellah a achevé la porte en 1732.",
         "passage_id": "bab",
         "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
         "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-11-30",
         "review": {
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "à préciser",
+          "reason": "La notice citée indique bien 1732, mais la rubrique pratique de cette même page donne 1731 comme « date d'ouverture », [Le Tour des Remparts][remparts] donne **1731 comme année d'achèvement**, et la [page de visite du Conseil][visiter] donne **1723** ; une [autre page du Conseil][bab-2022] donne 1732. Conserver la nuance « selon cette notice » ou arbitrer la date avant toute réponse historique sans réserve."
+        },
+        "previous_text": "Selon cette notice, Moulay Abdellah a achevé la porte en 1732.",
+        "candidate_review": {
+          "reviewer": "Codex pour A",
+          "checked_on": "2026-11-30",
+          "decision": "soumis à B"
         }
       },
       {
@@ -79,10 +87,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Le texte précise « 8 m de hauteur » pour **l'ouverture**, sans confondre avec la hauteur totale de la porte."
         }
       },
       {
@@ -96,10 +104,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "L'ouverture est décrite sous forme d'arc brisé."
         }
       },
       {
@@ -113,10 +121,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Le second paragraphe précise que le fond de mosaïque polychrome a le vert pour couleur dominante."
         }
       },
       {
@@ -130,10 +138,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Le même paragraphe mentionne des colonnes massives de marbre blanc."
         }
       }
     ],
@@ -167,19 +175,25 @@
     "facts": [
       {
         "id": "bou-inania-1",
-        "text": "La médersa de Meknès était une école coranique au centre de la médina.",
+        "text": "Le Conseil préfectoral du tourisme décrit la médersa Bou Inania de Meknès comme une école coranique au centre de la médina.",
         "passage_id": "bou-inania",
         "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
         "passage": "Notice, premier paragraphe puis description de la cour",
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-11-30",
         "review": {
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "à préciser",
+          "reason": "La source situe bien l'édifice à **Meknès** et le décrit comme école coranique au centre de la médina, mais emploie le présent « est ». Remplacer « était » par « est décrite comme » ou documenter la cessation de la fonction scolaire."
+        },
+        "previous_text": "La médersa de Meknès était une école coranique au centre de la médina.",
+        "candidate_review": {
+          "reviewer": "Codex pour A",
+          "checked_on": "2026-11-30",
+          "decision": "soumis à B"
         }
       },
       {
@@ -193,10 +207,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice dit que son fils Abou Inan l'a achevée ; l'attribution est explicite."
         }
       },
       {
@@ -210,10 +224,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Les murs de la cour sont décrits comme tapissés de zelliges."
         }
       },
       {
@@ -227,10 +241,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Le passage sur les murs de la cour mentionne les sculptures sur bois de cèdre."
         }
       }
     ],
@@ -258,10 +272,10 @@
         "author": "Codex pour A",
         "prepared_on": "2026-11-29",
         "reviewer_expected": "B",
-        "reviewer": null,
-        "reviewed_on": null,
-        "decision": "en_attente",
-        "reason": null
+        "reviewer": "B",
+        "reviewed_on": "2026-11-30",
+        "decision": "validé",
+        "reason": "Horaire affiché par la source à la date de la revue. Disponibilité effective à recontrôler avant visite."
       }
     }
   },
@@ -289,10 +303,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice situe les tombeaux royaux et dit qu'il repose entouré de membres de sa famille."
         }
       },
       {
@@ -306,10 +320,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice décrit une enfilade de patios conduisant à la cour aux ablutions."
         }
       }
     ],
@@ -335,10 +349,10 @@
         "author": "Codex pour A",
         "prepared_on": "2026-11-29",
         "reviewer_expected": "B",
-        "reviewer": null,
-        "reviewed_on": null,
-        "decision": "en_attente",
-        "reason": null
+        "reviewer": "B",
+        "reviewed_on": "2026-11-30",
+        "decision": "validé",
+        "reason": "Horaire affiché par la source à la date de la revue. Disponibilité effective à recontrôler avant visite."
       }
     }
   },
@@ -371,10 +385,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice du complexe à deux parties désigne Dar Al Ma comme partie couverte ; elle distingue les greniers."
         }
       },
       {
@@ -388,10 +402,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Le passage Dar Al Ma donne dix salles de puits."
         }
       },
       {
@@ -405,10 +419,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La seconde partie de la notice attribue explicitement les séries d'arcades aux greniers."
         }
       }
     ],
@@ -454,10 +468,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La FNM indique l'origine résidentielle du bâtiment."
         }
       },
       {
@@ -471,10 +485,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La FNM donne exactement 1882 ; c'est une attribution à cette notice."
         }
       },
       {
@@ -488,10 +502,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La FNM nomme le musée actuel et donne son adresse à Meknès ; le palais et le musée sont bien distingués."
         }
       }
     ],
@@ -519,10 +533,10 @@
         "author": "Codex pour A",
         "prepared_on": "2026-11-29",
         "reviewer_expected": "B",
-        "reviewer": null,
-        "reviewed_on": null,
-        "decision": "en_attente",
-        "reason": null
+        "reviewer": "B",
+        "reviewed_on": "2026-11-30",
+        "decision": "validé",
+        "reason": "Horaire affiché par la source à la date de la revue. Disponibilité effective à recontrôler avant visite."
       }
     }
   },
@@ -553,10 +567,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice emploie l'imparfait et qualifie la porte d'entrée principale de la ville des jardins."
         }
       },
       {
@@ -570,10 +584,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La même phrase rattache la porte à l'ancien mellah."
         }
       },
       {
@@ -587,10 +601,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La page des remparts dit explicitement « datée par son inscription de 1687 (1098 de l'hégire) »."
         }
       }
     ],
@@ -627,19 +641,25 @@
     "facts": [
       {
         "id": "agdal-1",
-        "text": "Le bassin Agdal, aussi appelé Sahrij Souani, est un réservoir d’eau d’époque ismaïlienne.",
+        "text": "Le Conseil préfectoral du tourisme décrit Sahrij Souani comme un réservoir d’eau d’époque ismaïlienne.",
         "passage_id": "agdal",
         "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
         "passage": "Notice, paragraphes sur le réservoir et son alimentation",
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-11-30",
         "review": {
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "à préciser",
+          "reason": "La notice prouve le réservoir d'époque ismaïlienne sous le nom **Sahrij Souani**, mais son passage ne donne pas l'alias « bassin Agdal ». La carte du Conseil associe les deux noms. Ajouter ce repère au passage ou scinder le fait avant validation."
+        },
+        "previous_text": "Le bassin Agdal, aussi appelé Sahrij Souani, est un réservoir d’eau d’époque ismaïlienne.",
+        "candidate_review": {
+          "reviewer": "Codex pour A",
+          "checked_on": "2026-11-30",
+          "decision": "soumis à B"
         }
       },
       {
@@ -653,10 +673,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice place le réservoir au nord-ouest des Greniers."
         }
       },
       {
@@ -670,10 +690,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Les deux dimensions sont données dans cet ordre, sans qualifier l'une de largeur."
         }
       },
       {
@@ -687,10 +707,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice attribue l'alimentation initiale aux dix norias du bâtiment voisin Dar Al Ma."
         }
       }
     ],
@@ -705,6 +725,12 @@
       "reviewed_on": null,
       "decision": "en_attente",
       "reason": null
+    },
+    "alias_evidence": {
+      "text": "La carte du Conseil préfectoral du tourisme identifie Sahrij Souani comme le bassin Agdal.",
+      "url": "https://visit-meknes.com/en/wp-content/uploads/2019/10/Flyer-Tour-des-remparts-Ang.pdf",
+      "passage": "Carte et légende, page 2 du PDF, repère 4, Sahrij Souani (Agdal Basin)",
+      "checked_on": "2026-11-30"
     }
   },
   {
@@ -738,10 +764,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice situe ce monument à l'intérieur de la Qasba ismaïlienne et le décrit comme vaste souterrain. Sa fonction historique de prison est traitée avec prudence."
         }
       },
       {
@@ -755,10 +781,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "La notice mentionne explicitement trois salles."
         }
       },
       {
@@ -772,10 +798,10 @@
           "author": "Codex pour A",
           "prepared_on": "2026-11-29",
           "reviewer_expected": "B",
-          "reviewer": null,
-          "reviewed_on": null,
-          "decision": "en_attente",
-          "reason": null
+          "reviewer": "B",
+          "reviewed_on": "2026-11-30",
+          "decision": "validé",
+          "reason": "Les trois salles sont dites composées d'une série d'arcades."
         }
       }
     ],
@@ -803,10 +829,10 @@
         "author": "Codex pour A",
         "prepared_on": "2026-11-29",
         "reviewer_expected": "B",
-        "reviewer": null,
-        "reviewed_on": null,
-        "decision": "en_attente",
-        "reason": null
+        "reviewer": "B",
+        "reviewed_on": "2026-11-30",
+        "decision": "validé",
+        "reason": "Horaire affiché par la source à la date de la revue. Disponibilité effective à recontrôler avant visite."
       }
     }
   }

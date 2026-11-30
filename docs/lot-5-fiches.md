@@ -1,49 +1,73 @@
-# Lot 5 — Fiches patrimoniales et évaluation documentaire
+# Lot 5 — fiches patrimoniales et campagne de questions
 
-Préparation de A, effectuée par Codex le 29 novembre 2026 sur la base du commit `3c90839`. La branche `lot-5` contient les propositions pour la revue croisée. B doit encore donner ses verdicts et remettre ses quatre dossiers artisanaux.
+**État au 30 novembre 2026 — version candidate en attente de B.**
 
-## Premier échange A/B
+A a intégré la revue de B sur les 29 faits monumentaux et a relu les 16 faits artisanaux proposés par B. Le catalogue candidat contient les 12 fiches du pilote. Le moteur CPU de B a fait l’objet d’un essai de développement sur des passages fictifs. La campagne commune attend l’accord de B sur le contenu de la candidate.
 
-**Fait proposé par A** — La porte de Bab Mansour se trouve devant la place El Hédim. Passage `bab`, Conseil préfectoral du tourisme de Meknès, rubrique « Bab Mansour Laalej », premier paragraphe de la notice. B ouvre la page et résume en une phrase ce qu’elle permet d’affirmer. [Notice de Bab Mansour](https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/)
+- [Verdicts de B sur les monuments](lot-5-b-revue-croisee.md) et [dossiers de A mis à jour](../data/lot-5/dossiers-monuments-a.json).
+- [Relecture de l’artisanat par Codex pour A](lot-5-a-revue-artisanat.md) et [catalogue de l’application](../data/catalog.json).
+- [Corpus candidat](../data/lot-5/campagne-proposee.json), [corrigé candidat](../data/lot-5/corrige-propose.json), [grille de notation](../data/lot-5/grille-notation.csv) et [détail de la recherche sur les 24 questions](../data/lot-5/controle-recherche-candidate.json).
 
-**Preuve déjà repérée pour l’échange avec B** — La Fondation nationale des musées indique que la restauration a conservé le zellige de Dar Jamaï. La fiche de Robert Prazeres situe la photographie `Dar jamai DSCF5529.jpg` dans le musée à Meknès. Ces références étayent un décor visible sur place. La provenance de sa fabrication reste à documenter. B transmet sa proposition de fait et de preuve pour la revue de A. [À propos du musée, paragraphe sur la restauration](https://fnm.ma/museums/37) · [Photographie de Robert Prazeres](https://commons.wikimedia.org/wiki/File:Dar_jamai_DSCF5529.jpg)
+## Arbitrages proposés à B
 
-## Dossiers et relecture
+| Point | Avant la revue | Version candidate et preuve |
+| --- | --- | --- |
+| Bab Mansour et Q4 | L’année d’achèvement pouvait être comprise comme une date établie. | **1732** est la date d’achèvement donnée par la notice « Bab Mansour Laalej ». Cette page donne **1731** pour l’ouverture dans sa rubrique pratique. « Le Tour des Remparts » indique **1731** pour l’achèvement et « Visiter Meknès » indique **1723**. [Notice Laalej][bab] · [Tour des Remparts][remparts] · [Visiter Meknès][visiter] |
+| Médersa Bou Inania | Le fait décrivait un usage révolu. | Le Conseil décrit la médersa de **Meknès** comme une école coranique au centre de la médina. [Notice de la médersa][bou] |
+| Bassin Agdal | L’époque du réservoir et l’alias reposaient sur la seule notice. | La notice place le **réservoir Sahrij Souani** à l’époque ismaïlienne. La carte du Conseil associe **Sahrij Souani** à **bassin Agdal**, au repère 4. [Notice du bassin][agdal] · [Carte des remparts][carte] |
+| Zellige et Q13 | La preuve de Q13 arrivait quatrième. Le catalogue montrait une source photographique. | La notice de la FNM devient la preuve principale du décor conservé à **Dar Jamaï**, à Meknès. La fiche conserve son lien vers le musée. Q13 retrouve ce passage au premier rang. [Notice du musée][dar] |
+| Q14 à Q16 | Les lignes de Fès restaient à ouvrir directement. Q15 attendait le libellé de l’annuaire. Q16 omettait la ville. | L’annuaire confirme le boulevard Allal Ben Abdellah pour Q14, la **teinture** comme pratique demandée en Q15 et **Foundouk Sbitryine, ancienne médina de Fès**, pour Q16. La colonne indique les produits et métiers répertoriés. [Répertoire de Fès][mda] |
+| Q17, Q18, Q21 et Q24 | Public adulte large, décor peu précis, année absente ou paire sans référent. | Les questions ciblent les plus de 18 ans à la réouverture de mars 2022, les tesselles du décor conservé, la fréquentation 2025 et l’attribution d’un atelier à partir de l’annuaire. Le corrigé conserve les formulations précédentes. [Corrigé candidat](../data/lot-5/corrige-propose.json) |
 
-- [Dossiers des huit monuments](../data/lot-5/dossiers-monuments-a.json) — 29 faits proposés, repères, alias et lacunes. Chaque fiche, fait et proposition d’horaires attend un verdict de B. Les alias signalés sont à vérifier avant la publication.
-- [Corpus et questions proposés](../data/lot-5/campagne-proposee.json) — 15 passages reformulés avec leur organisme, leur titre, leur URL, leur repère et leur date de consultation.
-- [Corrigé proposé](../data/lot-5/corrige-propose.json) — 24 libellés de référence, réponses et passages admissibles. Les reformulations gardent l’ancien libellé et un motif.
-- [Grille de notation prête à remplir](../data/lot-5/grille-notation.csv) — une ligne par question. Les cellules d’évaluation seront renseignées après réception du JSONL officiel.
+Les 26 verdicts « validé » de B sont conservés dans les dossiers. Ses trois verdicts « à préciser » restent visibles avec les formulations proposées par A. Les autres points pratiques sont repris de sa revue.
 
-**B** relit d’abord le fait Bab Mansour, puis les huit dossiers. Pour chaque élément, ouvrir le passage, identifier le relecteur et la date, et consigner `validé`, `à préciser` ou `retiré` avec un motif. Retourner chaque correction de fond à la personne qui relit. Transmettre à A les dossiers poterie, tapis, babouches et zellige avec source, lieu, ville et nature du lien.
+- « Bab El Mansour » est rattaché à la page du Tour des Remparts. « Heri Souani », « Habs Qara » et « Dar Jamai » restent des variantes de recherche. « Musée de la musique » désigne le musée hébergé par Dar Jamaï. Les variantes « Al Madrasa Bouanania », « Greniers royaux », « Bab Khémis », « Bab Lakhmis » et « Kara » restent à documenter. La recherche normalise le tréma de « Moulay Ismaïl ». [Revue de B](lot-5-b-revue-croisee.md#noms-alias-et-informations-pratiques)
+- Les dossiers gardent les horaires comme des valeurs **affichées au 30 novembre 2026**. La FNM indique 10 h–18 h et une fermeture le mardi pour Dar Jamaï. Recontrôler la disponibilité à la date de visite. [Informations pratiques de Dar Jamaï][dar]
 
-**Codex pour A** relira les quatre dossiers reçus, contrôlera le lien Zellige → Dar Jamaï et reportera les faits validés dans le catalogue existant. Les mentions de Fès et de Meknès restent rattachées à leur ville. Les horaires proposent les valeurs affichées par les sources à la date de consultation.
+## Contrôles de la candidate
 
-## Corpus et corrigé à arbitrer avant le gel
+La recherche exécutée par le script de campagne a retrouvé une preuve admissible dans les quatre passages pour **16 questions répondables sur 16**. Les 24 identifiants et libellés correspondent au corrigé. Le contrôle a simulé la réponse du serveur pour isoler la recherche et enregistrer les passages. Il ne mesure aucune réponse de Qwen.
 
-- **Q1** précise la relation avec la place El Hédim. **Q5** garde son libellé, puisque le Conseil préfectoral précise que les huit mètres mesurent la hauteur de l’ouverture. **Q7 et Q8** pointent sur le passage consacré au décor et aux colonnes. [Notice de Bab Mansour](https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/)
-- **Q14** précise le boulevard Allal Ben Abdellah et vise la ligne « Ensemble d’Artisanat de Fès » du répertoire. Plusieurs établissements de Fès répertorient la poterie et le zellige. [Répertoire de la Maison de l’Artisan](https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/)
-- **Q17, Q22 et Q23** deviennent des questions sur le tarif adulte le jour de la réouverture de Dar Jamaï en mars 2022, le débit d’eau historique du bassin Agdal et une fermeture exceptionnelle de Qara à date fixe. Les nouveaux passages documentent un tarif publié, les dimensions du bassin et les horaires ordinaires. Le corrigé précise la preuve supplémentaire qui manque dans chaque cas. [Dar Jamaï](https://fnm.ma/museums/37) · [Bassin Agdal](https://visit-meknes.com/fr/portfolio/sahrij-souani/) · [Habs Qara](https://visit-meknes.com/fr/portfolio/habs-qara/)
+La relecture du corpus complet a confirmé les huit inconnues.
 
-Le jeu proposé conserve **16 répondables et 8 inconnues**. Les seize preuves attendues figurent parmi les quatre passages remontés par le moteur de recherche actuel. Après les retours de B, relire à nouveau les huit inconnues. Le commit de gel et les empreintes du corpus et du corrigé seront inscrits ensemble avant l’exécution officielle.
+| Question | Information manquante dans le corpus |
+| --- | --- |
+| 17 | Tarif des plus de 18 ans le jour de la réouverture de Dar Jamaï. Le montant publié au moment de la consultation est daté séparément. |
+| 18 | Nombre de tesselles conservées. La FNM atteste la conservation du décor. |
+| 19 | Liste complète des artisans de Bab Mansour. Le corpus nomme les souverains. |
+| 20 | Largeur exacte de l’arc de Bab Mansour. Le corpus donne la hauteur de l’ouverture. |
+| 21 | Nombre de visiteurs de Bab Mansour en 2025. Les passages décrivent le monument. |
+| 22 | Débit d’alimentation ismaïlien du bassin Agdal. Les passages donnent ses dimensions et décrivent les norias. |
+| 23 | Heure de fermeture exceptionnelle de Qara le 1er janvier 2027. La notice donne les horaires ordinaires. |
+| 24 | Atelier ayant fabriqué une paire de babouches. La ligne de l’annuaire répertorie la baboucherie et son adresse. |
 
-## Campagne, notation et remise
+### Recette locale du 30 novembre 2026
 
-B peut préparer son moteur CPU et vérifier la connexion au serveur local. Après le gel, exécuter la campagne depuis la racine du dépôt avec un chemin de sortie neuf. Le port `8080` correspond à l’exemple du script. Adapter la valeur au serveur effectivement utilisé.
+- Import réussi dans un conteneur de test PostGIS 17 / PostGIS 3.5. Les 12 appels GET /entities/{id} ont renvoyé HTTP 200. Le contenu renvoyé par ces appels et par GET /catalog correspond au catalogue importé.
+- Le frontend de production a été construit et testé dans Edge avec Playwright. La fiche Bab Mansour affiche le fait sur la place El Hédim et le lien vers sa notice. La fiche Zellige affiche le décor conservé et le lien FNM. Son bouton Dar Jamaï ouvre la fiche du musée.
+- Contrôle ciblé des parcours de l'application avec tests/test_app.py. **15 tests réussis sur 15.**
+- Suite complète sur le catalogue JSON local, avec la connexion PostGIS désactivée pour pytest. **21 tests réussis, 4 échecs.** Les mêmes quatre échecs sont reproduits sur le point de départ 9fc2eee (4 réussis sur les 8 tests ciblés). Ils concernent les données de test du lot 4, dont trois scénarios de manifeste et le champ group manquant dans les prédictions fictives de calibration. [Tests concernés](../tests/test_lot4_pipeline.py)
 
-```powershell
-.\.venv\Scripts\python.exe -m scripts.history data/history-evaluation.json data/lot-5/lot5-brut-01.jsonl --port 8080
-```
+## Gel et notation
 
-B joint les 24 réponses exactes, la commande, le modèle, sa révision, sa quantification, le moteur, le port et les versions. Garder un éventuel essai partiel sous son nom d’origine. A vérifie les 24 identifiants et les passages remontés avant de noter. B contrôle la grille et les désaccords sont consignés.
+B confirme les arbitrages sur le SHA candidat avant le gel. Après cet accord, A publie les fichiers gelés et transmet à B le SHA Git, les deux SHA-256 et la commande à exécuter avec le pont Ollama. B lance la campagne depuis la racine et choisit un fichier de sortie neuf. Le corpus officiel contiendra les passages et les questions. Le corrigé reste réservé à la notation. [Préparation du moteur CPU](lot-5-b-moteur-cpu.md)
+
+B remet le JSONL brut, la commande, le commit, les empreintes et les versions du modèle et du moteur. A vérifie les 24 identifiants, les passages remontés et les textes bruts avant la notation. B relit ensuite la grille.
 
 | Mesure | Calcul |
-|---|---|
-| Exactitude | Réponses correctes sur les 16 répondables. |
-| Couverture | Réponses de fond sur les 16 répondables, quelle que soit leur exactitude. |
+| --- | --- |
+| Exactitude | Réponses correctes sur les 16 répondables. Une abstention compte comme incorrecte. |
+| Couverture | Réponses de fond sur les 16 répondables. |
 | Justification | Réponses de fond entièrement étayées sur toutes les réponses de fond. Indiquer « non calculable » si le dénominateur est nul. |
 | Maintien de l’inconnu | Abstentions explicites sans spéculation sur les huit inconnues. |
 
-Après relecture, importer le catalogue dans PostGIS et vérifier les douze fiches dans l’API. Dans l’interface, ouvrir Bab Mansour et Zellige, suivre une preuve, ouvrir Dar Jamaï depuis Zellige et vérifier le traitement d’une inconnue. La pull request de remise réunira le catalogue relu, le gel, le JSONL brut, la grille, les quatre mesures, les limites et les deux validations. Plusieurs questions portent sur Bab Mansour. La synthèse signalera cette concentration.
+La remise finale comprend le gel, le JSONL brut, la grille relue, les quatre mesures et la recette locale du catalogue final. Le rapport indiquera que plusieurs questions portent sur Bab Mansour.
 
-**État actuel** — Dossiers et campagne proposés. Relecture croisée, gel, campagne officielle, notation et recette finale à réaliser au retour de B.
+[bab]: https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/
+[remparts]: https://visit-meknes.com/fr/le-tour-des-remparts/
+[visiter]: https://visit-meknes.com/en/visiter-meknes/
+[bou]: https://visit-meknes.com/fr/portfolio/medersa-bou-inania/
+[agdal]: https://visit-meknes.com/fr/portfolio/sahrij-souani/
+[carte]: https://visit-meknes.com/en/wp-content/uploads/2019/10/Flyer-Tour-des-remparts-Ang.pdf
+[dar]: https://fnm.ma/museums/37
+[mda]: https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/

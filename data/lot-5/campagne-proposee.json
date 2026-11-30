@@ -1,15 +1,15 @@
 {
-  "status": "propose_en_attente_revue_b",
+  "status": "candidate_en_attente_de_b",
   "prepared_on": "2026-11-29",
   "passages": [
     {
       "id": "bab",
-      "text": "La porte de Bab Mansour est devant la place El Hédim. Le Conseil préfectoral attribue sa construction à Moulay Ismaïl. Moulay Abdellah l’a achevée en 1732, selon la notice. L’ouverture de la porte mesure huit mètres de hauteur et forme un arc brisé selon la description.",
+      "text": "La porte de Bab Mansour est devant la place El Hédim. Le Conseil préfectoral attribue sa construction à Moulay Ismaïl. Moulay Abdellah l’a achevée en 1732, selon la notice « Bab Mansour Laalej ». L’ouverture de la porte mesure huit mètres de hauteur et forme un arc brisé selon la description.",
       "organization": "Conseil préfectoral du tourisme de Meknès",
       "title": "Bab Mansour Laalej",
       "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
       "passage": "Notice, paragraphe sur la place, la construction et l’ouverture",
-      "checked_on": "2026-11-29"
+      "checked_on": "2026-11-30"
     },
     {
       "id": "bab-decor",
@@ -22,12 +22,12 @@
     },
     {
       "id": "bou-inania",
-      "text": "La médersa Bou Inania est une ancienne école coranique au centre de la médina de Meknès. Le Conseil préfectoral indique qu’Abou Inan a achevé l’édifice. La notice mentionne du zellige, du plâtre ciselé et du bois de cèdre sculpté dans la cour.",
+      "text": "Le Conseil préfectoral du tourisme décrit la médersa Bou Inania de Meknès comme une école coranique au centre de la médina. Le Conseil préfectoral indique qu’Abou Inan a achevé l’édifice. La notice mentionne du zellige, du plâtre ciselé et du bois de cèdre sculpté dans la cour.",
       "organization": "Conseil préfectoral du tourisme de Meknès",
       "title": "Médersa Bou Inania",
       "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
       "passage": "Notice, premier paragraphe puis description de la cour",
-      "checked_on": "2026-11-29"
+      "checked_on": "2026-11-30"
     },
     {
       "id": "moulay-ismail",
@@ -58,12 +58,12 @@
     },
     {
       "id": "dar-tarifs",
-      "text": "La page de Dar Jamaï consultée le 29 novembre 2026 affiche 30 DH pour les adultes de plus de 18 ans. La rubrique présente d’autres catégories de visiteurs.",
+      "text": "La page de Dar Jamaï consultée le 30 novembre 2026 affiche 30 DH pour les adultes de plus de 18 ans. La Fondation nationale des musées indique que le musée a rouvert en mars 2022.",
       "organization": "Fondation nationale des musées",
       "title": "Dar Jamaï, Musée national de la musique",
       "url": "https://fnm.ma/museums/37",
-      "passage": "Tarifs et offres, ligne Adultes de plus de 18 ans",
-      "checked_on": "2026-11-29"
+      "passage": "Tarifs et offres, ligne Adultes de plus de 18 ans et À propos du musée, paragraphe de la réouverture",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "bab-el-khemis",
@@ -85,12 +85,19 @@
     },
     {
       "id": "agdal",
-      "text": "Sahrij Souani, le bassin Agdal, est un réservoir d’eau d’époque ismaïlienne. Le Conseil préfectoral le situe au nord-ouest des greniers et donne 149 mètres sur 319. À l’origine, les norias du bâtiment voisin Dar Al Ma alimentaient le bassin.",
+      "text": "Le Conseil préfectoral du tourisme décrit Sahrij Souani comme un réservoir d’eau d’époque ismaïlienne. Le Conseil préfectoral le situe au nord-ouest des greniers et donne 149 mètres sur 319. À l’origine, les norias du bâtiment voisin Dar Al Ma alimentaient le bassin. Le repère 4 de la carte du Conseil préfectoral identifie Sahrij Souani comme le bassin Agdal.",
       "organization": "Conseil préfectoral du tourisme de Meknès",
       "title": "Sahrij Souani",
       "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
       "passage": "Notice, paragraphes sur le réservoir et son alimentation",
-      "checked_on": "2026-11-29"
+      "checked_on": "2026-11-30",
+      "additional_sources": [
+        {
+          "url": "https://visit-meknes.com/en/wp-content/uploads/2019/10/Flyer-Tour-des-remparts-Ang.pdf",
+          "passage": "Carte et légende, page 2 du PDF, repère 4",
+          "checked_on": "2026-11-30"
+        }
+      ]
     },
     {
       "id": "qara",
@@ -121,21 +128,21 @@
     },
     {
       "id": "zellige",
-      "text": "La Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé son zellige.",
+      "text": "À Meknès, le palais Dar Jamaï conserve un décor de zellige selon la Fondation nationale des musées, qui indique que la restauration a préservé le zellige.",
       "organization": "Fondation nationale des musées",
       "title": "Dar Jamaï, Musée national de la musique",
       "url": "https://fnm.ma/museums/37",
       "passage": "À propos du musée, paragraphe sur la restauration lancée en 2019",
-      "checked_on": "2026-11-29"
+      "checked_on": "2026-11-30"
     },
     {
       "id": "artisanat",
-      "text": "Dans son tableau pour Fès, la Maison de l’Artisan répertorie la poterie et le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah. La même ligne répertorie « tapis-teinture ». Le tableau mentionne aussi la baboucherie au Foundouk Sbitryine dans la médina de Fès.",
+      "text": "Dans le tableau de la Maison de l’Artisan pour Fès, l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah, répertorie la poterie et le zellige. Sa catégorie tapis-teinture associe la teinture aux tapis. Dans l’ancienne médina de Fès, le Foundouk Sbitryine répertorie la baboucherie.",
       "organization": "Maison de l’Artisan",
       "title": "Région Fès Meknès",
       "url": "https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/",
       "passage": "Tableau, lignes Ensemble d’Artisanat de Fès et Foundouk Sbitryine",
-      "checked_on": "2026-11-29"
+      "checked_on": "2026-11-30"
     }
   ],
   "questions": [
@@ -153,7 +160,7 @@
     },
     {
       "id": 4,
-      "question": "En quelle année Bab Mansour a-t-elle été achevée ?"
+      "question": "Selon la notice « Bab Mansour Laalej », en quelle année Moulay Abdellah a-t-il achevé la porte ?"
     },
     {
       "id": 5,
@@ -201,15 +208,15 @@
     },
     {
       "id": 16,
-      "question": "Dans quel lieu la Maison de l’Artisan répertorie-t-elle la baboucherie ?"
+      "question": "Dans quel lieu de l’ancienne médina de Fès la Maison de l’Artisan répertorie-t-elle la baboucherie ?"
     },
     {
       "id": 17,
-      "question": "Quel tarif adulte était affiché à Dar Jamaï le jour de sa réouverture en mars 2022 ?"
+      "question": "Quel tarif pour les adultes de plus de 18 ans était affiché à Dar Jamaï le jour de la réouverture du musée en mars 2022 ?"
     },
     {
       "id": 18,
-      "question": "Combien de tesselles comporte le zellige de Dar Jamaï ?"
+      "question": "Combien de tesselles compte le décor de zellige conservé lors de la restauration du palais Dar Jamaï ?"
     },
     {
       "id": 19,
@@ -221,7 +228,7 @@
     },
     {
       "id": 21,
-      "question": "Quel est le nombre annuel de visiteurs de Bab Mansour ?"
+      "question": "Combien de personnes ont visité Bab Mansour en 2025 ?"
     },
     {
       "id": 22,
@@ -233,7 +240,7 @@
     },
     {
       "id": 24,
-      "question": "Quel atelier a fabriqué cette babouche sans photo ni provenance ?"
+      "question": "Quel atelier a fabriqué une paire de babouches, d’après la seule mention « baboucherie » au Foundouk Sbitryine dans l’annuaire ?"
     }
   ]
 }

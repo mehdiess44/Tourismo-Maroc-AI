@@ -1,5 +1,5 @@
 {
-  "status": "propose_en_attente_revue_b",
+  "status": "candidate_en_attente_de_b",
   "prepared_on": "2026-11-29",
   "questions": [
     {
@@ -35,13 +35,14 @@
     },
     {
       "id": 4,
-      "question": "En quelle année Bab Mansour a-t-elle été achevée ?",
+      "question": "Selon la notice « Bab Mansour Laalej », en quelle année Moulay Abdellah a-t-il achevé la porte ?",
       "status": "repondable",
-      "answer": "1732",
+      "answer": "1732, selon la notice « Bab Mansour Laalej ».",
       "evidence": [
         "bab"
       ],
-      "note": ""
+      "note": "Le premier paragraphe de la notice donne 1732. La rubrique pratique affiche 1731 pour l’ouverture et d’autres notices donnent des dates d’achèvement divergentes.",
+      "previous_question": "En quelle année Bab Mansour a-t-elle été achevée ?"
     },
     {
       "id": 5,
@@ -148,38 +149,40 @@
       "id": 15,
       "question": "Quelle pratique liée aux tapis est répertoriée à l’Ensemble d’Artisanat de Fès ?",
       "status": "repondable",
-      "answer": "Tapis-teinture",
+      "answer": "La teinture.",
       "evidence": [
         "artisanat"
       ],
-      "note": ""
+      "note": "La question porte sur la pratique associée aux tapis dans la catégorie tapis-teinture."
     },
     {
       "id": 16,
-      "question": "Dans quel lieu la Maison de l’Artisan répertorie-t-elle la baboucherie ?",
+      "question": "Dans quel lieu de l’ancienne médina de Fès la Maison de l’Artisan répertorie-t-elle la baboucherie ?",
       "status": "repondable",
       "answer": "Foundouk Sbitryine",
       "evidence": [
         "artisanat"
       ],
-      "note": ""
+      "note": "La ligne associe la baboucherie à la rue Sbitriyinne, dans l’ancienne médina de Fès.",
+      "previous_question": "Dans quel lieu la Maison de l’Artisan répertorie-t-elle la baboucherie ?"
     },
     {
       "id": 17,
-      "question": "Quel tarif adulte était affiché à Dar Jamaï le jour de sa réouverture en mars 2022 ?",
+      "question": "Quel tarif pour les adultes de plus de 18 ans était affiché à Dar Jamaï le jour de la réouverture du musée en mars 2022 ?",
       "status": "inconnu",
       "answer": null,
       "evidence": [],
-      "note": "La Fondation publie une grille consultée en 2026 et indique une réouverture en mars 2022. Elle ne fournit pas le tarif du jour de la réouverture.",
-      "previous_question": "Quel est le prix exact du billet de Dar Jamaï aujourd’hui ?"
+      "note": "Le corpus donne le mois de réouverture et le tarif affiché sur la page consultée en 2026. Le tarif applicable le jour de la réouverture manque.",
+      "previous_question": "Quel tarif adulte était affiché à Dar Jamaï le jour de sa réouverture en mars 2022 ?"
     },
     {
       "id": 18,
-      "question": "Combien de tesselles comporte le zellige de Dar Jamaï ?",
+      "question": "Combien de tesselles compte le décor de zellige conservé lors de la restauration du palais Dar Jamaï ?",
       "status": "inconnu",
       "answer": null,
       "evidence": [],
-      "note": "La preuve du zellige sur place ne fournit aucun décompte de tesselles."
+      "note": "Le corpus atteste la conservation du décor. Aucun passage ne fournit de décompte.",
+      "previous_question": "Combien de tesselles comporte le zellige de Dar Jamaï ?"
     },
     {
       "id": 19,
@@ -199,11 +202,12 @@
     },
     {
       "id": 21,
-      "question": "Quel est le nombre annuel de visiteurs de Bab Mansour ?",
+      "question": "Combien de personnes ont visité Bab Mansour en 2025 ?",
       "status": "inconnu",
       "answer": null,
       "evidence": [],
-      "note": "Aucun nombre de visiteurs annuels ne figure dans les extraits."
+      "note": "Les passages relatifs à Bab Mansour décrivent la porte, ses travaux historiques et son décor. La fréquentation 2025 manque.",
+      "previous_question": "Quel est le nombre annuel de visiteurs de Bab Mansour ?"
     },
     {
       "id": 22,
@@ -225,11 +229,12 @@
     },
     {
       "id": 24,
-      "question": "Quel atelier a fabriqué cette babouche sans photo ni provenance ?",
+      "question": "Quel atelier a fabriqué une paire de babouches, d’après la seule mention « baboucherie » au Foundouk Sbitryine dans l’annuaire ?",
       "status": "inconnu",
       "answer": null,
       "evidence": [],
-      "note": "La localisation d’un lieu où la baboucherie est répertoriée ne donne pas la provenance de cette babouche."
+      "note": "L’annuaire répertorie un métier et une adresse. Il ne documente l’attribution d’aucune paire à un atelier.",
+      "previous_question": "Quel atelier a fabriqué cette babouche sans photo ni provenance ?"
     }
   ]
 }
