@@ -1,0 +1,79 @@
+{
+  "commit_a": "89a5d88a9aa74881e218fa9d79b876e4f6a2c193",
+  "commit_b": "e98e5931338f87396e819204e9acdb3e4d9c113b",
+  "network_sha256": "57140f8a1991293aad1082dd27f256fe1918c815880f954e6e41e42b0b7d4e83",
+  "scenarios_sha256": "70143a7709f24df3790d7cf64403a3e89885cb483038ec28d1d49be59a077e46",
+  "counts": {
+    "references": 36,
+    "controlled": 12,
+    "witnesses": 6
+  },
+  "result_differences_excluding_compute_ms": [],
+  "timings": {
+    "references": {
+      "geographic": {
+        "a_median_ms": 2.54,
+        "b_median_ms": 6.46
+      },
+      "network": {
+        "a_median_ms": 2.36,
+        "b_median_ms": 5.96
+      },
+      "personalized": {
+        "a_median_ms": 2.33,
+        "b_median_ms": 6.02
+      }
+    },
+    "controlled": {
+      "geographic": {
+        "a_median_ms": 1.38,
+        "b_median_ms": 3.82
+      },
+      "network": {
+        "a_median_ms": 1.16,
+        "b_median_ms": 2.82
+      },
+      "personalized": {
+        "a_median_ms": 1.19,
+        "b_median_ms": 2.62
+      }
+    },
+    "witnesses": {
+      "geographic": {
+        "a_median_ms": 2.42,
+        "b_median_ms": 6.32
+      },
+      "network": {
+        "a_median_ms": 2.77,
+        "b_median_ms": 6.3
+      },
+      "personalized": {
+        "a_median_ms": 2.65,
+        "b_median_ms": 6.29
+      }
+    }
+  },
+  "validated_accepted": 48,
+  "validation_violations": [],
+  "unknown_opening_responses": 38,
+  "dar_jamai_required_witness": {
+    "geographic": {
+      "occurrences": 1,
+      "last": true,
+      "visit_minutes": 40,
+      "duration_minutes": 133
+    },
+    "network": {
+      "occurrences": 1,
+      "last": true,
+      "visit_minutes": 40,
+      "duration_minutes": 160
+    },
+    "personalized": {
+      "occurrences": 1,
+      "last": true,
+      "visit_minutes": 40,
+      "duration_minutes": 160
+    }
+  }
+}
