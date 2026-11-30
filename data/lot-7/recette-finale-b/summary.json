@@ -1,0 +1,209 @@
+{
+  "git_sha": "f8c92ff1074eb7d825b342da52d16b57b1511ee9",
+  "scope": "Lot 7 PC B, installed Chrome in isolated headless contexts, both UIs and real PostGIS/API/model",
+  "attempts": [
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/browser.json",
+      "passed": 15,
+      "failed": 2
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/browser.json",
+      "passed": 1,
+      "failed": 1
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-03/browser.json",
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/browser.json",
+      "passed": 6,
+      "failed": 1
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/browser.json",
+      "passed": 2,
+      "failed": 0
+    }
+  ],
+  "latest_results": {
+    "react-photo-confirmation": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-correction": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-zellige-dar-jamai": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-promenades": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-05",
+      "error": null,
+      "source_url": null
+    },
+    "react-modele-indisponible": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-panne-reprise": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-lieux-manquants": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-clavier": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-ecran-etroit": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-photo-confirmation": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-03",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-zellige-dar-jamai": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-promenades": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-02",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-modele-indisponible": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-panne-reprise": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-lieux-manquants": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": null
+    },
+    "react-ouverture-source": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": "https://fnm.ma/museums/37"
+    },
+    "streamlit-ouverture-source": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-01",
+      "error": null,
+      "source_url": "https://fnm.ma/museums/37"
+    },
+    "react-mobile-promenades": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-05",
+      "error": null,
+      "source_url": null
+    },
+    "react-fond-carte-reprise": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-04",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-correction": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-04",
+      "error": null,
+      "source_url": null
+    },
+    "react-catalogue-vide-reprise": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-04",
+      "error": null,
+      "source_url": null
+    },
+    "streamlit-catalogue-vide-reprise": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-04",
+      "error": null,
+      "source_url": null
+    },
+    "react-ouverture-source-bab": {
+      "status": "passed",
+      "evidence": "data/lot-7/recette-finale-b/browser-04",
+      "error": null,
+      "source_url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/"
+    },
+    "streamlit-ouverture-source-bab": {
+      "status": "failed",
+      "evidence": "data/lot-7/recette-finale-b/browser-04",
+      "error": "Locator expected to be visible\nActual value: None\nError: element(s) not found \nCall log:\n  - Expect \"to_be_visible\" get_by_text(\"Bab Mansour Laalej\", exact=True).first with timeout 5000ms\n  - waiting for get_by_text(\"Bab Mansour Laalej\", exact=True).first\n\nAria snapshot:\n- table:\n  - rowgroup:\n    - 'row \"HTTP 429 Ralentissez Cette requête a été bloquée par une sécurité activée sur l''hébergement, suite à de trop nombreuses tentatives d''accès détecté (Rate-limit). Si vous êtes le webmaster de ce site, vous pouvez désactiver cette sécurité depuis votre compte cPanel. Comment gérer cette sécurité avec TigerProtect dans cPanel ? support@o2switch.fr - Tiger Protect Request ID : b92478253be96b427f044b9378049485\"':\n      - 'cell \"HTTP 429 Ralentissez Cette requête a été bloquée par une sécurité activée sur l''hébergement, suite à de trop nombreuses tentatives d''accès détecté (Rate-limit). Si vous êtes le webmaster de ce site, vous pouvez désactiver cette sécurité depuis votre compte cPanel. Comment gérer cette sécurité avec TigerProtect dans cPanel ? support@o2switch.fr - Tiger Protect Request ID : b92478253be96b427f044b9378049485\"':\n        - heading \"HTTP 429 Ralentissez\" [level=1]\n        - paragraph: Cette requête a été bloquée par une sécurité activée sur l'hébergement, suite à de trop nombreuses tentatives d'accès détecté (Rate-limit). Si vous êtes le webmaster de ce site, vous pouvez désactiver cette sécurité depuis votre compte cPanel.\n        - paragraph:\n          - link \"Comment gérer cette sécurité avec TigerProtect dans cPanel ?\":\n            - /url: https://faq.o2switch.fr/hebergement-mutualise/tutoriels-cpanel/tiger-protect\n        - img\n        - link \"support@o2switch.fr\":\n          - /url: https://www.o2switch.fr\n        - text: \"-\"\n        - link \"Tiger Protect\":\n          - /url: https://faq.o2switch.fr/hebergement-mutualise/tutoriels-cpanel/tiger-protect\n        - strong: Request ID\n        - text: \": b92478253be96b427f044b9378049485\"",
+      "source_url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/"
+    }
+  },
+  "unique_cases": 24,
+  "passed": 23,
+  "failed": 1,
+  "verdict": "partiellement_valide",
+  "application_changes": [],
+  "pytest_full": {
+    "passed": 87,
+    "failed": 2,
+    "warnings": 4,
+    "seconds": 19.32,
+    "failures": [
+      "tests/test_lot5_b_delivery.py::test_real_execution_cpu_and_raw_integrity",
+      "tests/test_lot5_b_delivery.py::test_scoring_reproduces_the_grid_without_rerunning_qwen"
+    ],
+    "note": "Existing Lot 5 raw archive LF versus recorded CRLF hash; preserved by scope constraint."
+  },
+  "pytest_targeted": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -q tests/test_app.py tests/test_lot7_b_streamlit.py",
+    "passed": 22,
+    "failed": 0,
+    "warnings": 4,
+    "seconds": 4.02
+  },
+  "react_unit": {
+    "command": "npm --prefix frontend test",
+    "passed": 5,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm --prefix frontend run build",
+    "success": true
+  }
+}

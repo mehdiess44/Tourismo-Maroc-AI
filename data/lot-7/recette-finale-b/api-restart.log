@@ -1,0 +1,121 @@
+INFO:     Started server process [27252]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18770 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57842 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /assets/index-D6mrXG6e.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "GET /assets/index-BbTzZLVx.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57846 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57843 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "POST /recognitions HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:57843 - "POST /recognitions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /entities/bab-mansour HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57852 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57853 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "POST /recognitions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /entities/bou-inania HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57859 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57860 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /entities/zellige HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /entities/dar-jamai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57864 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57865 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57846 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "GET /map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57846 - "POST /itineraries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "GET /map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57868 - "POST /itineraries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "POST /itineraries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57872 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57873 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57874 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "POST /recognitions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /entities/zellige HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57878 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57879 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57881 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "POST /recognitions HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:57882 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "POST /recognitions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57884 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57885 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57886 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57889 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57890 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57891 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57892 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57894 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57895 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57892 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "GET /entities/zellige HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57899 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57900 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57911 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57913 - "POST /recognitions HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:57997 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57998 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58006 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58008 - "GET /catalog?q=zellij HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58010 - "GET /catalog?q=zellij HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58012 - "GET /entities/zellige HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58014 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58016 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58017 - "GET /catalog?q=zellij HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58019 - "GET /entities/dar-jamai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58021 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58022 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58026 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58027 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58034 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58038 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58039 - "POST /itineraries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58044 - "GET /__recipe/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58052 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58053 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58054 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58060 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58062 - "POST /recognitions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58065 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58067 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58069 - "GET /entities/zellige HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58071 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58072 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58073 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58074 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58078 - "GET /catalog?q= HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:58079 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58081 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58083 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58084 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58086 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58090 - "GET /catalog?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58093 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58095 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58096 - "POST /__recipe/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58097 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58097 - "GET /assets/index-D6mrXG6e.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58098 - "GET /assets/index-BbTzZLVx.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58097 - "GET /places HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "GET /catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "GET /entities/zellige HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58116 - "GET /__recipe/events HTTP/1.1" 200 OK
