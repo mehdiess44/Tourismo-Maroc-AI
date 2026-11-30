@@ -1,6 +1,7 @@
 """Formulaire de promenade Streamlit, indépendant du solveur."""
 
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import streamlit as st
 
@@ -12,6 +13,7 @@ INTERESTS = {
     "Musées": "musees", "Artisanat": "artisanat",
 }
 ACCESS_RESERVES = {"agdal", "qara", "heri-es-souani"}
+MEKNES_TIMEZONE = ZoneInfo("Africa/Casablanca")
 
 
 def build_payload(departure, arrival, day, start, hours, speed, interests, required):
@@ -59,7 +61,7 @@ def render_trip(api, departure_id, revision):
     with st.form("lot7_trip_form"):
         departure = st.selectbox("Départ", ids, format_func=label, key="trip_selected_departure")
         arrival = st.selectbox("Arrivée", ids, format_func=label, key="trip_selected_arrival")
-        day = st.date_input("Date locale à Meknès", value=datetime.now().date())
+        day = st.date_input("Date locale à Meknès", value=datetime.now(MEKNES_TIMEZONE).date())
         start = st.time_input("Heure locale à Meknès", value=datetime.strptime("10:00", "%H:%M").time(), step=60)
         hours = st.selectbox("Budget maximal (heures)", [1, 2, 3, 4, 5, 6], index=2)
         speed = st.selectbox("Vitesse de marche (km/h)", [3, 4, 5], index=1)
@@ -92,7 +94,10 @@ def render_trip(api, departure_id, revision):
     st.subheader("Parcours proposé")
     st.write(f"Marche : {totals['walk']} min · Attente : {totals['wait']} min · Visites : {totals['visit']} min · Total : {route['minutes']} min")
     for step in route["steps"]:
-        st.write(f"{step['name']} — arrivée {step['start'][11:16]}, fin {step['end'][11:16]} · marche {step['walk']} min, attente {step['wait']} min, visite {step['visit']} min")
+        st.markdown(
+            f"{step['name']} — début {step['start'][11:16]}, fin {step['end'][11:16]}"
+            f" · marche {step['walk']} min, attente {step['wait']} min, visite {step['visit']} min"
+        )
     for warning in route.get("warnings", []):
         st.warning(warning)
     affected = {departure, *(step["id"] for step in route["steps"])} & ACCESS_RESERVES
