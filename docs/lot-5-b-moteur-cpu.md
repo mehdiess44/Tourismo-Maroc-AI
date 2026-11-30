@@ -1,5 +1,7 @@
 # Lot 5 — moteur documentaire CPU (préparation B)
 
+**Suite de la préparation :** le 30 novembre 2026, après gel opérationnel autorisé par l’utilisateur, les **24 questions ont réellement été exécutées** sur le corpus `data/lot-5/campagne-proposee.json` (15 passages). [Manifeste](../data/lot-5/gel-operationnel-b.json) · [Mesures et versions réelles](../data/lot-5/lot5-brut-b-02-execution.json) · [Rapport](lot-5-b-rapport-final.md) · [Commandes actuelles](lot-5-b-reproduction.md). Les commandes historiques ci-dessous utilisant les cinq passages de `data/history-evaluation.json` sont remplacées, pour cette remise, par le chemin du corpus gelé.
+
 État au 2026-11-30. **Essai de développement uniquement ; aucune des 24 questions officielles n'a été lancée.** Les quatre dossiers artisanaux, `data/history-evaluation.json` et `scripts/history.py` restent inchangés.
 
 ## Contrat du script existant

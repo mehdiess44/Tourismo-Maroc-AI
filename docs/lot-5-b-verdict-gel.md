@@ -1,5 +1,7 @@
 # Lot 5 — verdict de B sur la version candidate
 
+**Mise à jour de remise :** le contenu corrigé a été publié dans `7e842ff99e7ae9e1bcd40090ba4276436274b077`. À la demande explicite de l’utilisateur, B a ensuite déclaré un [gel opérationnel](../data/lot-5/gel-operationnel-b.json) et exécuté les 24 questions sur CPU. [Rapport final et notation](lot-5-b-rapport-final.md). La revue historique ci-dessous est conservée ; elle ne vaut pas approbation de Mehdi du gel opérationnel ni des résultats.
+
 **SHA candidat publié examiné :** `bfa403afd875b62a88443b02fefc4036c2cc0641`. **Correction locale non publiée :** seul le passage `agdal` de la campagne a été modifié après ce SHA. **Vérification documentaire :** 30 novembre 2026. Aucun essai des 24 questions officielles ; questions et corrigé candidat inchangés. Les fichiers locaux non suivis sont préservés.
 
 ## Faits validés et réserves précédentes
