@@ -118,6 +118,10 @@ def plan(trip, network=None, strategy="personalized"):
     if direct_minutes > budget:
         return failure("infeasible", "La marche directe dépasse le budget.")
 
+    required_minutes = sum(places[identifier]["minutes"] for identifier in trip.required)
+    if direct_minutes + required_minutes > budget:
+        return failure("infeasible", "La marche et les visites obligatoires dépassent le budget.")
+
     arrival_windows = None
     if trip.arrival in trip.required:
         arrival_windows, _ = opening(places[trip.arrival], origin, places[trip.arrival]["minutes"], budget)
