@@ -1,0 +1,52 @@
+{
+  "status": "gele_operationnel_b",
+  "declared_by": "member_B",
+  "authorization": "Explicit user instruction to freeze and execute without awaiting member A",
+  "approved_by_member_A": false,
+  "frozen_at_utc": "2026-11-30T19:07:54.215563+00:00",
+  "git_content_reference": "7e842ff99e7ae9e1bcd40090ba4276436274b077",
+  "git_manifest_commit": null,
+  "git_manifest_commit_note": "Uncommitted delivery: the future publication commit is distinct from the content reference.",
+  "metadata_change": "Only root status changed from candidate_en_attente_de_b to gele_operationnel_b; UTF-8 without BOM, LF. Questions, passages and expected answers identical to reference.",
+  "corpus": {
+    "path": "data/lot-5/campagne-proposee.json",
+    "sha256": "746ad6733efb4298ec0c7605ad318e8b64bb5a2781cbd83fbbff792a0d9e3303",
+    "passages": 15,
+    "questions": 24
+  },
+  "answer_key": {
+    "path": "data/lot-5/corrige-propose.json",
+    "sha256": "8b9074c4133666226b75a4ab71b4e9644b86bdffc1df7cc720f627810cb88730",
+    "questions": 24,
+    "answerable": 16,
+    "unknown": 8
+  },
+  "engine": {
+    "name": "Ollama",
+    "version": "0.40.19",
+    "model": "qwen2.5:1.5b",
+    "model_digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "quantization": "Q4_K_M",
+    "device": "CPU",
+    "num_gpu": 0,
+    "num_ctx": 4096,
+    "temperature": 0,
+    "max_tokens": 160,
+    "bridge_port": 8080,
+    "ollama_url": "http://127.0.0.1:11434"
+  },
+  "retrieval": {
+    "method": "scripts.history: normalized token overlap, stable descending sort",
+    "top_k": 4,
+    "expected_evidence_in_top4": 16
+  },
+  "code_sha256": {
+    "scripts/history.py": "bcf078eac4f666333b5f28942b3b73d331294c12225852badc1c5be2fd79213c",
+    "scripts/lot5_ollama_bridge.py": "edc1eb7dcee4f6d0c20c2d9a6b2c0b193bdc31a3406217e213a87fe6d15e5757",
+    "scripts/lot5_b_campaign.py": "49a7ae6f1f9763f47e322cbf07960a903ee6a434ec576d1cf1aaee914c1c13bf",
+    "tourismo/store.py": "9db6d73b3061db3641e96a4397c52c26db2e06a0934f14330793da6ca6651f24"
+  },
+  "raw_output_planned": "data/lot-5/lot5-brut-b-02.jsonl",
+  "grading_policy": "Freeze before inference; answer key is never sent to the model; grade all content and unsupported additions, not only the presence of a keyword.",
+  "pre_inference_note": "Attempt 01 failed before any question: Windows venv launcher delegated the bridge to a child. Readiness and cleanup now inspect the process tree. Frozen input bytes unchanged."
+}

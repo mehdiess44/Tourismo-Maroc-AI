@@ -1,0 +1,132 @@
+{
+  "created_at_utc": "2026-11-30T19:29:15.132640+00:00",
+  "git_content_reference": "7e842ff99e7ae9e1bcd40090ba4276436274b077",
+  "future_publication_commit": null,
+  "scope": "operational_delivery_by_B",
+  "joint_signoff": false,
+  "files": [
+    {
+      "path": "data/lot-5/.gitattributes",
+      "bytes": 124,
+      "sha256": "71540da790f6fe9f8b252f6f9951e0434dfd536ee4dcf56a5c1e6cb69c9906d1"
+    },
+    {
+      "path": "data/lot-5/campagne-proposee.json",
+      "bytes": 11078,
+      "sha256": "746ad6733efb4298ec0c7605ad318e8b64bb5a2781cbd83fbbff792a0d9e3303"
+    },
+    {
+      "path": "data/lot-5/corrige-propose.json",
+      "bytes": 8236,
+      "sha256": "8b9074c4133666226b75a4ab71b4e9644b86bdffc1df7cc720f627810cb88730"
+    },
+    {
+      "path": "data/lot-5/gel-operationnel-b.json",
+      "bytes": 2463,
+      "sha256": "9c9a89af153cc3dbc593b3b6f9bd1e3ff5cb1e99e8fb5608846eae2ca1f1cbfa"
+    },
+    {
+      "path": "data/lot-5/controles-b-02.json",
+      "bytes": 2992,
+      "sha256": "a7b2a48d250a33ca18546caf0d9255ef8cfffd5cc0c869933ad158daf1a0c7b4"
+    },
+    {
+      "path": "data/lot-5/grille-notation-b-02-metriques.json",
+      "bytes": 1912,
+      "sha256": "b6b2ee071cc49e7722258bb2b0b9cb80331f77a43316570218398018993d7ff8"
+    },
+    {
+      "path": "data/lot-5/grille-notation-b-02.csv",
+      "bytes": 11253,
+      "sha256": "22c5716a935426e343778915ad5c01746268ad02de9f9b36f51ddc8771841534"
+    },
+    {
+      "path": "data/lot-5/notation-b-02.json",
+      "bytes": 11328,
+      "sha256": "183011705c1336b4840a00b2226082ba19a7412bdb41aae100b5b649823b1013"
+    },
+    {
+      "path": "data/lot-5/lot5-brut-b-01-bridge.log",
+      "bytes": 120,
+      "sha256": "dac0b8e81ce972cd528cfb26af5ccd42e8e32f93a966ceb38eee2226d63bddc4"
+    },
+    {
+      "path": "data/lot-5/lot5-brut-b-01-execution.json",
+      "bytes": 4148,
+      "sha256": "a3e3c71838618251336815d73c9bbbd06b8169cee083e15c339b29f5dbc0bcd1"
+    },
+    {
+      "path": "data/lot-5/lot5-brut-b-02-bridge.log",
+      "bytes": 2064,
+      "sha256": "572be73c853a46e75f532d17b46780acbb1b70a7725682608c9d92231f6129e0"
+    },
+    {
+      "path": "data/lot-5/lot5-brut-b-02-execution.json",
+      "bytes": 4324,
+      "sha256": "e894e6795f80e5931110c7030c3e6e9021af3cc8a3ff951799756c663c6bfe03"
+    },
+    {
+      "path": "data/lot-5/lot5-brut-b-02-history.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/lot-5/lot5-brut-b-02.jsonl",
+      "bytes": 4083,
+      "sha256": "fc0e254364ddfa264ccbd7d3a59f2da38a82fc84a73ba18c7e452e0588919da1"
+    },
+    {
+      "path": "scripts/lot5_b_campaign.py",
+      "bytes": 9959,
+      "sha256": "49a7ae6f1f9763f47e322cbf07960a903ee6a434ec576d1cf1aaee914c1c13bf"
+    },
+    {
+      "path": "scripts/lot5_b_score.py",
+      "bytes": 4651,
+      "sha256": "c0ad9e707214df13b54b0300fbf439bddb0fcf58226145b70e875b924e16ca79"
+    },
+    {
+      "path": "tests/test_lot5_b_delivery.py",
+      "bytes": 6582,
+      "sha256": "6709a70ff2165123bc5b5f57e92895309e09d9294ec91d9cb08b763b63bf274f"
+    },
+    {
+      "path": "docs/lot-5-fiches.md",
+      "bytes": 9213,
+      "sha256": "662eb9f562de5973718eabc3e93693be4c9d725dc10393c65b63b8d83bec5000"
+    },
+    {
+      "path": "docs/lot-5-b-verdict-gel.md",
+      "bytes": 7125,
+      "sha256": "d7a4faa6e95287a1a2f7d7426e46ef844e00046f0feccf57995090008dc4ad8c"
+    },
+    {
+      "path": "docs/lot-5-b-moteur-cpu.md",
+      "bytes": 5581,
+      "sha256": "64f53ce544d314e429d30a9692530680758aad8c7d712badec7a8fdc282b8df3"
+    },
+    {
+      "path": "docs/lot-5-b-rapport-final.md",
+      "bytes": 8992,
+      "sha256": "cb1e0e235e2c9e97a210000e6c6d85d52246c0a720afa1a2aaf8496d9f3f9d70"
+    },
+    {
+      "path": "docs/lot-5-b-reproduction.md",
+      "bytes": 4374,
+      "sha256": "8ef87f4e793ba32aa8b8becdc8eaa97e9a5a889dd7b10fb7725b7c9fae65b220"
+    }
+  ],
+  "preserved_existing_untracked": [
+    "data/lot-4/b-benchmark-validation.json",
+    "data/lot-4/b-clip-recipe-worker.log",
+    "data/lot-4/clip-benchmark.log",
+    "data/lot-4/resnet50-benchmark.log",
+    "docs/lot-5-b-checklist-execution.md"
+  ],
+  "remaining": [
+    "Manual publication by user",
+    "Human review of grading Q12/Q13/Q15/Q19",
+    "Final visual reading of facts and source links not completed; Chrome automation blocked",
+    "No joint A/B signoff claimed"
+  ]
+}

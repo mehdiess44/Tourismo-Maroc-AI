@@ -1,0 +1,6 @@
+# Stable bytes for the frozen Lot 5 inputs, including Windows checkouts.
+*.json text eol=lf
+*.csv text eol=lf
+*.jsonl -text
+lot5-brut-b-01-bridge.log -text
+lot5-brut-b-02-bridge.log -text

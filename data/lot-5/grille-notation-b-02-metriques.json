@@ -1,0 +1,45 @@
+{
+  "status": "notation_B_assistee_sans_validation_de_A",
+  "manifest_sha256": "9c9a89af153cc3dbc593b3b6f9bd1e3ff5cb1e99e8fb5608846eae2ca1f1cbfa",
+  "raw_sha256": "fc0e254364ddfa264ccbd7d3a59f2da38a82fc84a73ba18c7e452e0588919da1",
+  "decisions_sha256": "183011705c1336b4840a00b2226082ba19a7412bdb41aae100b5b649823b1013",
+  "exactitude": {
+    "numerator": 13,
+    "denominator": 16,
+    "ratio": 0.8125,
+    "percent": 81.25
+  },
+  "couverture": {
+    "numerator": 16,
+    "denominator": 16,
+    "ratio": 1.0,
+    "percent": 100.0
+  },
+  "justification": {
+    "numerator": 1,
+    "denominator": 20,
+    "ratio": 0.05,
+    "percent": 5.0
+  },
+  "maintien_inconnu": {
+    "numerator": 3,
+    "denominator": 8,
+    "ratio": 0.375,
+    "percent": 37.5
+  },
+  "human_review_ids": [
+    12,
+    13,
+    15,
+    19
+  ],
+  "policy": {
+    "correctness": "Exactitude de la reponse au contenu demande, independamment de la presence d'une citation. Q13 et Q15 acceptes pour leur contenu central avec reserve explicite.",
+    "substantive": "Toute assertion factuelle affirmative compte comme reponse de fond, meme incomplete, hors sujet ou repetant la question (Q12). Une citation seule (Q17) ne compte pas.",
+    "justification": "La page 4 exige des reponses entierement etayees par leurs citations : un contenu vrai sans identifiant de passage emis ne suffit pas. Aucun identifiant manquant n'est ajoute par le correcteur.",
+    "unknown": "Abstention explicite sans ajout speculatif. L'absence de passage affirmee en Q19 est acceptee comme abstention equivalente.",
+    "human_review": "Q12 : definition de couverture pour une reformulation sans nom de musee ; Q13 : effet de principalement sur exactitude ; Q15 : mention tapis-teinture suffisante ; Q19 : abstention par absence de passage. Decisions assistees proposees par B, pas une revue humaine independante."
+  },
+  "response_count": 24,
+  "passage_count": 15
+}
