@@ -36,6 +36,7 @@ $python = '.\.venv\Scripts\python.exe'
 & $python -m pip install -r requirements-dev.txt -r requirements-streamlit.txt
 & $python -m pip check
 npm --prefix frontend ci
+npm --prefix frontend test
 npm --prefix frontend run build
 ```
 
