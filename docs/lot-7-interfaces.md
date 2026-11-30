@@ -1,5 +1,22 @@
 # Lot 7 — Intégration des interfaces
 
+## Recette de A après l’intégration de B
+
+**30 novembre 2026.** Le dernier push de B examiné est [67ceb9b](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/67ceb9b5ac72bcd0d5297ab5488dce37ba8ec0c2). Le code testé sur A est f07a28267e1a2676da326a5a7bd3aab53ecee61b. Streamlit calcule la date par défaut à Meknès et présente step.start comme le début de l’étape après l’attente. Deux régressions ont été reproduites puis corrigées. **48 tests Python et 5 tests React** passent. La compilation Vite réussit.
+
+A a utilisé Edge et FastAPI avec un worker sur PostGIS. L’API sert les 12 fiches du catalogue et les huit lieux. Les deux clients ont confirmé Bab Mansour avec la photo pilote, ouvert sa notice, traité un JPG invalide puis valide et permis une correction manuelle après une photo incertaine. Le lien Zellige mène à Dar Jamaï puis au départ dar-jamai. La source FNM a été ouverte depuis Streamlit. Le formulaire conserve ce départ.
+
+| Contrôle sur A | Observation |
+| --- | --- |
+| Trois témoins React, dans la même session | 48 min, refus avec effacement de la polyligne et des étapes, puis 160 min et une visite finale unique de Dar Jamaï de 40 min. Crédit OpenStreetMap visible. |
+| Trois témoins Streamlit | AppTest a actionné le formulaire et envoyé les trois demandes à FastAPI. Les réponses concordent avec les témoins HTTP de référence. Le refus efface le total précédent. |
+| Attente dans Streamlit | Le cas contrôlé issu du réseau simulé du lot 6 donne 65 min. La première visite affiche « début 10:30 » et 20 min d’attente. |
+| Reprises Streamlit | Après arrêt de FastAPI, le catalogue signale la panne. Après redémarrage, le réessai fonctionne. En démarrant sans modèle, le choix manuel et la source Zellige restent accessibles. |
+| React au clavier et à 390 px | Confirmation par Tab et Entrée avec focus visible, trajet lisible, sans débordement. |
+| React et incidents HTTP | Une réponse photo retardée est invalidée par le changement de type. Le modèle indisponible injecté laisse le choix manuel. Une réponse 503 de /map conserve la liste et le fond peut être rechargé. |
+
+Les comparaisons numériques du lot 6 restent la référence. Les deux clients laissent visibles l’incertitude des ouvertures et les limites d’accès. **Point de reprise** — B doit reproduire la recette navigateur des deux clients sur la révision commune du lot 8. [Témoins HTTP](../data/lot-6/recette-http-a.json) · [Preuves automatisées de B](lot-7-b-integration.md)
+
 **Partie A réalisée et vérifiée localement le 30 novembre 2026.** Le parcours photo et fiches fonctionne dans Streamlit. Le parcours de la fiche vers la promenade fonctionne dans React compilé. La validation croisée attend les deux livrables de B et la recette commune au même SHA.
 
 ## Versions et données
