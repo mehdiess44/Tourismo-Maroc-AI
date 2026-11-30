@@ -1,5 +1,15 @@
 # Lot 5 — fiches patrimoniales et campagne de questions
 
+## Revue de A après la publication de B
+
+**30 novembre 2026.** Le dernier push de B examiné est [460ae75](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/460ae759dfe9649a13b5627f41496254309d441c). Le contenu de référence reste 7e842ff. Le brut et les journaux du pont ont retrouvé leurs octets Windows d’origine, dont le SHA-256 du JSONL fc0e254364ddfa264ccbd7d3a59f2da38a82fc84a73ba18c7e452e0588919da1. Le gel, les réponses et la grille initiale de B sont conservés.
+
+La [revue indépendante de A](lot-5-a-revue-campagne.md) donne **12/16** en exactitude, **15/16** en couverture, **1/19** en justification et **3/8** en abstention. Les écarts portent sur Q12 et Q13. Q15 et Q19 conservent le verdict de B. La campagne officielle rapportée reste l’exécution de B. La recette A n’a pas rappelé Qwen.
+
+Sur la branche du lot 5, 44 tests ciblés passent. La suite complète donne 65 réussites et quatre échecs connus de données de test du lot 4. Ces tests du lot 4 ont été corrigés dans la lignée du lot 6. Sur la révision d’interface f07a282, A a contrôlé les 12 fiches PostGIS et les huit lieux, ouvert la notice de Bab Mansour et la preuve du décor de Zellige à Dar Jamaï, puis vérifié le départ vers Dar Jamaï. Le catalogue est identique au catalogue relu.
+
+**Point de reprise** — Relecture par B des verdicts de A et décision commune sur la remise. [Grille A](../data/lot-5/grille-notation-a-02.csv) · [Métriques A](../data/lot-5/grille-notation-a-02-metriques.json)
+
 **État au 30 novembre 2026 — gel opérationnel de B et campagne CPU réelle terminée.** Sur instruction explicite de l’utilisateur, B a figé le contenu corrigé de `7e842ff99e7ae9e1bcd40090ba4276436274b077`, sans revendiquer d’approbation de A. [Manifeste et empreintes](../data/lot-5/gel-operationnel-b.json) · [24 sorties exactes](../data/lot-5/lot5-brut-b-02.jsonl) · [Rapport et réserves restantes](lot-5-b-rapport-final.md).
 
 A a intégré la revue de B sur les 29 faits monumentaux et a relu les 16 faits artisanaux proposés par B. Le catalogue contient les 12 fiches du pilote. L’historique de préparation ci-dessous est conservé ; il est complété par le gel opérationnel B et les résultats réels du rapport final. La recette visuelle et quatre décisions de notation restent à relire ; aucune clôture commune n’est revendiquée.
@@ -50,7 +60,7 @@ La relecture du corpus complet a confirmé les huit inconnues.
 
 ## Gel et notation
 
-Le gel opérationnel B est défini par le manifeste et les deux empreintes, avant toute inférence. Le contenu de `7e842ff` est conservé ; seules les métadonnées de statut et les fins de ligne ont été fixées. Le futur commit contenant les livrables reste à publier manuellement. Le corrigé est réservé à la notation. La campagne réelle contient 24 réponses ; la notation assistée B et ses quatre réserves figurent dans le rapport. [Reproduction](lot-5-b-reproduction.md) · [Moteur et historique](lot-5-b-moteur-cpu.md).
+Le gel opérationnel B est défini par le manifeste et les deux empreintes, avant toute inférence. Le contenu de `7e842ff` est conservé ; seules les métadonnées de statut et les fins de ligne ont été fixées. Le commit 460ae75 a publié les livrables de B. Le corrigé est réservé à la notation. La campagne réelle contient 24 réponses ; la notation assistée B et ses quatre réserves figurent dans le rapport. [Reproduction](lot-5-b-reproduction.md) · [Moteur et historique](lot-5-b-moteur-cpu.md).
 
 B remet le JSONL brut, la commande, le commit, les empreintes et les versions du modèle et du moteur. A vérifie les 24 identifiants, les passages remontés et les textes bruts avant la notation. B relit ensuite la grille.
 
