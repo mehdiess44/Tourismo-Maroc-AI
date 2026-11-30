@@ -2,6 +2,27 @@
 
 Le membre A a préparé la campagne et exécuté la première recette locale le 30 novembre 2026. Le calcul testé correspond à `89a5d88`, sur la branche `lot-6`. Le réseau reste celui du pilote OpenStreetMap. Le contrôle des accès et du réseau et la recette sur le PC B sont attendus.
 
+## Révision à reproduire sur le PC B
+
+Utiliser le commit `7a310235579797eecffcb0a2bdd44948b391133f` de la branche `lot-6`. Le PC A a exécuté les **28 tests avec succès** sur ce commit le 30 novembre 2026. Le rejeu des **48 résultats de campagne** et des **six résultats témoins** a retrouvé les mêmes réponses que le rapport brut initial. Les temps de calcul restent propres à chaque exécution.
+
+Depuis la racine du dépôt sous Windows, récupérer la révision, puis installer les dépendances dans le `.venv` du projet. L’environnement testé utilise Python 3.13.3, pytest 9.2.0, PyTorch 2.9.1+cpu, torchvision 0.24.1+cpu, ONNX 1.23.2, ONNX Runtime 1.32.0, OR-Tools 9.15.6755 et tzdata 2026.6.
+
+```powershell
+git fetch origin
+git switch --detach 7a310235579797eecffcb0a2bdd44948b391133f
+git rev-parse HEAD
+$python = '.\.venv\Scripts\python.exe'
+& $python -m pip install 'torch==2.9.1+cpu' 'torchvision==0.24.1+cpu' --index-url https://download.pytorch.org/whl/cpu
+& $python -m pip install -r requirements-dev.txt -r requirements-research.txt
+& $python -m pip check
+Remove-Item Env:TOURISMO_DATABASE_URL -ErrorAction SilentlyContinue
+& $python -m pytest -q
+& $python -m scripts.evaluate_walks --output data/lot-6/resultats-b.json
+```
+
+Si le `.venv` manque, le créer d’abord avec `py -3.13 -m venv .venv`. Relever le SHA et les versions réellement utilisées. Après le rejeu, créer une branche de travail à partir de ce commit pour ajouter les preuves de B.
+
 ## Données et parcours à contrôler avec B
 
 Les huit identifiants concordent entre le catalogue, les points du pilote et le réseau. Les durées de visite du pilote sont conservées. Le registre distingue la visite intérieure de l’observation extérieure et consigne les intérêts, les horaires affichés, leur source et leur date de consultation. Les notices consultées ne permettent pas de confirmer des créneaux applicables au 22 novembre 2026. Les huit ouvertures de cette campagne restent donc inconnues et les avis s’affichent pour les lieux visités. [Registre des huit lieux](../data/lot-6/lieux.json)
