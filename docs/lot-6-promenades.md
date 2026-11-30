@@ -1,72 +1,85 @@
 # Lot 6 — Promenades à pied à Meknès
 
-Le membre A a préparé la campagne et exécuté la première recette locale le 30 novembre 2026. Le calcul testé correspond à `89a5d88`, sur la branche `lot-6`. Le réseau reste celui du pilote OpenStreetMap. Le contrôle des accès et du réseau et la recette sur le PC B sont attendus.
+**Reproduction informatique validée sur A et B. Clôture du pilote en attente de la recette visuelle de B et d’une décision commune sur les limites d’accès.**
 
-## Révision à reproduire sur le PC B
+La référence commune testée est [e98e5931338f87396e819204e9acdb3e4d9c113b](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/e98e5931338f87396e819204e9acdb3e4d9c113b). Le 30 novembre 2026, A a rejoué la campagne au même SHA que B. Son relevé d’origine, au SHA 89a5d88a9aa74881e218fa9d79b876e4f6a2c193, est conservé. Le rapport de B et son fichier brut ont été livrés dans ba1107c. [Premier relevé A](../data/lot-6/resultats-a.json) · [Rejeu A](../data/lot-6/resultats-a-rejeu.json) · [Rejeu B](../data/lot-6/resultats-b.json) · [Rapport B](lot-6-b-rapport-final.md)
 
-Utiliser le commit `7a310235579797eecffcb0a2bdd44948b391133f` de la branche `lot-6`. Le PC A a exécuté les **28 tests avec succès** sur ce commit le 30 novembre 2026. Le rejeu des **48 résultats de campagne** et des **six résultats témoins** a retrouvé les mêmes réponses que le rapport brut initial. Les temps de calcul restent propres à chaque exécution.
+## Révision et commandes de reproduction
 
-Depuis la racine du dépôt sous Windows, récupérer la révision, puis installer les dépendances dans le `.venv` du projet. L’environnement testé utilise Python 3.13.3, pytest 9.2.0, PyTorch 2.9.1+cpu, torchvision 0.24.1+cpu, ONNX 1.23.2, ONNX Runtime 1.32.0, OR-Tools 9.15.6755 et tzdata 2026.6.
+| Entrée | SHA-256 des octets utilisés sur A et B |
+| --- | --- |
+| [Réseau pilote](../data/network.json) | 57140f8a1991293aad1082dd27f256fe1918c815880f954e6e41e42b0b7d4e83 |
+| [Scénarios et attentes](../data/lot-6/scenarios.json) | 70143a7709f24df3790d7cf64403a3e89885cb483038ec28d1d49be59a077e46 |
+
+Les 12 demandes de référence utilisent le réseau pilote. Les quatre cas contrôlés utilisent les sections controlled et simulation de scenarios.json pour définir des distances et horaires fictifs. Deux demandes témoins s’ajoutent à la campagne. Les trois stratégies utilisent les mêmes contraintes et les mêmes bornes OR-Tools, soit 800 ms et 100 solutions par calcul, avec insertion parallèle au moindre coût.
+
+Depuis la racine d’un worktree au SHA testé, utiliser le Python de l’environnement virtuel du projet disposant de requirements-dev.txt et requirements-research.txt. Les tests de vision utilisent aussi la paire PyTorch et torchvision CPU. Choisir un fichier neuf pour la sortie.
 
 ```powershell
-git fetch origin
-git switch --detach 7a310235579797eecffcb0a2bdd44948b391133f
+$python = 'C:/Users/mehdi/Tourismo-Maroc AI/.venv/Scripts/python.exe'
+$resultatA = Join-Path $env:TEMP 'resultats-a-lot6-rejeu.json'
 git rev-parse HEAD
-$python = '.\.venv\Scripts\python.exe'
-& $python -m pip install 'torch==2.9.1+cpu' 'torchvision==0.24.1+cpu' --index-url https://download.pytorch.org/whl/cpu
-& $python -m pip install -r requirements-dev.txt -r requirements-research.txt
-& $python -m pip check
 Remove-Item Env:TOURISMO_DATABASE_URL -ErrorAction SilentlyContinue
 & $python -m pytest -q
-& $python -m scripts.evaluate_walks --output data/lot-6/resultats-b.json
+& $python -m scripts.lot6_b_audit_network
+& $python -m scripts.evaluate_walks --output $resultatA
+& $python -m scripts.lot6_b_validate --results $resultatA
+& $python -m scripts.lot6_b_validate --results $resultatA --group controlled --case attente-permise --strategy network
 ```
 
-Si le `.venv` manque, le créer d’abord avec `py -3.13 -m venv .venv`. Relever le SHA et les versions réellement utilisées. Après le rejeu, créer une branche de travail à partir de ce commit pour ajouter les preuves de B.
-
-## Données et parcours à contrôler avec B
-
-Les huit identifiants concordent entre le catalogue, les points du pilote et le réseau. Les durées de visite du pilote sont conservées. Le registre distingue la visite intérieure de l’observation extérieure et consigne les intérêts, les horaires affichés, leur source et leur date de consultation. Les notices consultées ne permettent pas de confirmer des créneaux applicables au 22 novembre 2026. Les huit ouvertures de cette campagne restent donc inconnues et les avis s’affichent pour les lieux visités. [Registre des huit lieux](../data/lot-6/lieux.json)
-
-- **Trajet témoin court** — Bab Mansour → Dar Jamaï, 10 h le 22 novembre 2026 à Meknès, 3 h disponibles, 4 km/h, architecture. Le chemin direct dans le réseau du pilote mesure 374,78 m, soit 6 min arrondies. Comparer la demande avec une arrivée simple et celle qui impose aussi 40 min de visite à Dar Jamaï. L’heure limite est 13 h dans les deux cas.
-- **Second tracé à contrôler** — Héri es-Souani → médersa Bou Inania, 2 351,66 m sur le réseau actuel, soit 36 min arrondies à 4 km/h. Comparer les polylignes aux accès réels et relever les éventuels obstacles. Distinguer les accès de Héri es-Souani et du bassin Agdal.
-
-Le jeu du PC A utilise le réseau fourni dans le dépôt. Le dernier élément de l’extrait est daté du 21 novembre 2026 à 18 h 44 UTC. Les réponses et les empreintes du fichier réseau et des scénarios sont dans le résultat brut. Les distances sont en mètres. Les polylignes de l’API destinées à Leaflet utilisent latitude puis longitude. La couche GeoJSON des rues utilise longitude puis latitude. © OpenStreetMap contributors. [Réseau pilote](../data/network.json) · [Licence et attribution](https://www.openstreetmap.org/copyright)
-
-Le lieu artisanal reste à intégrer après validation de son association au lot 5 et contrôle de son accès piéton.
-
-## Campagne du PC A
-
-Comparer les 12 demandes de référence et les quatre cas simulés sur les trois stratégies. Les deux variantes témoins figurent en annexe. Le script enregistre les requêtes, les réponses avec leur tracé, les attentes, les durées et les écarts. Les horaires et distances des quatre cas contrôlés sont **simulés**. [Scénarios et attentes](../data/lot-6/scenarios.json) · [Réponses et métriques du PC A](../data/lot-6/resultats-a.json)
+Depuis un worktree de remise qui contient le comparateur et les preuves de B, comparer les deux fichiers avec un autre nom de sortie neuf.
 
 ```powershell
-.\.venv\Scripts\python.exe -m scripts.evaluate_walks --output data/lot-6/resultats-b.json
+& $python -m scripts.lot6_b_compare --a data/lot-6/resultats-a-rejeu.json --b data/lot-6/resultats-b.json --output (Join-Path $env:TEMP 'comparaison-ab-lot6.json')
 ```
 
-Utiliser un chemin de sortie neuf pour chaque nouvelle exécution. Les bornes sont 800 ms et 100 solutions par calcul, avec insertion parallèle au moindre coût en première stratégie de recherche. Les trois méthodes partagent les contraintes de marche, visite, horaires, étapes imposées et budget. La proximité géographique utilise l’écart entre coordonnées. Le temps sur réseau utilise la marche sur les chemins. La personnalisation renforce la préférence pour les visites qui correspondent aux intérêts demandés.
+A a utilisé Windows 11 AMD64, Python 3.13.3, pytest 9.2.0, FastAPI 0.165.0, Uvicorn 0.54.0, tzdata 2026.6, PyTorch 2.9.1+cpu et torchvision 0.24.1+cpu. B a relevé Python 3.12.0 et les mêmes versions de pytest, FastAPI, Uvicorn et tzdata. Les deux fichiers bruts indiquent OR-Tools 9.15.6755. [Environnement de B](lot-6-b-rapport-final.md#architecture-et-démarrage-local)
 
-| Sur les 12 demandes du pilote | Géographique | Temps sur réseau | Personnalisée |
-|---|---:|---:|---:|
-| Parcours acceptés | 12 | 12 | 12 |
-| Visites cumulées | 14 | 47 | 38 |
-| Visites correspondant à l’intérêt demandé | 12 | 26 | 27 |
-| Temps cumulé de marche | 252 min | 669 min | 531 min |
-| Temps cumulé d’attente | 0 min | 0 min | 0 min |
-| Diversité des intérêts, somme des nombres distincts par demande | 10 | 33 | 34 |
-| Temps de calcul médian sur A | 2,54 ms | 2,36 ms | 2,33 ms |
+## Comparaison des résultats et validation indépendante
 
-Sur ces demandes, le temps sur réseau produit plus de visites et de marche. La personnalisation propose une visite correspondant à l’intérêt de plus, avec neuf visites totales de moins. Pour étudier un cas précis, comparer les étapes des trois réponses d’une même demande dans le JSON.
+| Groupe | Résultats comparés | Acceptés | Refus attendus | Écarts hors temps de calcul |
+| --- | ---: | ---: | ---: | ---: |
+| 12 demandes de référence | 36 | 36 | 0 | 0 |
+| 4 scénarios simulés | 12 | 6 | 6 | 0 |
+| 2 témoins | 6 | 6 | 0 | 0 |
 
-Les quatre cas simulés donnent le statut et les durées attendus pour chaque stratégie. Le budget d’une heure avec ouverture à 10 h 30 est insuffisant. Avec trois heures, l’itinéraire prend 65 min, dont 20 min d’attente. Avec ouverture inconnue, il prend 45 min et le résultat nomme Bou Inania dans l’avertissement. La fermeture attestée de Bou Inania rend sa visite obligatoire impossible. Les deux trajets témoins sont acceptés avant 13 h, avec la durée prévue pour Dar Jamaï. Les 48 résultats de référence et les six témoins satisfont les vérifications de A. Le contrôle indépendant de B doit encore statuer sur le réseau et les parcours.
+Les 16 scénarios ont chacun trois résultats distincts. Les statuts, motifs, visites, temps de marche, attentes, durées, polylignes et avertissements concordent. Les attentes historiques sont satisfaites sur les deux PC. Les **48 parcours acceptés en comptant les témoins** ont été contrôlés, avec **zéro violation vérifiable**. Parmi eux, **38** comportent au moins un avertissement d’ouverture inconnue. Les six refus simulés renvoient une liste d’étapes vide, avec trois refus pour impossibilité de respecter les contraintes et trois pour étape obligatoire fermée ou inaccessible. [Comparaison A et B](../data/lot-6/comparaison-ab.json) · [Verdicts par scénario et stratégie](../data/lot-6/verdicts-a-rejeu.json)
 
-## Recette HTTP et interface
+Sur les 12 demandes de référence, les médianes de calcul A / B sont de **2,65 / 6,46 ms** pour la proximité géographique, **2,46 / 5,96 ms** pour le temps sur réseau et **2,51 / 6,02 ms** pour la personnalisation. Ces durées dépendent du PC. La stratégie réseau privilégie le temps de marche et le choix de visites, tandis que la personnalisation pondère les centres d’intérêt. Sur les 12 demandes, la comparaison historique compte 14, 47 et 38 visites respectivement, dont 12, 26 et 27 liées à l’intérêt demandé. [Résultats et métriques bruts](../data/lot-6/resultats-a-rejeu.json)
 
-- Le solveur réserve la visite obligatoire de la destination à l’étape finale. Son attente et sa durée entrent dans le total. Dar Jamaï compte 40 min lorsque la demande impose sa visite.
-- Le test HTTP local a couvert un résultat accepté, un lieu invalide, une requête de forme invalide avec HTTP 422 et un budget insuffisant. Le code distingue aussi un délai de recherche expiré et une erreur technique.
-- Dans Chrome sur A, l’essai Bab Mansour → Dar Jamaï avec visite obligatoire a montré Dar Jamaï une seule fois, une fin à 12 h 40 et l’avertissement d’ouverture inconnue. La liste suit les étapes de la réponse HTTP et le dernier repère de carte porte le nom de Dar Jamaï. Avec une heure et Héri es-Souani ajouté en visite obligatoire, l’interface affiche le refus et retire l’ancien itinéraire.
-- Pour reproduire le test dans l’interface, compiler le frontend, lancer `tourismo.api:app` localement et ouvrir l’onglet **Créer une promenade**. Renseigner le trajet témoin et cocher Dar Jamaï dans **Étapes obligatoires**. Pour le refus, choisir une heure et cocher aussi Héri es-Souani.
+Le validateur de B lit la demande, la réponse et le réseau correspondant au cas. Il recalcule la marche en minutes par liaison, arrondie à l’entier supérieur, ainsi que les attentes, l’intégralité des plages d’ouverture, les durées, le budget et les visites obligatoires. Il vérifie les coordonnées, le sens des liaisons, la destination et les avertissements d’ouverture inconnue. Il est indépendant du solveur et d’OR-Tools. Les **43 tests** du dépôt ont réussi sur A, dont les **15 tests du validateur**. [Guide du validateur](lot-6-b-validation.md)
 
-## Éléments attendus de B pour la clôture
+| Falsification sur une copie de la réponse personnalisée valide | Motif constaté sur A |
+| --- | --- |
+| Marche de la première liaison abaissée de 7 à 6 min | Marche annoncée 6 min, calcul 7 min pour 415,51 m. |
+| Visite obligatoire de Dar Jamaï abaissée de 40 à 0 min | Visite obligatoire manquante. Fin annoncée à 12 h 40 au lieu de 12 h 00 après recalcul et total annoncé de 160 min au lieu de 120 min. |
 
-1. Vérifier les entrées et segments, le crédit et la version de l’extrait. Documenter les passages incertains et les parcours concernés. Figer ensemble les données après les corrections.
-2. Fournir le validateur indépendant du solveur. Il doit reprendre les demandes, les réponses et le réseau, recalculer les temps à partir des mètres et vérifier la chronologie, les ouvertures, les visites obligatoires, le budget et la géométrie. Démontrer qu’il détecte une durée minorée et une visite obligatoire manquante.
-3. Rejouer la campagne sur le second PC et fournir la preuve d’une promenade acceptée, d’une demande impossible et d’une ouverture inconnue dans l’interface. Comparer la carte, la liste et les durées. Consigner le commit et les versions. Les deux membres dateront leur validation après correction de toute violation.
+Dar Jamaï apparaît une seule fois comme dernière étape du témoin avec visite obligatoire, avec **40 min** comptées une seule fois. Les durées totales sont de **133, 160 et 160 min** selon la stratégie.
+
+## Réserves sur les accès et les passages
+
+La relecture de A confirme la cohérence des **huit identifiants**, des **56 liaisons orientées distinctes** et des huit boucles de longueur nulle. Le recalcul de Haversine donne un écart maximal de **0,0048 m**. Chaque liaison est présente dans la couche des rues et chaque géométrie inverse est conforme. Le réseau et les réponses utilisent l’ordre latitude, longitude. Le GeoJSON utilise longitude, latitude. La date du dernier élément OSM est le 21 novembre 2026 à 18 h 44 min 27 s UTC. L’extrait d’origine, les identifiants des voies et leurs tags d’accès restent à documenter. [Audit de B et superposition](lot-6-b-reseau.md) · [Périmètre des réserves de A](../data/lot-6/perimetre-reserves-a.json)
+
+| Point examiné | Verdict de A et suite |
+| --- | --- |
+| Bab Mansour ↔ Dar Jamaï | **Cohérence géométrique confirmée, accès à confirmer.** 374,78 m dans chaque sens, 27 segments dans la comparaison cartographique de B, dont 2 avec escaliers et 5 sur voies secondaires. Vérifier les traversées, le côté de la porte de Bab Mansour, son raccordement de 31 m et l’entrée de Dar Jamaï. À 4 km/h, 6 min de marche sont estimées sur le graphe. |
+| Bassin Agdal | **Réserve confirmée et ouverte.** Le point OSM désigne l’eau. Le raccordement de 81 m n’identifie pas un accès public sur une rive. Contrôler la rive, le chemin de raccordement et la liaison Héri ↔ Agdal de 275,99 m. |
+| Prison Qara | **Réserve ouverte.** Le décalage de 42 m rend incertains l’entrée et le côté de rue. Le détour de 742,10 m vers le mausolée, pour environ 235,74 m à vol d’oiseau, demande une vérification de la voie et des accès. |
+| Héri es-Souani | **Réserve ouverte.** Le décalage de 6 m rapproche le repère de la voie. L’emplacement du portail et la praticabilité des passages proches des murs restent à confirmer, notamment vers Bou Inania sur 2 351,66 m. Le segment exact du passage auprès des murs et ses conditions d’accès demandent un relevé de terrain ou une preuve du gestionnaire. L’entrée doit être traitée séparément de celle d’Agdal. |
+| Autres points et traçabilité | **Réserve ouverte.** L’audit de B relève aussi le côté ou l’entrée à confirmer pour les autres lieux. La géométrie et la symétrie n’établissent pas les droits de passage ni les sens piétons autorisés. |
+
+Le fichier de périmètre répertorie les paires qui ont le lieu en extrémité ou partagent un segment avec le corridor à examiner. Il repère aussi les liaisons intermédiaires utilisées par les scénarios réels et les témoins. Ce filtre large retient **32 paires** pour Bab Mansour, **26** pour Agdal, **40** pour Qara et **42** pour Héri. Un recoupement signale un trajet à examiner. Il reste à identifier précisément les segments litigieux à l’intérieur des corridors. Les scénarios simulés sont hors de ce relevé cartographique.
+
+Pour l’usage visiteur, garder le statut **pilote cartographique** et présenter les durées comme des estimations hors raccordements. Suspendre toute garantie de praticabilité pour les liaisons concernées jusqu’à vérification du passage public ou accord explicite sur leur exclusion. L’ouverture inconnue est une réserve différente qui porte sur les horaires de visite à la date choisie. La modification d’un fichier commun de calcul ou du validateur demandera un nouveau SHA et un rejeu des deux PC. Le lieu artisanal supplémentaire reste conditionné à la validation de sa fiche et de son accès à pied.
+
+## Recette de l’application et clôture
+
+Le 30 novembre 2026, A a compilé le frontend avec npm ci et npm run build, puis l’a servi depuis FastAPI au SHA testé. Playwright a exécuté les trois cas dans Edge sur A. Les formulaires et le résultat sont cohérents avec les réponses HTTP archivées. Les deux tracés acceptés partent du premier repère et aboutissent au dernier. Le contrôle SVG du refus retrouve les huit lieux et aucune polyligne d’itinéraire. L’attribution **© OpenStreetMap contributors** reste affichée dans les trois cas. [Réponses HTTP de A](../data/lot-6/recette-http-a.json)
+
+| Cas à 10 h le 22 novembre 2026 | Relevé de A |
+| --- | --- |
+| Direct Héri es-Souani → Bou Inania, 1 h, 3 km/h, sans intérêt ni étape imposée | 48 min, fin 10 h 48. Une étape Bou Inania avec 48 min de marche, 0 min d’attente et 0 min de visite. Deux repères et tracé dans le bon sens. |
+| Impossible Bab Mansour → Dar Jamaï, 1 h, 4 km/h, architecture, Dar Jamaï et Héri obligatoires | « La marche et les visites obligatoires dépassent le budget. » Le tracé, la durée et la liste du résultat précédent ont disparu. |
+| Ouverture inconnue Bab Mansour → Dar Jamaï, 3 h, 4 km/h, architecture, Dar Jamaï obligatoire | 160 min, fin 12 h 40. Cinq étapes dans l’ordre de la réponse HTTP et six repères. Dar Jamaï apparaît une seule fois en dernière étape avec 40 min de visite. Cinq avertissements d’ouverture inconnue, dont Dar Jamaï. |
+
+B a livré les résultats de calcul et ses contrôles HTTP. Sa [checklist Chrome](lot-6-b-rapport-final.md#checklist-chrome--concordance-des-parcours-encore-non-vérifiée-sur-le-pc-b) reste à renseigner avec trois captures datées ou un relevé équivalent de la carte, de la liste, des durées et des avertissements. Les deux membres doivent ensuite dater leur décision sur les réserves d’accès. Ces deux éléments conditionnent la clôture du lot.
