@@ -1,6 +1,6 @@
 # Lot 5 — reproduction de la remise opérationnelle B
 
-Exécuter depuis `C:\Projet_init_TourismoAi\Tourismo-Maroc-AI`, branche `lot-5`. Référence du contenu : `7e842ff99e7ae9e1bcd40090ba4276436274b077` ; le manifeste et les sorties sont pour l’instant des modifications locales non commitées. Utiliser les fichiers du même futur commit de publication. Aucune fusion automatique de `main` n’est nécessaire.
+Utiliser la branche lot-5. Le contenu de départ vient de 7e842ff et la remise a été publiée à [460ae75](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/460ae759dfe9649a13b5627f41496254309d441c). Les empreintes et le rendu de notation vérifiés après publication sont consignés dans la [revue de A](lot-5-a-revue-campagne.md).
 
 ## Vérifier sans relancer le modèle
 
@@ -44,15 +44,6 @@ Le script `history` seul écrase une sortie existante : vérifier d’abord son 
 
 Le script utilise la sortie 02 et ses décisions individuelles, vérifie leur empreinte et produit une nouvelle copie CSV/JSON. Il ne décide pas automatiquement de la vérité historique et n’ouvre aucune connexion au modèle. Les décisions 02 ne doivent pas être appliquées à un nouveau brut 03 : une nouvelle lecture sémantique est nécessaire. Ne jamais modifier le corrigé en fonction des réponses observées.
 
-## Publication manuelle suggérée, non exécutée
+## Remise publiée
 
-```powershell
-git add -- data/lot-5 scripts/lot5_b_campaign.py scripts/lot5_b_score.py tests/test_lot5_b_delivery.py docs/lot-5-fiches.md docs/lot-5-b-verdict-gel.md docs/lot-5-b-moteur-cpu.md docs/lot-5-b-rapport-final.md docs/lot-5-b-reproduction.md
-git diff --cached --stat
-git commit -m "Geler le lot 5 pour B et archiver la campagne Qwen CPU"
-git push origin lot-5
-```
-
-Cette sélection inclut le manifeste, les deux métadonnées de gel, les réponses 02, les journaux 01/02, les décisions, la grille, les métriques et les contrôles. Elle exclut les fichiers préexistants non suivis du Lot 4 et `docs/lot-5-b-checklist-execution.md`, qui reste un historique local antérieur au gel.
-
-Le SHA du futur commit sera relevé après ton commit manuel : ne pas le remplacer rétroactivement par la référence `7e842ff`, qui désigne le contenu de départ. Le manifeste indique expressément l’absence d’approbation de A. La publication de cette remise n’affirme pas une recette visuelle ni une clôture commune.
+Le manifeste décrit les conditions avant exécution et conserve le SHA de contenu 7e842ff. Le commit de publication de B est 460ae75. Utiliser la procédure corrigée du [guide CPU](lot-5-b-moteur-cpu.md) pour un nouveau rejeu. Les fichiers de notation de B restent consultables avec les [résultats de sa campagne](lot-5-b-rapport-final.md).

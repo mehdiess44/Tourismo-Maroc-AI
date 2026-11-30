@@ -1,4 +1,4 @@
-"""Build the Lot 5 grading grid from preserved real outputs and explicit B decisions."""
+"""Build a Lot 5 grading grid from preserved output and explicit review decisions."""
 
 import argparse
 import csv
@@ -36,6 +36,7 @@ def score(manifest_path, raw_path, decision_path, prefix):
         raise ValueError("24 individual grading decisions required.")
     with (ROOT / "data/lot-5/grille-notation.csv").open(encoding="utf-8-sig", newline="") as template:
         fields = next(csv.reader(template, delimiter=";"))
+    review_label = decisions.get("review_label", "notation B assistee; revue independante non revendiquee")
     rows = []
     for response in raw:
         q, decision = expected[response["id"]], choices[response["id"]]
@@ -45,7 +46,7 @@ def score(manifest_path, raw_path, decision_path, prefix):
             "|".join(response["retrieved"]), response["raw"], "|".join(citations),
             int(decision["substantive"]), int(decision["correct"]), int(decision["fully_cited"]),
             int(decision["unknown_maintained"]), "|".join(decision["errors"]), decision["verdict"],
-            decision["reason"], "a relire humainement" if decision["human_review"] else "notation B assistee; revue independante non revendiquee",
+            decision["reason"], "a relire humainement" if decision["human_review"] else review_label,
         ])))
     def measure(n, denominator):
         return {"numerator": n, "denominator": denominator,
@@ -55,7 +56,7 @@ def score(manifest_path, raw_path, decision_path, prefix):
     unknown = [choices[i] for i in range(17, 25)]
     substantive = [d for d in choices.values() if d["substantive"]]
     metrics = {
-        "status": "notation_B_assistee_sans_validation_de_A",
+        "status": decisions["status"],
         "manifest_sha256": sha(manifest_path), "raw_sha256": sha(raw_path),
         "decisions_sha256": sha(decision_path),
         "exactitude": measure(sum(d["correct"] for d in answerable), 16),

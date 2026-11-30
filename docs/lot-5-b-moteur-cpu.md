@@ -2,7 +2,7 @@
 
 **Suite de la préparation :** le 30 novembre 2026, après gel opérationnel autorisé par l’utilisateur, les **24 questions ont réellement été exécutées** sur le corpus `data/lot-5/campagne-proposee.json` (15 passages). [Manifeste](../data/lot-5/gel-operationnel-b.json) · [Mesures et versions réelles](../data/lot-5/lot5-brut-b-02-execution.json) · [Rapport](lot-5-b-rapport-final.md) · [Commandes actuelles](lot-5-b-reproduction.md). Les commandes historiques ci-dessous utilisant les cinq passages de `data/history-evaluation.json` sont remplacées, pour cette remise, par le chemin du corpus gelé.
 
-État au 2026-11-30. **Essai de développement uniquement ; aucune des 24 questions officielles n'a été lancée.** Les quatre dossiers artisanaux, `data/history-evaluation.json` et `scripts/history.py` restent inchangés.
+La préparation du 30 novembre 2026 a porté sur un **essai fictif de développement** avant le gel et la campagne. Les quatre dossiers artisanaux, `data/history-evaluation.json` et `scripts/history.py` restent inchangés.
 
 ## Contrat du script existant
 
@@ -45,12 +45,21 @@ Un jeu temporaire, créé hors dépôt puis supprimé, comportait cinq passages 
 
 Sous Windows PowerShell, `Set-Content -Encoding utf8` a d'abord créé un BOM dans le jeu de développement et `read_json` l'a rejeté. Le jeu a été réécrit en UTF-8 **sans BOM** et le test a réussi. Le corpus officiel existant n'a pas ce problème ; aucun changement du lecteur JSON n'a été nécessaire.
 
-## Lancement officiel, après gel commun seulement
+## Rejouer la campagne gelée
 
-Après réception du **commit du corpus et du corrigé gelés**, des 24 questions et passages convenus et de la confirmation de Mehdi que la campagne peut commencer, relever de nouveau `ollama --version`, `ollama ps`, l'empreinte du modèle et le commit. Démarrer le pont, puis exécuter depuis la racine du dépôt :
+Le contenu gelé provient de 7e842ff et la remise de B a été publiée à [460ae75](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/460ae759dfe9649a13b5627f41496254309d441c). Utiliser le [corpus gelé de 15 passages](../data/lot-5/campagne-proposee.json) et vérifier ses empreintes avec le [manifeste](../data/lot-5/gel-operationnel-b.json). Le petit jeu à cinq passages de data/history-evaluation.json reste le jeu historique du prototype.
+
+Après démarrage d’Ollama et contrôle du digest, le lanceur prépare le pont, confirme le mode CPU et refuse d’écraser une sortie existante. Choisir un préfixe neuf :
 
 ```powershell
-python -m scripts.history data/history-evaluation.json lot5-brut-01.jsonl --port 8080
+New-Item -ItemType Directory -Force output/lot-5 | Out-Null
+python -m scripts.lot5_b_campaign --manifest data/lot-5/gel-operationnel-b.json --output-prefix output/lot-5/lot5-brut-rejeu-01 --port 8080
 ```
 
-Vérifier d'abord que `lot5-brut-01.jsonl` n'existe pas : le script l'écraserait. En cas d'interruption, garder la sortie partielle et relancer avec **un autre nom**. Pour une campagne complète, vérifier 24 lignes à identifiants distincts, chacune avec quatre passages retrouvés et un texte `raw`, puis remettre la sortie brute, les versions et la commande à A. Aucune commande de cette section n'a été exécutée pendant la préparation.
+La campagne manuelle utilise deux consoles. Après avoir lancé le pont avec python -m scripts.lot5_ollama_bridge --port 8080, exécuter la commande suivante avec un fichier de sortie qui n’existe pas :
+
+```powershell
+python -m scripts.history data/lot-5/campagne-proposee.json output/lot-5/lot5-brut-manuel-01.jsonl --port 8080
+```
+
+Le corrigé reste réservé à la notation. Conserver les sorties partielles en cas d’arrêt et reprendre sous un autre préfixe. [Contrôles et notation déjà réalisés](lot-5-a-revue-campagne.md) · [Preuves historiques de B](lot-5-b-rapport-final.md).
