@@ -1,5 +1,5 @@
 {
-  "status": "candidate_en_attente_de_b",
+  "status": "gele_operationnel_b",
   "prepared_on": "2026-11-29",
   "passages": [
     {
@@ -85,19 +85,12 @@
     },
     {
       "id": "agdal",
-      "text": "Le Conseil préfectoral du tourisme décrit Sahrij Souani comme un réservoir d’eau d’époque ismaïlienne. Le Conseil préfectoral le situe au nord-ouest des greniers et donne 149 mètres sur 319. À l’origine, les norias du bâtiment voisin Dar Al Ma alimentaient le bassin. Le repère 4 de la carte du Conseil préfectoral identifie Sahrij Souani comme le bassin Agdal.",
+      "text": "Le Conseil préfectoral du tourisme décrit Sahrij Souani comme un réservoir d’eau d’époque ismaïlienne. Le Conseil préfectoral le situe au nord-ouest des greniers et donne 149 mètres sur 319. À l’origine, les norias du bâtiment voisin Dar Al Ma alimentaient le bassin.",
       "organization": "Conseil préfectoral du tourisme de Meknès",
       "title": "Sahrij Souani",
       "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
       "passage": "Notice, paragraphes sur le réservoir et son alimentation",
-      "checked_on": "2026-11-30",
-      "additional_sources": [
-        {
-          "url": "https://visit-meknes.com/en/wp-content/uploads/2019/10/Flyer-Tour-des-remparts-Ang.pdf",
-          "passage": "Carte et légende, page 2 du PDF, repère 4",
-          "checked_on": "2026-11-30"
-        }
-      ]
+      "checked_on": "2026-11-30"
     },
     {
       "id": "qara",

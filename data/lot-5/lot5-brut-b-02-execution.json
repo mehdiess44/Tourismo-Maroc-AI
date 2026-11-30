@@ -1,0 +1,135 @@
+{
+  "started_at_utc": "2026-11-30T19:09:01.805293+00:00",
+  "role": "B",
+  "official_model_run": true,
+  "freeze_scope": "operational_freeze_by_B_not_approval_by_A",
+  "git_head": "7e842ff99e7ae9e1bcd40090ba4276436274b077",
+  "git_content_reference": "7e842ff99e7ae9e1bcd40090ba4276436274b077",
+  "git_status_before": " M data/lot-5/campagne-proposee.json\n M data/lot-5/corrige-propose.json\n?? data/lot-4/b-benchmark-validation.json\n?? data/lot-4/b-clip-recipe-worker.log\n?? data/lot-4/clip-benchmark.log\n?? data/lot-4/resnet50-benchmark.log\n?? data/lot-5/.gitattributes\n?? data/lot-5/gel-operationnel-b.json\n?? data/lot-5/lot5-brut-b-01-bridge.log\n?? data/lot-5/lot5-brut-b-01-execution.json\n?? docs/lot-5-b-checklist-execution.md\n?? scripts/lot5_b_campaign.py\n",
+  "manifest": "data\\lot-5\\gel-operationnel-b.json",
+  "manifest_sha256": "9c9a89af153cc3dbc593b3b6f9bd1e3ff5cb1e99e8fb5608846eae2ca1f1cbfa",
+  "inputs": [
+    {
+      "path": "data/lot-5/campagne-proposee.json",
+      "sha256": "746ad6733efb4298ec0c7605ad318e8b64bb5a2781cbd83fbbff792a0d9e3303",
+      "passages": 15,
+      "questions": 24
+    },
+    {
+      "path": "data/lot-5/corrige-propose.json",
+      "sha256": "8b9074c4133666226b75a4ab71b4e9644b86bdffc1df7cc720f627810cb88730",
+      "questions": 24,
+      "answerable": 16,
+      "unknown": 8
+    }
+  ],
+  "command_argv": [
+    "C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.history",
+    "data/lot-5/campagne-proposee.json",
+    "data\\lot-5\\lot5-brut-b-02.jsonl",
+    "--port",
+    "8080"
+  ],
+  "bridge_command_argv": [
+    "C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.lot5_ollama_bridge",
+    "--port",
+    "8080"
+  ],
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "ollama_version": {
+    "version": "0.40.19"
+  },
+  "model": {
+    "name": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "modified_at": "2026-04-28T02:10:11.2015668+01:00",
+    "size": 986061892,
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 1536,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "cpu_preload": {
+    "num_gpu": 0,
+    "num_ctx": 4096,
+    "keep_alive": "30m",
+    "done": true
+  },
+  "ollama_ps_before": {
+    "models": [
+      {
+        "name": "qwen2.5:1.5b",
+        "model": "qwen2.5:1.5b",
+        "size": 1173136342,
+        "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "1.5B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-30T19:39:01.8019656Z",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "errors": [],
+  "cpu_samples": 17,
+  "peak_observed_ollama_rss_bytes": 1436893184,
+  "peak_observed_system_used_bytes": 14151192576,
+  "history_exit_code": 0,
+  "completed": true,
+  "ended_at_utc": "2026-11-30T19:10:34.407432+00:00",
+  "elapsed_seconds_including_bridge": 92.277,
+  "ollama_ps_after": {
+    "models": [
+      {
+        "name": "qwen2.5:1.5b",
+        "model": "qwen2.5:1.5b",
+        "size": 1173136342,
+        "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "1.5B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-30T19:40:33.341558Z",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "raw_sha256": "fc0e254364ddfa264ccbd7d3a59f2da38a82fc84a73ba18c7e452e0588919da1",
+  "raw_lines": 24
+}

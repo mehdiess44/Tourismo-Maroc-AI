@@ -1,12 +1,12 @@
 # Lot 5 — fiches patrimoniales et campagne de questions
 
-**État au 30 novembre 2026 — version candidate en attente de B.**
+**État au 30 novembre 2026 — gel opérationnel de B et campagne CPU réelle terminée.** Sur instruction explicite de l’utilisateur, B a figé le contenu corrigé de `7e842ff99e7ae9e1bcd40090ba4276436274b077`, sans revendiquer d’approbation de A. [Manifeste et empreintes](../data/lot-5/gel-operationnel-b.json) · [24 sorties exactes](../data/lot-5/lot5-brut-b-02.jsonl) · [Rapport et réserves restantes](lot-5-b-rapport-final.md).
 
-A a intégré la revue de B sur les 29 faits monumentaux et a relu les 16 faits artisanaux proposés par B. Le catalogue candidat contient les 12 fiches du pilote. Le moteur CPU de B a fait l’objet d’un essai de développement sur des passages fictifs. La campagne commune attend l’accord de B sur le contenu de la candidate.
+A a intégré la revue de B sur les 29 faits monumentaux et a relu les 16 faits artisanaux proposés par B. Le catalogue contient les 12 fiches du pilote. L’historique de préparation ci-dessous est conservé ; il est complété par le gel opérationnel B et les résultats réels du rapport final. La recette visuelle et quatre décisions de notation restent à relire ; aucune clôture commune n’est revendiquée.
 
 - [Verdicts de B sur les monuments](lot-5-b-revue-croisee.md) et [dossiers de A mis à jour](../data/lot-5/dossiers-monuments-a.json).
 - [Relecture de l’artisanat par Codex pour A](lot-5-a-revue-artisanat.md) et [catalogue de l’application](../data/catalog.json).
-- [Corpus candidat](../data/lot-5/campagne-proposee.json), [corrigé candidat](../data/lot-5/corrige-propose.json), [grille de notation](../data/lot-5/grille-notation.csv) et [détail de la recherche sur les 24 questions](../data/lot-5/controle-recherche-candidate.json).
+- [Corpus gelé opérationnellement par B](../data/lot-5/campagne-proposee.json), [corrigé gelé](../data/lot-5/corrige-propose.json), [grille vierge historique](../data/lot-5/grille-notation.csv), [grille B complétée](../data/lot-5/grille-notation-b-02.csv) et [simulation historique de recherche](../data/lot-5/controle-recherche-candidate.json).
 
 ## Arbitrages proposés à B
 
@@ -50,7 +50,7 @@ La relecture du corpus complet a confirmé les huit inconnues.
 
 ## Gel et notation
 
-B confirme les arbitrages sur le SHA candidat avant le gel. Après cet accord, A publie les fichiers gelés et transmet à B le SHA Git, les deux SHA-256 et la commande à exécuter avec le pont Ollama. B lance la campagne depuis la racine et choisit un fichier de sortie neuf. Le corpus officiel contiendra les passages et les questions. Le corrigé reste réservé à la notation. [Préparation du moteur CPU](lot-5-b-moteur-cpu.md)
+Le gel opérationnel B est défini par le manifeste et les deux empreintes, avant toute inférence. Le contenu de `7e842ff` est conservé ; seules les métadonnées de statut et les fins de ligne ont été fixées. Le futur commit contenant les livrables reste à publier manuellement. Le corrigé est réservé à la notation. La campagne réelle contient 24 réponses ; la notation assistée B et ses quatre réserves figurent dans le rapport. [Reproduction](lot-5-b-reproduction.md) · [Moteur et historique](lot-5-b-moteur-cpu.md).
 
 B remet le JSONL brut, la commande, le commit, les empreintes et les versions du modèle et du moteur. A vérifie les 24 identifiants, les passages remontés et les textes bruts avant la notation. B relit ensuite la grille.
 
