@@ -1,5 +1,23 @@
 # Lot 8 · Remise locale de Tourismo AI
 
+## Recette après les livraisons de B
+
+**30 novembre 2026 — version prête pour l’installation et la recette du PC B.** Derniers pushes de B examinés : 460ae759dfe9649a13b5627f41496254309d441c sur lot-5 et 67ceb9b5ac72bcd0d5297ab5488dce37ba8ec0c2 sur lot-7. Les publications de A intégrées sont 653f5586a71854680ccbe19930cda75fb3fd90e9 et c8bddf6b2410aa0e138f3f9493879540df4d1b91. **SHA testé du lot 8 : 642fa6f23b2005ff86f569d58242696e34c9bc69**. Le commit de ce rapport ajoute la documentation de la recette.
+
+| Contrôle | Reproduit sur A |
+| --- | --- |
+| Environnement | Python 3.13.3 dans le venv neuf préparé pour lot-8, Node 22.15.0 et PostGIS de recette isolé pour les appels HTTP. Le contrôle de dépendances est réussi. |
+| Tests intégrés | **92 tests Python et 5 tests React** réussis. Compilation TypeScript et Vite réussie. Quatre avertissements de dépréciation tiers en Python. |
+| Données et artefacts | Les empreintes du catalogue, du réseau, de la galerie et du modèle ONNX correspondent à la répétition. Le JSONL rétabli conserve le SHA-256 annoncé par B. |
+| API et client compilé | React répond HTTP 200. L’API sert les 12 fiches PostGIS et les huit lieux. La vraie photo propose Bab Mansour au premier rang. Les trois réponses HTTP sont identiques aux témoins du lot 6. |
+| Interfaces | Les parcours navigateur et les reprises ont été reproduits sur A sur le SHA applicatif f07a282, dont le frontend, Streamlit, l’API et le catalogue sont identiques à la version intégrée. Les cas d’interface simulés sont signalés dans le rapport du lot 7. |
+
+Le lot 5 comprend désormais une **campagne réelle de B et une notation indépendante de A**. B doit relire les écarts de notation de Q12 et Q13. Le lot 6 n’a pas reçu de nouveau push. Réseau, scénarios, solveur et validateur n’ont pas changé. Les preuves visuelles B et les décisions d’accès pour Agdal, Qara et Héri es-Souani restent attendues. Le lot 7 comprend les deux contributions de B et les correctifs Streamlit testés par A. La reproduction navigateur de B reste à faire.
+
+**Point de reprise de la remise** — B installe depuis le README avec la tête publiée du lot 8 et remet son relevé, son export PostGIS et les preuves de vision, de charge CPU et de confidentialité. A restaurera cet export à réception. Le présent bilan conserve la preuve de restauration de répétition issue de A. A et B consigneront la recette commune et la décision d’accès avant la clôture.
+
+[Revue Qwen de A](lot-5-a-revue-campagne.md) · [Recette des interfaces de A](lot-7-interfaces.md) · [Campagne et réserves d’accès](lot-6-promenades.md)
+
 **État du 30 novembre 2026 — répétition du PC A, recette finale en attente.** Référence applicative de la répétition [cc894423b8127391de6e98dd7a7c193879f0cee6](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/cc894423b8127391de6e98dd7a7c193879f0cee6). Cette branche ajoute la procédure de remise et un réglage du port de recette PostGIS. Le SHA final sera choisi quand les deux membres auront intégré leurs contributions et pourront tester les mêmes fichiers.
 
 - [Installation depuis un dossier neuf](../README.md)

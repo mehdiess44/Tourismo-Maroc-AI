@@ -1,0 +1,552 @@
+{
+  "started_utc": "2026-12-01T16:47:19.723475+00:00",
+  "git_sha": "14ff60ae4225eb7a17f9c840469351df1aab1ad3",
+  "system": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "cpu_logical": 16,
+  "cpu_physical": 8,
+  "ram_mib": 15681.1,
+  "python": "3.13.17",
+  "onnxruntime": "1.32.0",
+  "psutil": "7.2.2",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+  "config_sha256": "d7fa92bb991efed4f3f22325de02eabb7a49f65eb41531a2bf4438c6dacd1434",
+  "manifest_sha256": "470e3c824518a65c380a46f8dba4d75ae39058af8ecdeba62ebf498c89a7fa87",
+  "thresholds": {
+    "monument": 0.8774516582489014
+  },
+  "known_id": "commons-152724069",
+  "known_sha256": "b72c679d9c5764c12e203a23efbfd6b0775f89c9dcb51dbdc6395daebd8d727a",
+  "unknown_id": "commons-49023822",
+  "unknown_sha256": "6396a49795d613559ed810a1e4705f7918d8f3ca79de5d9d04559b364d4faa85",
+  "abstained_known_id": "commons-185744639",
+  "abstained_known_sha256": "9858fa1de7878ff090b380c8d976ccd1d41b2927ab2f3966b777ede6e732a176",
+  "port": 18881,
+  "worker_count": 1,
+  "database": "127.0.0.1:15482/tourismo",
+  "database_before": {
+    "tables": [
+      [
+        "public",
+        "entities"
+      ],
+      [
+        "public",
+        "spatial_ref_sys"
+      ]
+    ],
+    "entities": 12,
+    "size_bytes": 19467411,
+    "data_dump_sha256": "e5632fc28c6c48470a3188603ebde5c8e6b4905090d23bdb38945e6bd6e60cb5"
+  },
+  "temp_before": [],
+  "worker_pid": 1472,
+  "startup_to_health_seconds": 2.431,
+  "health": {
+    "status": "ok",
+    "vision_configured": true,
+    "network_ready": true
+  },
+  "temp_after_start": [],
+  "first_recognition": {
+    "status_code": 200,
+    "body": {
+      "status": "candidate",
+      "candidates": [
+        {
+          "id": "bab-mansour",
+          "score": 0.9155676364898682
+        },
+        {
+          "id": "heri-es-souani",
+          "score": 0.7880370616912842
+        }
+      ]
+    },
+    "elapsed_seconds": 1.192,
+    "error": null
+  },
+  "temp_after_first_valid": [],
+  "worker_info": {
+    "pid": 30948,
+    "providers": [
+      "CPUExecutionProvider"
+    ]
+  },
+  "invalid_recognition": {
+    "status_code": 422,
+    "body": {
+      "detail": "Impossible de lire cette photo."
+    },
+    "elapsed_seconds": 0.147,
+    "error": "HTTP Error 422: Unprocessable Content"
+  },
+  "temp_after_invalid": [],
+  "second_valid_recognition": {
+    "status_code": 200,
+    "body": {
+      "status": "candidate",
+      "candidates": [
+        {
+          "id": "bab-mansour",
+          "score": 0.9155676364898682
+        },
+        {
+          "id": "heri-es-souani",
+          "score": 0.7880370616912842
+        }
+      ]
+    },
+    "elapsed_seconds": 0.214,
+    "error": null
+  },
+  "temp_after_second_valid": [],
+  "unknown_recognition": {
+    "status_code": 200,
+    "body": {
+      "status": "uncertain",
+      "candidates": [
+        {
+          "id": "bab-mansour",
+          "score": 0.8274084329605103
+        },
+        {
+          "id": "heri-es-souani",
+          "score": 0.764986515045166
+        }
+      ]
+    },
+    "elapsed_seconds": 0.167,
+    "error": null
+  },
+  "abstained_known_recognition": {
+    "status_code": 200,
+    "body": {
+      "status": "uncertain",
+      "candidates": [
+        {
+          "id": "bab-mansour",
+          "score": 0.8649022579193115
+        },
+        {
+          "id": "heri-es-souani",
+          "score": 0.7388279438018799
+        }
+      ]
+    },
+    "elapsed_seconds": 0.178,
+    "error": null
+  },
+  "manual_search": {
+    "status_code": 200,
+    "ids": [
+      "bab-mansour"
+    ]
+  },
+  "manual_correction": {
+    "status_code": 200,
+    "id": "bab-mansour"
+  },
+  "warm": {
+    "requests": [
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.219,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.247,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.192,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.207,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.195,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.179,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.205,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.223,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.187,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.207,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.224,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.217,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.187,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.215,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.189,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.191,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.211,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.171,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.17,
+        "error": null
+      },
+      {
+        "status_code": 200,
+        "body": {
+          "status": "candidate",
+          "candidates": [
+            {
+              "id": "bab-mansour",
+              "score": 0.9155676364898682
+            },
+            {
+              "id": "heri-es-souani",
+              "score": 0.7880370616912842
+            }
+          ]
+        },
+        "elapsed_seconds": 0.206,
+        "error": null
+      }
+    ],
+    "http_successes": 20,
+    "biz_successes": 20,
+    "median_seconds": 0.2055,
+    "p95_seconds": 0.224,
+    "max_seconds": 0.247,
+    "fastapi_pid": 30948,
+    "fastapi_peak_working_set_mib": 225.8,
+    "fastapi_final_rss_mib": 209.4
+  },
+  "temp_after_warm": [],
+  "worker_rss_mib": 209.4,
+  "temp_after_worker": [],
+  "database_after": {
+    "tables": [
+      [
+        "public",
+        "entities"
+      ],
+      [
+        "public",
+        "spatial_ref_sys"
+      ]
+    ],
+    "entities": 12,
+    "size_bytes": 19467411,
+    "data_dump_sha256": "e5632fc28c6c48470a3188603ebde5c8e6b4905090d23bdb38945e6bd6e60cb5"
+  },
+  "privacy_scan": {
+    "worker_log_sha256": "128b679e4f80109b8fce7e4cdd824db91d96d7725f583ecde12f7f9d93cb827f",
+    "worker_log_bytes": 203,
+    "photo_markers_in_worker_log": [],
+    "photo_markers_in_database_dump_after": [],
+    "database_dump_unchanged": true,
+    "temp_empty_after_each": true
+  },
+  "completed_utc": "2026-12-01T16:47:29.318844+00:00"
+}

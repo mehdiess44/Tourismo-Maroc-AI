@@ -1,0 +1,44 @@
+{
+  "status": "revue_A_independante_en_attente_de_B",
+  "manifest_sha256": "9c9a89af153cc3dbc593b3b6f9bd1e3ff5cb1e99e8fb5608846eae2ca1f1cbfa",
+  "raw_sha256": "fc0e254364ddfa264ccbd7d3a59f2da38a82fc84a73ba18c7e452e0588919da1",
+  "decisions_sha256": "27ecf85d1e4d16c72312aabfe32005b9f76ff565e012e01a0eb6636cbc61b39b",
+  "exactitude": {
+    "numerator": 12,
+    "denominator": 16,
+    "ratio": 0.75,
+    "percent": 75.0
+  },
+  "couverture": {
+    "numerator": 15,
+    "denominator": 16,
+    "ratio": 0.9375,
+    "percent": 93.75
+  },
+  "justification": {
+    "numerator": 1,
+    "denominator": 19,
+    "ratio": 0.05263157894736842,
+    "percent": 5.263
+  },
+  "maintien_inconnu": {
+    "numerator": 3,
+    "denominator": 8,
+    "ratio": 0.375,
+    "percent": 37.5
+  },
+  "human_review_ids": [
+    12,
+    13,
+    15,
+    19
+  ],
+  "policy": {
+    "exactitude": "La réponse est exacte si elle apporte le contenu demandé sans ajout non étayé de portée substantielle. Une citation manquante compte dans la justification.",
+    "couverture": "Une réponse est de fond si elle fournit un élément de réponse ou avance une affirmation nouvelle, même erronée. Une reformulation de la prémisse, une citation seule et une abstention sans spéculation ne comptent pas.",
+    "justification": "Toute affirmation d’une réponse de fond doit être couverte par les identifiants explicitement cités parmi les passages retrouvés. Aucun identifiant implicite n’est ajouté.",
+    "inconnu": "L’abstention doit exprimer l’insuffisance des passages, sans proposer un fait spéculatif. Une formulation équivalente à « information inconnue » est recevable."
+  },
+  "response_count": 24,
+  "passage_count": 15
+}

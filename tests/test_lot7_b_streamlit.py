@@ -1,6 +1,6 @@
 """Tests du formulaire Streamlit de B avec le contrat HTTP existant."""
 
-from datetime import date, time
+from datetime import date, datetime, time, timezone
 from pathlib import Path
 
 import pytest
@@ -59,6 +59,21 @@ def app(monkeypatch):
     return ui, responses, requests
 
 
+def test_default_date_uses_meknes_calendar(app, monkeypatch):
+    ui, _responses, _requests = app
+
+    class FixedClock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            instant = datetime(2026, 7, 1, 23, 30, tzinfo=timezone.utc)
+            return instant.astimezone(tz) if tz else instant.replace(tzinfo=None)
+
+    monkeypatch.setattr("tourismo.streamlit_trip.datetime", FixedClock)
+    ui.run()
+    assert not ui.exception
+    assert ui.date_input[0].value == date(2026, 7, 2)
+
+
 def test_success_unknown_opening_and_departure_reset(app):
     ui, responses, requests = app
     ui.session_state.trip_selected_departure = "bab-mansour"
@@ -76,6 +91,8 @@ def test_success_unknown_opening_and_departure_reset(app):
     assert requests[-1]["departure"] == "bab-mansour"
     assert requests[-1]["arrival"] == "dar-jamai"
     assert any("Total : 160 min" in item.value for item in ui.markdown)
+    assert any("Dar Jamaï — début 12:00, fin 12:40" in item.value for item in ui.markdown)
+    assert any("attente 108 min" in item.value for item in ui.markdown)
     assert any("Ouverture inconnue" in item.value for item in ui.warning)
 
     ui.session_state.trip_revision = 1

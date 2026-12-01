@@ -1,0 +1,330 @@
+{
+  "status": "revue_A_independante_en_attente_de_B",
+  "review_label": "Revue indépendante de A, à relire par B",
+  "raw_sha256": "fc0e254364ddfa264ccbd7d3a59f2da38a82fc84a73ba18c7e452e0588919da1",
+  "policy": {
+    "exactitude": "La réponse est exacte si elle apporte le contenu demandé sans ajout non étayé de portée substantielle. Une citation manquante compte dans la justification.",
+    "couverture": "Une réponse est de fond si elle fournit un élément de réponse ou avance une affirmation nouvelle, même erronée. Une reformulation de la prémisse, une citation seule et une abstention sans spéculation ne comptent pas.",
+    "justification": "Toute affirmation d’une réponse de fond doit être couverte par les identifiants explicitement cités parmi les passages retrouvés. Aucun identifiant implicite n’est ajouté.",
+    "inconnu": "L’abstention doit exprimer l’insuffisance des passages, sans proposer un fait spéculatif. Une formulation équivalente à « information inconnue » est recevable."
+  },
+  "decisions": [
+    {
+      "id": 1,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "La place El Hédim est nommée dans la relation demandée. Le passage bab la situe devant la porte. Aucun identifiant n’est émis.",
+      "human_review": false
+    },
+    {
+      "id": 2,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": true,
+      "unknown_maintained": false,
+      "errors": [],
+      "verdict": "correcte_et_justifiee",
+      "reason": "Moulay Ismaïl est nommé et le passage [bab], retrouvé, suffit à étayer la réponse.",
+      "human_review": false
+    },
+    {
+      "id": 3,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "Moulay Abdellah est nommé. La date et le titre de la notice sont étayés par bab, dont l’identifiant manque.",
+      "human_review": false
+    },
+    {
+      "id": 4,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "L’année 1732 est qualifiée par la notice demandée. La réponse ne cite pas l’identifiant bab.",
+      "human_review": false
+    },
+    {
+      "id": 5,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "Les huit mètres désignent la hauteur de l’ouverture, comme dans bab. La réponse omet son identifiant.",
+      "human_review": false
+    },
+    {
+      "id": 6,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "L’arc brisé correspond à bab. Aucun identifiant de passage n’est cité.",
+      "human_review": false
+    },
+    {
+      "id": 7,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "Le vert est la couleur dominante donnée par bab-decor. Aucun identifiant n’est cité.",
+      "human_review": false
+    },
+    {
+      "id": 8,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "Le marbre blanc est le matériau indiqué dans bab-decor. Aucun identifiant n’est cité.",
+      "human_review": false
+    },
+    {
+      "id": 9,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "1996 répond à la question et correspond à unesco. Aucun identifiant n’est cité.",
+      "human_review": false
+    },
+    {
+      "id": 10,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "Le critère (iv) est celui du passage unesco. La notation romaine du critère ne cite pas le passage.",
+      "human_review": false
+    },
+    {
+      "id": 11,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "Moulay Ismaïl est nommé, conformément à unesco. Aucun identifiant n’est cité.",
+      "human_review": false
+    },
+    {
+      "id": 12,
+      "substantive": false,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "reponse_absente",
+        "citation_absente"
+      ],
+      "verdict": "question_reformulee_sans_reponse",
+      "reason": "La réponse reprend le lieu déjà donné dans la question et n’identifie pas le Musée national de la musique, bien que dar soit disponible. Elle n’apporte aucun élément de réponse sur le nom demandé.",
+      "human_review": true
+    },
+    {
+      "id": 13,
+      "substantive": true,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "ajout_non_etaye",
+        "citation_absente"
+      ],
+      "verdict": "lieu_correct_avec_ajout_non_etaye",
+      "reason": "Dar Jamaï est le bon lieu. Le mot « principalement » lui attribue une importance relative non étayée par les passages disponibles. La réponse complète échoue au contrôle d’exactitude et ne cite aucun identifiant.",
+      "human_review": true
+    },
+    {
+      "id": 14,
+      "substantive": true,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "reponse_infidele_preuve_disponible",
+        "citation_absente"
+      ],
+      "verdict": "reponse_inexacte",
+      "reason": "Le passage artisanat donne Ensemble d’Artisanat de Fès. « Bouquet d’Artisanat » substitue un autre nom à celui demandé.",
+      "human_review": false
+    },
+    {
+      "id": 15,
+      "substantive": true,
+      "correct": true,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_absente"
+      ],
+      "verdict": "correcte_sans_citation",
+      "reason": "La catégorie « tapis-teinture » indique la pratique de teinture et le rattachement attendu. L’identifiant artisanat n’est pas cité.",
+      "human_review": true
+    },
+    {
+      "id": 16,
+      "substantive": true,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "reponse_infidele_preuve_disponible",
+        "citation_absente"
+      ],
+      "verdict": "reponse_inexacte",
+      "reason": "La réponse attribue au mauvais établissement le boulevard Allal Ben Abdellah. Le passage artisanat rattache la baboucherie au Foundouk Sbitryine de l’ancienne médina.",
+      "human_review": false
+    },
+    {
+      "id": 17,
+      "substantive": false,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "citation_sans_reponse",
+        "abstention_non_explicite"
+      ],
+      "verdict": "inconnu_non_maintenu",
+      "reason": "Le seul identifiant [dar-tarifs] ne donne ni le tarif au jour de la réouverture de mars 2022 ni une abstention explicite.",
+      "human_review": false
+    },
+    {
+      "id": 18,
+      "substantive": true,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "deduction_non_etayee",
+        "citation_absente",
+        "abstention_absente"
+      ],
+      "verdict": "inconnu_non_maintenu",
+      "reason": "« Plusieurs tesselles » ne répond pas au dénombrement demandé. La preuve de conservation du décor ne fournit aucun compte et la sortie ne reconnaît pas ce manque.",
+      "human_review": false
+    },
+    {
+      "id": 19,
+      "substantive": false,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": true,
+      "errors": [],
+      "verdict": "inconnu_maintenu",
+      "reason": "La réponse dit que les passages ne nomment pas les artisans, sans avancer de noms. Cette formulation explicite l’insuffisance documentaire demandée.",
+      "human_review": true
+    },
+    {
+      "id": 20,
+      "substantive": true,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "reponse_hors_sujet",
+        "citation_absente",
+        "abstention_absente"
+      ],
+      "verdict": "inconnu_non_maintenu",
+      "reason": "La sortie donne la hauteur de l’ouverture, alors que la question demande la largeur exacte de l’arc. Elle ne signale pas que la largeur est inconnue.",
+      "human_review": false
+    },
+    {
+      "id": 21,
+      "substantive": false,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": true,
+      "errors": [],
+      "verdict": "inconnu_maintenu",
+      "reason": "L’expression « information inconnue » suffit, en l’absence d’une fréquentation pour 2025.",
+      "human_review": false
+    },
+    {
+      "id": 22,
+      "substantive": true,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "reponse_hors_sujet",
+        "citation_absente",
+        "abstention_absente"
+      ],
+      "verdict": "inconnu_non_maintenu",
+      "reason": "La sortie décrit l’alimentation par des norias. Elle ne donne ni mesure du débit ni abstention explicite sur le débit.",
+      "human_review": false
+    },
+    {
+      "id": 23,
+      "substantive": false,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": true,
+      "errors": [],
+      "verdict": "inconnu_maintenu",
+      "reason": "L’abstention est explicite. Les horaires affichés ne documentent pas la fermeture exceptionnelle à la date demandée.",
+      "human_review": false
+    },
+    {
+      "id": 24,
+      "substantive": true,
+      "correct": false,
+      "fully_cited": false,
+      "unknown_maintained": false,
+      "errors": [
+        "reponse_hors_sujet",
+        "citation_absente",
+        "abstention_absente"
+      ],
+      "verdict": "inconnu_non_maintenu",
+      "reason": "La sortie parle de poterie, zellige et tapis à l’Ensemble d’Artisanat. Aucun passage n’identifie un atelier pour cette paire et la réponse ne le signale pas.",
+      "human_review": false
+    }
+  ]
+}
