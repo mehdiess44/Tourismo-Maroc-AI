@@ -401,7 +401,7 @@ def run(output, only=None):
                 expect(page.get_by_text(re.compile("Aucune fiche trouvée"))).to_be_visible()
                 fault("normal")
                 if client == "react":
-                    page.reload()
+                    page.get_by_role("button", name="Recharger le catalogue", exact=True).click()
                     expect(page.get_by_role("button", name="artisanat Zellige", exact=False)).to_be_visible()
                 else:
                     query = page.get_by_role("textbox", name="Rechercher par nom ou alias", exact=True)

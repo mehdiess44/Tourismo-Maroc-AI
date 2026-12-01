@@ -23,6 +23,7 @@ export function App(){
   const [pending,setPending] = useState(false);
   const [error,setError] = useState('');
   const [catalogError,setCatalogError] = useState('');
+  const [catalogPending,setCatalogPending] = useState(true);
   const [entityPending,setEntityPending] = useState(false);
   const [manualQuery,setManualQuery] = useState('');
   const photoRevision = useRef(0);
@@ -35,9 +36,11 @@ export function App(){
       .catch(()=>setPlacesError('Les lieux de promenade sont indisponibles.'));
   }
   function loadCatalog(){
+    setCatalogPending(true);
     setCatalogError('');
     api<Entity[]>('/catalog').then(setItems)
-      .catch(()=>setCatalogError('Connexion au catalogue impossible.'));
+      .catch(()=>setCatalogError('Connexion au catalogue impossible.'))
+      .finally(()=>setCatalogPending(false));
   }
   useEffect(()=>{loadCatalog();loadPlaces();return ()=>{photoController.current?.abort();};},[]);
   const normalize = (v:string) => v.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
@@ -93,7 +96,10 @@ export function App(){
         <section><h2>Monuments et artisanat</h2><label>Rechercher dans le catalogue<input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Nom ou autre appellation"/></label>
           {catalogError && <p role="alert" className="notice">{catalogError} <button onClick={loadCatalog}>Réessayer</button></p>}
           <div className="cards">{visible.map(item=><button key={item.id} className="card" onClick={()=>open(item.id)} aria-pressed={selected?.id===item.id}><small>{item.kind}</small>{item.name}</button>)}</div>
-          {!visible.length && !catalogError && <p>Aucune fiche trouvée. Modifiez votre recherche.</p>}</section>
+          {catalogPending && <p role="status">Chargement du catalogue…</p>}
+          {!visible.length && !catalogPending && !catalogError && (items.length
+            ? <p>Aucune fiche trouvée. Modifiez votre recherche.</p>
+            : <p>Aucune fiche trouvée. <button onClick={loadCatalog}>Recharger le catalogue</button></p>)}</section>
         <section className="panel" aria-busy={entityPending}>{entityPending?<p role="status">Chargement de la fiche…</p>:selected ? <><h2>{selected.name}</h2>{selected.facts.length?selected.facts.map(fact=><div className="fact" key={fact.text}><p>{fact.text}</p><a href={fact.url}>{fact.passage}</a>{fact.checked_on && <small>Source consultée le {fact.checked_on}</small>}</div>):<p>Les faits de cette fiche sont en cours de documentation.</p>}
           {selected.kind==='artisanat' && <p>Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.</p>}
           {selected.published_hours && <p>Horaires affichés par la source · {selected.published_hours.text}. <a href={selected.published_hours.url}>Source consultée le {selected.published_hours.checked_on}</a></p>}
@@ -110,7 +116,7 @@ export function App(){
           {result && <p>{result.status==='unavailable'?'Le modèle visuel est indisponible. Choisissez une fiche manuellement.':result.status==='uncertain'?'Identification incertaine. Vérifiez les candidats ou corrigez le choix.':'Vérifiez et confirmez le candidat proposé.'}</p>}
           {result?.candidates.map(candidate=><button key={candidate.id} className="candidate" onClick={()=>open(candidate.id)}>Confirmer {items.find(i=>i.id===candidate.id)?.name??candidate.id}</button>)}
           <label>Corriger ou rechercher une fiche<input value={manualQuery} onChange={e=>setManualQuery(e.target.value)} placeholder="Nom ou alias"/></label>
-          {manualQuery.trim() && <div className="manual-results">{manualVisible.map(item=><button key={item.id} onClick={()=>open(item.id)}>{item.name}</button>)}{!manualVisible.length && <p>Aucune fiche trouvée.</p>}</div>}
+          {manualQuery.trim() && <div className="manual-results">{manualVisible.map(item=><button key={item.id} onClick={()=>open(item.id)}>{item.name}</button>)}{catalogPending ? <p role="status">Chargement du catalogue…</p> : catalogError ? <p role="alert">{catalogError} <button onClick={loadCatalog}>Réessayer</button></p> : !manualVisible.length && <p>Aucune fiche trouvée.</p>}</div>}
           <button onClick={()=>{clearPhoto();setTab('catalog');}}>Parcourir les douze fiches</button>
         </section></div>}
       {tab==='trip' && <TripPlanner key={tripEntry} places={places} placesError={placesError}
