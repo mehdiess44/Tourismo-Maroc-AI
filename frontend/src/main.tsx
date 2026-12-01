@@ -95,6 +95,7 @@ export function App(){
           <div className="cards">{visible.map(item=><button key={item.id} className="card" onClick={()=>open(item.id)} aria-pressed={selected?.id===item.id}><small>{item.kind}</small>{item.name}</button>)}</div>
           {!visible.length && !catalogError && <p>Aucune fiche trouvée. Modifiez votre recherche.</p>}</section>
         <section className="panel" aria-busy={entityPending}>{entityPending?<p role="status">Chargement de la fiche…</p>:selected ? <><h2>{selected.name}</h2>{selected.facts.length?selected.facts.map(fact=><div className="fact" key={fact.text}><p>{fact.text}</p><a href={fact.url}>{fact.passage}</a>{fact.checked_on && <small>Source consultée le {fact.checked_on}</small>}</div>):<p>Les faits de cette fiche sont en cours de documentation.</p>}
+          {selected.kind==='artisanat' && <p>Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.</p>}
           {selected.published_hours && <p>Horaires affichés par la source · {selected.published_hours.text}. <a href={selected.published_hours.url}>Source consultée le {selected.published_hours.checked_on}</a></p>}
           {places[selected.id] && <p><button onClick={()=>startTrip(selected.id)}>Partir de ce lieu</button></p>}
           {selected.related.map(id=><button key={id} onClick={()=>open(id)}>{items.find(i=>i.id===id)?.name??id}</button>)}</>:<><h2>Fiche patrimoniale</h2><p>Sélectionnez un lieu ou une famille artisanale pour consulter sa fiche et ses sources.</p></>}</section>

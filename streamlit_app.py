@@ -58,6 +58,8 @@ def show_catalog(api):
         return
 
     st.subheader(entity["name"])
+    if entity["kind"] == "artisanat":
+        st.caption("Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.")
     if not entity["facts"]:
         st.info("Les faits de cette fiche sont en cours de documentation.")
     for fact in entity["facts"]:

@@ -116,6 +116,7 @@ def run(output, only=None):
             page.get_by_role("textbox", name="Rechercher dans le catalogue").fill("zellij")
             page.get_by_role("button", name="artisanat Zellige", exact=False).click()
             expect(page.get_by_role("heading", name="Zellige", exact=True)).to_be_visible()
+            expect(page.get_by_text("Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.", exact=True)).to_be_visible()
             expect(page.locator('a[href="https://fnm.ma/museums/37"]')).to_be_visible()
             page.get_by_role("button", name="Dar Jamaï", exact=True).click()
             expect(page.get_by_role("heading", name="Dar Jamaï", exact=True)).to_be_visible()
@@ -269,6 +270,7 @@ def run(output, only=None):
             query.press("Enter")
             page.get_by_role("button", name="Zellige", exact=True).click()
             expect(page.get_by_role("heading", name="Zellige", exact=True)).to_be_visible()
+            expect(page.get_by_text("Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.", exact=True)).to_be_visible()
             expect(page.locator('a[href="https://fnm.ma/museums/37"]')).to_be_visible()
             page.get_by_role("button", name="Dar Jamaï", exact=True).click()
             expect(page.get_by_role("heading", name="Dar Jamaï", exact=True)).to_be_visible()
@@ -304,8 +306,8 @@ def run(output, only=None):
             page.get_by_role("button", name="Calculer la promenade", exact=True).click()
             expect(page.get_by_text("Ouverture inconnue pour Dar Jamaï.", exact=True)).to_be_visible()
             expect(page.get_by_text("Total : 160 min", exact=False)).to_be_visible()
-            rows = page.get_by_test_id("stMarkdownContainer").filter(has_text="— arrivée")
-            assert rows.count() == 5
+            rows = page.get_by_test_id("stMarkdownContainer").filter(has_text="— début")
+            expect(rows).to_have_count(5)
             assert "Dar Jamaï" in rows.last.inner_text() and "12:40" in rows.last.inner_text() and "visite 40 min" in rows.last.inner_text()
             record["minutes"] = [48, None, 160]
 
