@@ -1,4 +1,5 @@
 from functools import lru_cache
+from hashlib import file_digest
 from io import BytesIO
 from threading import Lock
 
@@ -25,16 +26,17 @@ def decode(content):
 
 @lru_cache(maxsize=1)
 def load_model():
-    config = read_json(ARTIFACTS / "vision.json", {})
-    if not config:
-        return None
+    config = read_json(ARTIFACTS / "vision.json")
+    model_path = ARTIFACTS / "vision.onnx"
+    with model_path.open("rb") as stream:
+        config["model_version"] = "sha256:" + file_digest(stream, "sha256").hexdigest()
     import onnxruntime
 
     options = onnxruntime.SessionOptions()
     options.intra_op_num_threads = 2
     options.inter_op_num_threads = 1
     session = onnxruntime.InferenceSession(
-        str(ARTIFACTS / "vision.onnx"), sess_options=options,
+        str(model_path), sess_options=options,
         providers=["CPUExecutionProvider"],
     )
     return config, session
@@ -71,9 +73,15 @@ def rank(values, config, kind, eligible, threshold=None):
 
 
 def recognize(image, kind, eligible):
+    from onnxruntime.capi.onnxruntime_pybind11_state import InvalidProtobuf, NoSuchFile
+
     with inference_lock:
-        model = load_model()
-        if model is None:
-            return {"status": "unavailable", "candidates": []}
-        config, session = model
-        return rank(scores(image, config, session), config, kind, eligible)
+        try:
+            config, session = load_model()
+        except (FileNotFoundError, InvalidProtobuf, NoSuchFile):
+            return {"status": "unavailable", "model_version": None, "candidates": []}
+        result = rank(scores(image, config, session), config, kind, eligible)
+        result["model_version"] = config["model_version"]
+        for position, candidate in enumerate(result["candidates"], start=1):
+            candidate["rank"] = position
+        return result

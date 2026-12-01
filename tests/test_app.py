@@ -15,6 +15,29 @@ base = {"departure": "bab-mansour", "arrival": "dar-jamai", "day": "2026-11-22",
         "start": "10:00", "hours": 3, "speed": 4, "interests": ["architecture"]}
 
 
+def test_recognition_returns_rank_and_loaded_model_version(monkeypatch):
+    from tourismo import vision
+
+    config = {"labels": ["bab-mansour", "heri-es-souani"], "thresholds": {"monument": 0.8},
+              "model_version": "sha256:test"}
+    monkeypatch.setattr(vision, "load_model", lambda: (config, object()))
+    monkeypatch.setattr(vision, "scores", lambda *args: [0.5, 0.9])
+    result = vision.recognize(None, "monument", set(config["labels"]))
+    assert result["model_version"] == config["model_version"]
+    assert [(row["id"], row["rank"]) for row in result["candidates"]] == [
+        ("heri-es-souani", 1), ("bab-mansour", 2)]
+
+
+def test_recognition_handles_missing_onnx(monkeypatch, tmp_path):
+    from tourismo import vision
+
+    monkeypatch.setattr(vision, "ARTIFACTS", tmp_path)
+    (tmp_path / "vision.json").write_text("{}", encoding="utf-8")
+    vision.load_model.cache_clear()
+    assert vision.recognize(None, "monument", set()) == {
+        "status": "unavailable", "model_version": None, "candidates": []}
+
+
 def test_catalog_and_upload():
     assert len(client.get("/catalog").json()) == 12
     assert client.get("/catalog", params={"q": "medersa"}).json()[0]["id"] == "bou-inania"
