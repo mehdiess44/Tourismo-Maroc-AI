@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-11-30T20:56:36.089027+00:00",
+  "git_sha": "f8c92ff1074eb7d825b342da52d16b57b1511ee9",
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "node": "v24.18.0",
+  "npm": "11.16.0",
+  "packages": {
+    "fastapi": "0.165.0",
+    "uvicorn": "0.54.0",
+    "streamlit": "1.67.0",
+    "requests": "2.34.2",
+    "onnxruntime": "1.32.0",
+    "ortools": "9.15.6755",
+    "psycopg": "3.3.9",
+    "playwright": "1.65.2",
+    "pytest": "9.2.0"
+  },
+  "protected_file_hashes": {
+    "data/catalog.json": "c7846720589468061b3a47e182a362e9756266d88c420f39299da4226914473f",
+    "data/network.json": "57140f8a1991293aad1082dd27f256fe1918c815880f954e6e41e42b0b7d4e83",
+    "data/lot-6/scenarios.json": "70143a7709f24df3790d7cf64403a3e89885cb483038ec28d1d49be59a077e46",
+    "data/lot-5/campagne-proposee.json": "746ad6733efb4298ec0c7605ad318e8b64bb5a2781cbd83fbbff792a0d9e3303",
+    "data/lot-5/corrige-propose.json": "8b9074c4133666226b75a4ab71b4e9644b86bdffc1df7cc720f627810cb88730",
+    "artifacts/vision.json": "d7fa92bb991efed4f3f22325de02eabb7a49f65eb41531a2bf4438c6dacd1434",
+    "artifacts/vision.onnx": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+  }
+}

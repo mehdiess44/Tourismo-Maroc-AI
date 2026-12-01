@@ -1,0 +1,1543 @@
+{
+  "git_sha": "f8c92ff1074eb7d825b342da52d16b57b1511ee9",
+  "started_at_utc": "2026-11-30T20:50:44.674187+00:00",
+  "ended_at_utc": "2026-11-30T20:52:04.729855+00:00",
+  "browser": "158.0.8127.38",
+  "engine": "Installed Chrome headless via Playwright",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "photo": {
+    "path": "workspace-data\\lot-4\\images\\commons-152724069.jpg",
+    "sha256": "b72c679d9c5764c12e203a23efbfd6b0775f89c9dcb51dbdc6395daebd8d727a"
+  },
+  "results": [
+    {
+      "id": "react-photo-confirmation",
+      "started_at_utc": "2026-11-30T20:50:45.623588+00:00",
+      "invalid_then_valid": true,
+      "recognition": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "id": "bab-mansour",
+            "score": 0.9155676364898682
+          },
+          {
+            "id": "heri-es-souani",
+            "score": 0.7880370616912842
+          }
+        ]
+      },
+      "source": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nMonuments et artisanat\nRechercher dans le catalogue\nMonument\nBab Mansour\nMonument\nMédersa Bou Inania de Meknès\nMonument\nMausolée Moulay Ismaïl\nMonument\nHéri es-Souani\nMonument\nDar Jamaï\nMonument\nBab El Khemis\nMonument\nBassin Agdal\nMonument\nPrison Qara\nArtisanat\nPoterie\nArtisanat\nTapis\nArtisanat\nBabouches\nArtisanat\nZellige\nBab Mansour\n\nLa porte de Bab Mansour se trouve devant la place El Hédim.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\nSource consultée le 2026-11-29\n\nLe Conseil préfectoral attribue la construction à Moulay Ismaïl.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\nSource consultée le 2026-11-29\n\nSelon la notice « Bab Mansour Laalej » du Conseil préfectoral du tourisme de Meknès, Moulay Abdellah a achevé la porte en 1732.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\nSource consultée le 2026-11-30\n\nL’ouverture mesure huit mètres de hauteur selon le Conseil préfectoral.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\nSource consultée le 2026-11-29\n\nLe Conseil préfectoral décrit un arc brisé.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\nSource consultée le 2026-11-29\n\nLa mosaïque décrite par le Conseil préfectoral est à dominante verte.\n\nNotice, paragraphe sur l’ornementation et les colonnes\nSource consultée le 2026-11-29\n\nLa notice décrit des colonnes en marbre blanc.\n\nNotice, paragraphe sur l’ornementation et les colonnes\nSource consultée le 2026-11-29\n\nPartir de ce lieu\n\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-correction",
+      "started_at_utc": "2026-11-30T20:50:47.884601+00:00",
+      "corrected_id": "bou-inania",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nMonuments et artisanat\nRechercher dans le catalogue\nMonument\nBab Mansour\nMonument\nMédersa Bou Inania de Meknès\nMonument\nMausolée Moulay Ismaïl\nMonument\nHéri es-Souani\nMonument\nDar Jamaï\nMonument\nBab El Khemis\nMonument\nBassin Agdal\nMonument\nPrison Qara\nArtisanat\nPoterie\nArtisanat\nTapis\nArtisanat\nBabouches\nArtisanat\nZellige\nMédersa Bou Inania de Meknès\n\nLe Conseil préfectoral du tourisme décrit la médersa Bou Inania de Meknès comme une école coranique au centre de la médina.\n\nNotice, premier paragraphe puis description de la cour\nSource consultée le 2026-11-30\n\nSelon le Conseil préfectoral, Abou Inan a achevé la médersa.\n\nNotice, premier paragraphe puis description de la cour\nSource consultée le 2026-11-29\n\nLa cour présente un décor de zelliges.\n\nNotice, premier paragraphe puis description de la cour\nSource consultée le 2026-11-29\n\nLa notice décrit du bois de cèdre sculpté dans la cour.\n\nNotice, premier paragraphe puis description de la cour\nSource consultée le 2026-11-29\n\nHoraires affichés par la source · 09 h–12 h et 14 h–18 h. Source consultée le 2026-11-22\n\nPartir de ce lieu\n\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-zellige-dar-jamai",
+      "started_at_utc": "2026-11-30T20:50:49.423476+00:00",
+      "related_id": "dar-jamai",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nCréer une promenade\nDépart\nBab Mansour\nMédersa Bou Inania de Meknès\nMausolée Moulay Ismaïl\nHéri es-Souani\nDar Jamaï\nBassin Agdal\nPrison Qara\nBab El Khemis\nArrivée\nBab Mansour\nMédersa Bou Inania de Meknès\nMausolée Moulay Ismaïl\nHéri es-Souani\nDar Jamaï\nBassin Agdal\nPrison Qara\nBab El Khemis\nDate\nHeure à Meknès\nDurée maximale\n1 h\n2 h\n3 h\n4 h\n5 h\n6 h\nRythme\nTranquille · 3 km/h\nModéré · 4 km/h\nSoutenu · 5 km/h\nCentres d’intérêt\nArchitecture\nHistoire\nMusées\nArtisanat\nÉtapes obligatoires\nCalculer la promenade\nVotre parcours\n+\n−\n Leaflet | © OpenStreetMap contributors\n\nIndiquez votre départ, votre arrivée et le temps disponible.\n\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-promenades",
+      "started_at_utc": "2026-11-30T20:50:50.362239+00:00",
+      "minutes": [
+        48,
+        null,
+        160
+      ],
+      "map_checks": "Route SVG present for accepted cases, absent on refusal; ordered list and returned endpoints checked. No geographic access validation.",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nCréer une promenade\nDépart\nBab Mansour\nMédersa Bou Inania de Meknès\nMausolée Moulay Ismaïl\nHéri es-Souani\nDar Jamaï\nBassin Agdal\nPrison Qara\nBab El Khemis\nArrivée\nBab Mansour\nMédersa Bou Inania de Meknès\nMausolée Moulay Ismaïl\nHéri es-Souani\nDar Jamaï\nBassin Agdal\nPrison Qara\nBab El Khemis\nDate\nHeure à Meknès\nDurée maximale\n1 h\n2 h\n3 h\n4 h\n5 h\n6 h\nRythme\nTranquille · 3 km/h\nModéré · 4 km/h\nSoutenu · 5 km/h\nCentres d’intérêt\nArchitecture\nHistoire\nMusées\nArtisanat\nÉtapes obligatoires\nBab Mansour\nMédersa Bou Inania de Meknès\nMausolée Moulay Ismaïl\nHéri es-Souani\nDar Jamaï\nBassin Agdal\nPrison Qara\nBab El Khemis\nCalculer la promenade\nVotre parcours\n+\n−\n Leaflet | © OpenStreetMap contributors\n160 min estimées\n\nFin du parcours à 12:40\n\nMausolée Moulay Ismaïl · 10:07\nMarche 7 min · Attente 0 min · Visite 20 min\nPrison Qara · 10:39\nMarche 12 min · Attente 0 min · Visite 15 min\nBab El Khemis · 11:07\nMarche 13 min · Attente 0 min · Visite 10 min\nMédersa Bou Inania de Meknès · 11:31\nMarche 14 min · Attente 0 min · Visite 25 min\nDar Jamaï · 12:00\nMarche 4 min · Attente 0 min · Visite 40 min\n\nOuverture inconnue pour Mausolée Moulay Ismaïl.\n\nOuverture inconnue pour Prison Qara.\n\nOuverture inconnue pour Bab El Khemis.\n\nOuverture inconnue pour Médersa Bou Inania de Meknès.\n\nOuverture inconnue pour Dar Jamaï.\n\nDurées estimées sur le réseau pilote. La praticabilité des accès et passages reste à confirmer.\n\nAccès piéton à vérifier pour Prison Qara.\n\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-modele-indisponible",
+      "started_at_utc": "2026-11-30T20:50:54.156976+00:00",
+      "injection": "Isolated server uses empty artifact directory, real recognition endpoint returns unavailable.",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nMonuments et artisanat\nRechercher dans le catalogue\nMonument\nBab Mansour\nMonument\nMédersa Bou Inania de Meknès\nMonument\nMausolée Moulay Ismaïl\nMonument\nHéri es-Souani\nMonument\nDar Jamaï\nMonument\nBab El Khemis\nMonument\nBassin Agdal\nMonument\nPrison Qara\nArtisanat\nPoterie\nArtisanat\nTapis\nArtisanat\nBabouches\nArtisanat\nZellige\nZellige\n\nLa Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé le zellige.\n\nÀ propos du musée, paragraphe de la restauration lancée en 2019\nSource consultée le 2026-11-30\n\nLe zellige compose des décors par l’assemblage de formes et de couleurs.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\nSource consultée le 2026-11-30\n\nLe zellige peut orner un bassin.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\nSource consultée le 2026-11-30\n\nLa Maison de l’Artisan répertorie le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah.\n\nTableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse\nSource consultée le 2026-11-30\nDar Jamaï\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-panne-reprise",
+      "started_at_utc": "2026-11-30T20:50:54.943191+00:00",
+      "injection": "HTTP 503 on shared API, restored and retried successfully.",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nIdentifier une photo\n\nLe modèle pilote couvre Bab Mansour et Héri es-Souani. Le catalogue donne accès aux douze fiches.\n\nType de sujet\nMonument\nArtisanat\nPhoto\nJPEG, PNG ou WebP · 5 Mio maximum\nAnalyser la photo\nRésultat de la recherche\n\nVérifiez et confirmez le candidat proposé.\n\nConfirmer Bab Mansour\nConfirmer Héri es-Souani\nCorriger ou rechercher une fiche\nParcourir les douze fiches\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-lieux-manquants",
+      "started_at_utc": "2026-11-30T20:50:56.533752+00:00",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nCréer une promenade\nDépart\nBab Mansour\nMédersa Bou Inania de Meknès\nMausolée Moulay Ismaïl\nHéri es-Souani\nDar Jamaï\nBassin Agdal\nPrison Qara\nBab El Khemis\nArrivée\nBab Mansour\nMédersa Bou Inania de Meknès\nMausolée Moulay Ismaïl\nHéri es-Souani\nDar Jamaï\nBassin Agdal\nPrison Qara\nBab El Khemis\nDate\nHeure à Meknès\nDurée maximale\n1 h\n2 h\n3 h\n4 h\n5 h\n6 h\nRythme\nTranquille · 3 km/h\nModéré · 4 km/h\nSoutenu · 5 km/h\nCentres d’intérêt\nArchitecture\nHistoire\nMusées\nArtisanat\nÉtapes obligatoires\nCalculer la promenade\nVotre parcours\n+\n−\n Leaflet | © OpenStreetMap contributors\n\nIndiquez votre départ, votre arrivée et le temps disponible.\n\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-clavier",
+      "started_at_utc": "2026-11-30T20:50:58.278026+00:00",
+      "focus_outline": "3px",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nIdentifier une photo\n\nLe modèle pilote couvre Bab Mansour et Héri es-Souani. Le catalogue donne accès aux douze fiches.\n\nType de sujet\nMonument\nArtisanat\nPhoto\nJPEG, PNG ou WebP · 5 Mio maximum\nAnalyser la photo\nRésultat de la recherche\nCorriger ou rechercher une fiche\nParcourir les douze fiches\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "react-ecran-etroit",
+      "started_at_utc": "2026-11-30T20:50:58.788809+00:00",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nMonuments et artisanat\nRechercher dans le catalogue\nArtisanat\nZellige\nZellige\n\nLa Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé le zellige.\n\nÀ propos du musée, paragraphe de la restauration lancée en 2019\nSource consultée le 2026-11-30\n\nLe zellige compose des décors par l’assemblage de formes et de couleurs.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\nSource consultée le 2026-11-30\n\nLe zellige peut orner un bassin.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\nSource consultée le 2026-11-30\n\nLa Maison de l’Artisan répertorie le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah.\n\nTableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse\nSource consultée le 2026-11-30\nDar Jamaï\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "streamlit-photo-confirmation",
+      "started_at_utc": "2026-11-30T20:50:59.414980+00:00",
+      "status": "failed",
+      "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Confirmer Bab Mansour\", exact=True)\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\scripts\\lot7_recette_browser.py\", line 61, in check\n    action(page, record)\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\scripts\\lot7_recette_browser.py\", line 249, in streamlit_photo\n    page.get_by_role(\"button\", name=\"Confirmer Bab Mansour\", exact=True).click()\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 11045, in click\n    self._sync(\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\locator.py\", line 222, in click\n    return await self._frame.click(\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\frame.py\", line 587, in click\n    return await self._channel.click(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Confirmer Bab Mansour\", exact=True)\n\n",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nIdentifier une photo\n\nType de sujet\n\nLe modèle pilote couvre Bab Mansour et Héri es-Souani. Le catalogue donne accès aux 12 fiches, y compris à l’artisanat.\n\nPhoto · JPEG, PNG ou WebP · 5 Mio maximum\n\ncommons...724069.jpg\n442.0KB\nadd icon\nadd\n\nAnalyser la photo\n\nChoisir une fiche manuellement"
+    },
+    {
+      "id": "streamlit-zellige-dar-jamai",
+      "started_at_utc": "2026-11-30T20:51:16.633017+00:00",
+      "status": "passed",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nCréer une promenade\n\nDépart\n\nArrivée\n\nDate locale à Meknès\n\n2026\n/\n11\n/\n30\n\nHeure locale à Meknès\n\n⁦\n10\n:\n00\n⁩\n\nBudget maximal (heures)\n\nVitesse de marche (km/h)\n\nCentres d’intérêt\n\nVisites obligatoires\n\nCalculer la promenade\n\nChoisissez les lieux et calculez votre promenade."
+    },
+    {
+      "id": "streamlit-promenades",
+      "started_at_utc": "2026-11-30T20:51:20.001773+00:00",
+      "status": "failed",
+      "error": "Locator.fill: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"combobox\", name=\"Visites obligatoires\", exact=True)\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\scripts\\lot7_recette_browser.py\", line 61, in check\n    action(page, record)\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\scripts\\lot7_recette_browser.py\", line 288, in streamlit_trips\n    st_select(page, \"Visites obligatoires\", \"Dar Jamaï\")\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\scripts\\lot7_recette_browser.py\", line 39, in st_select\n    combo.fill(value)\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 11664, in fill\n    self._sync(\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\locator.py\", line 352, in fill\n    return await self._frame.fill(\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\frame.py\", line 736, in fill\n    return await self._channel.fill(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Lib\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.fill: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"combobox\", name=\"Visites obligatoires\", exact=True)\n\n",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nCréer une promenade\n\nDépart\n\nArrivée\n\nDate locale à Meknès\n\n2026\n/\n11\n/\n22\n\nHeure locale à Meknès\n\n⁦\n10\n:\n00\n⁩\n\nBudget maximal (heures)\n\nVitesse de marche (km/h)\n\nCentres d’intérêt\n\nArchitecture\n\nVisites obligatoires\n\nCalculer la promenade\n\nParcours proposé\n\nMarche : 48 min · Attente : 0 min · Visites : 0 min · Total : 48 min\n\nMédersa Bou Inania de Meknès — arrivée 10:48, fin 10:48 · marche 48 min, attente 0 min, visite 0 min\n\nLe parcours proposé relie directement le départ à l’arrivée.\n\nAccès piéton à vérifier : Héri es-Souani.\n\nDurées estimées sur le réseau pilote. La praticabilité des accès et passages reste à confirmer.\n\nSelect all\nHistoire\nMusées\nArtisanat"
+    },
+    {
+      "id": "streamlit-modele-indisponible",
+      "started_at_utc": "2026-11-30T20:51:45.746163+00:00",
+      "status": "passed",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nMonuments et artisanat\n\nRechercher par nom ou alias\n\nBab Mansour\n\nMédersa Bou Inania de Meknès\n\nMausolée Moulay Ismaïl\n\nHéri es-Souani\n\nDar Jamaï\n\nBab El Khemis\n\nBassin Agdal\n\nPrison Qara\n\nPoterie\n\nTapis\n\nBabouches\n\nZellige\n\nZellige\n\nLa Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé le zellige.\n\nÀ propos du musée, paragraphe de la restauration lancée en 2019\n\nLe zellige compose des décors par l’assemblage de formes et de couleurs.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\n\nLe zellige peut orner un bassin.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\n\nLa Maison de l’Artisan répertorie le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah.\n\nTableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse\n\nDar Jamaï"
+    },
+    {
+      "id": "streamlit-panne-reprise",
+      "started_at_utc": "2026-11-30T20:51:49.196023+00:00",
+      "status": "passed",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nMonuments et artisanat\n\nRechercher par nom ou alias\n\nBab Mansour\n\nMédersa Bou Inania de Meknès\n\nMausolée Moulay Ismaïl\n\nHéri es-Souani\n\nDar Jamaï\n\nBab El Khemis\n\nBassin Agdal\n\nPrison Qara\n\nPoterie\n\nTapis\n\nBabouches\n\nZellige"
+    },
+    {
+      "id": "streamlit-lieux-manquants",
+      "started_at_utc": "2026-11-30T20:51:52.265105+00:00",
+      "status": "passed",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nCréer une promenade\n\nLe réseau piéton est indisponible."
+    },
+    {
+      "id": "react-ouverture-source",
+      "started_at_utc": "2026-11-30T20:51:54.975134+00:00",
+      "opened_source_url": "https://fnm.ma/museums/37",
+      "status": "passed",
+      "text": "✦ Tourismo AI\nGuide de Meknès\n\nMÉDINA DE MEKNÈS\n\nExplorez Meknès\n\nDécouvrez ses monuments et son artisanat, puis composez votre promenade à pied.\n\nCatalogue\nIdentifier une photo\nCréer une promenade\nMonuments et artisanat\nRechercher dans le catalogue\nMonument\nBab Mansour\nMonument\nMédersa Bou Inania de Meknès\nMonument\nMausolée Moulay Ismaïl\nMonument\nHéri es-Souani\nMonument\nDar Jamaï\nMonument\nBab El Khemis\nMonument\nBassin Agdal\nMonument\nPrison Qara\nArtisanat\nPoterie\nArtisanat\nTapis\nArtisanat\nBabouches\nArtisanat\nZellige\nZellige\n\nLa Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé le zellige.\n\nÀ propos du musée, paragraphe de la restauration lancée en 2019\nSource consultée le 2026-11-30\n\nLe zellige compose des décors par l’assemblage de formes et de couleurs.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\nSource consultée le 2026-11-30\n\nLe zellige peut orner un bassin.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\nSource consultée le 2026-11-30\n\nLa Maison de l’Artisan répertorie le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah.\n\nTableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse\nSource consultée le 2026-11-30\nDar Jamaï\nTourismo AI · Pilote de Meknès"
+    },
+    {
+      "id": "streamlit-ouverture-source",
+      "started_at_utc": "2026-11-30T20:52:00.201791+00:00",
+      "opened_source_url": "https://fnm.ma/museums/37",
+      "status": "passed",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nMonuments et artisanat\n\nRechercher par nom ou alias\n\nBab Mansour\n\nMédersa Bou Inania de Meknès\n\nMausolée Moulay Ismaïl\n\nHéri es-Souani\n\nDar Jamaï\n\nBab El Khemis\n\nBassin Agdal\n\nPrison Qara\n\nPoterie\n\nTapis\n\nBabouches\n\nZellige\n\nZellige\n\nLa Fondation nationale des musées indique que la restauration du palais Dar Jamaï à Meknès a conservé le zellige.\n\nÀ propos du musée, paragraphe de la restauration lancée en 2019\n\nLe zellige compose des décors par l’assemblage de formes et de couleurs.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\n\nLe zellige peut orner un bassin.\n\nArchitecture et décoration, L’art du zellige, page 13 du PDF\n\nLa Maison de l’Artisan répertorie le zellige à l’Ensemble d’Artisanat de Fès, boulevard Allal Ben Abdellah.\n\nTableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse\n\nDar Jamaï"
+    }
+  ],
+  "passed": 15,
+  "failed": 2,
+  "react_http_routes": [
+    {
+      "client": "react",
+      "request": {
+        "departure": "heri-es-souani",
+        "arrival": "bou-inania",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 3,
+        "interests": [],
+        "required": []
+      },
+      "response": {
+        "status": "ok",
+        "steps": [
+          {
+            "id": "bou-inania",
+            "name": "Médersa Bou Inania de Meknès",
+            "position": [
+              33.8950318,
+              -5.5653307
+            ],
+            "walk": 48,
+            "wait": 0,
+            "visit": 0,
+            "start": "2026-11-22T10:48:00+00:00",
+            "end": "2026-11-22T10:48:00+00:00"
+          }
+        ],
+        "minutes": 48,
+        "geometry": [
+          [
+            33.8807973,
+            -5.5572796
+          ],
+          [
+            33.8808359,
+            -5.557244
+          ],
+          [
+            33.8811413,
+            -5.5576066
+          ],
+          [
+            33.8809353,
+            -5.5581847
+          ],
+          [
+            33.8807846,
+            -5.558408
+          ],
+          [
+            33.8817728,
+            -5.559317
+          ],
+          [
+            33.8818831,
+            -5.5591636
+          ],
+          [
+            33.8824175,
+            -5.559655
+          ],
+          [
+            33.882964,
+            -5.5601576
+          ],
+          [
+            33.8833325,
+            -5.560478
+          ],
+          [
+            33.8833911,
+            -5.5605302
+          ],
+          [
+            33.8834415,
+            -5.5605985
+          ],
+          [
+            33.8836382,
+            -5.5603877
+          ],
+          [
+            33.8837002,
+            -5.5603507
+          ],
+          [
+            33.8849074,
+            -5.5596309
+          ],
+          [
+            33.8866346,
+            -5.5631147
+          ],
+          [
+            33.8867137,
+            -5.5632341
+          ],
+          [
+            33.8868061,
+            -5.5633776
+          ],
+          [
+            33.8868807,
+            -5.5635144
+          ],
+          [
+            33.8873995,
+            -5.5645303
+          ],
+          [
+            33.8879785,
+            -5.5657022
+          ],
+          [
+            33.8882998,
+            -5.5663326
+          ],
+          [
+            33.888312,
+            -5.5663536
+          ],
+          [
+            33.8883336,
+            -5.5663391
+          ],
+          [
+            33.8883923,
+            -5.5662986
+          ],
+          [
+            33.8885872,
+            -5.5661639
+          ],
+          [
+            33.8892067,
+            -5.5656354
+          ],
+          [
+            33.8903774,
+            -5.5644208
+          ],
+          [
+            33.8905947,
+            -5.564188
+          ],
+          [
+            33.8907687,
+            -5.5640665
+          ],
+          [
+            33.8907869,
+            -5.5640594
+          ],
+          [
+            33.8907956,
+            -5.5640528
+          ],
+          [
+            33.8908031,
+            -5.5640444
+          ],
+          [
+            33.891064,
+            -5.5638967
+          ],
+          [
+            33.891117,
+            -5.5638751
+          ],
+          [
+            33.8913341,
+            -5.5638199
+          ],
+          [
+            33.8914014,
+            -5.5638095
+          ],
+          [
+            33.8915242,
+            -5.5637987
+          ],
+          [
+            33.8916143,
+            -5.5638067
+          ],
+          [
+            33.8917223,
+            -5.5638255
+          ],
+          [
+            33.8918192,
+            -5.5638547
+          ],
+          [
+            33.8918814,
+            -5.5638858
+          ],
+          [
+            33.8919131,
+            -5.5639034
+          ],
+          [
+            33.8919752,
+            -5.5639281
+          ],
+          [
+            33.8920666,
+            -5.5639413
+          ],
+          [
+            33.8920722,
+            -5.5639618
+          ],
+          [
+            33.8920823,
+            -5.5639797
+          ],
+          [
+            33.8921274,
+            -5.5640335
+          ],
+          [
+            33.8922558,
+            -5.564183
+          ],
+          [
+            33.8922873,
+            -5.564209
+          ],
+          [
+            33.8923305,
+            -5.5642321
+          ],
+          [
+            33.8923642,
+            -5.5642403
+          ],
+          [
+            33.8924063,
+            -5.5642449
+          ],
+          [
+            33.8924435,
+            -5.5642379
+          ],
+          [
+            33.89248,
+            -5.5642181
+          ],
+          [
+            33.8925143,
+            -5.5641797
+          ],
+          [
+            33.892719,
+            -5.5639012
+          ],
+          [
+            33.8927485,
+            -5.5638622
+          ],
+          [
+            33.8927598,
+            -5.5638614
+          ],
+          [
+            33.8927708,
+            -5.5638585
+          ],
+          [
+            33.8928078,
+            -5.5638759
+          ],
+          [
+            33.8928625,
+            -5.5639132
+          ],
+          [
+            33.892885,
+            -5.5639336
+          ],
+          [
+            33.8929022,
+            -5.56395
+          ],
+          [
+            33.893019,
+            -5.5640628
+          ],
+          [
+            33.8930395,
+            -5.5640826
+          ],
+          [
+            33.893077,
+            -5.5641204
+          ],
+          [
+            33.8931514,
+            -5.5641869
+          ],
+          [
+            33.8931794,
+            -5.564146
+          ],
+          [
+            33.893373,
+            -5.5638705
+          ],
+          [
+            33.8934214,
+            -5.5639134
+          ],
+          [
+            33.8934528,
+            -5.5639415
+          ],
+          [
+            33.8934789,
+            -5.5639724
+          ],
+          [
+            33.8935555,
+            -5.564063
+          ],
+          [
+            33.8936284,
+            -5.5641873
+          ],
+          [
+            33.8936599,
+            -5.5642694
+          ],
+          [
+            33.893697,
+            -5.5643331
+          ],
+          [
+            33.8937602,
+            -5.5644099
+          ],
+          [
+            33.8938188,
+            -5.5644774
+          ],
+          [
+            33.8940073,
+            -5.5646765
+          ],
+          [
+            33.894085,
+            -5.5647396
+          ],
+          [
+            33.8945442,
+            -5.5650803
+          ],
+          [
+            33.8947746,
+            -5.5651916
+          ],
+          [
+            33.894788,
+            -5.5651998
+          ],
+          [
+            33.8949468,
+            -5.5652832
+          ],
+          [
+            33.8950318,
+            -5.5653307
+          ]
+        ],
+        "warnings": [
+          "Le parcours proposé relie directement le départ à l’arrivée."
+        ],
+        "departure_position": [
+          33.8807973,
+          -5.5572796
+        ]
+      }
+    },
+    {
+      "client": "react",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 1,
+        "speed": 4,
+        "interests": [
+          "architecture"
+        ],
+        "required": [
+          "heri-es-souani",
+          "dar-jamai"
+        ]
+      },
+      "response": {
+        "status": "infeasible",
+        "reason": "La marche et les visites obligatoires dépassent le budget.",
+        "steps": [],
+        "warnings": []
+      }
+    },
+    {
+      "client": "react",
+      "request": {
+        "departure": "bab-mansour",
+        "arrival": "dar-jamai",
+        "day": "2026-11-22",
+        "start": "10:00",
+        "hours": 3,
+        "speed": 4,
+        "interests": [
+          "architecture"
+        ],
+        "required": [
+          "dar-jamai"
+        ]
+      },
+      "response": {
+        "status": "ok",
+        "steps": [
+          {
+            "id": "moulay-ismail",
+            "name": "Mausolée Moulay Ismaïl",
+            "position": [
+              33.891171,
+              -5.562879
+            ],
+            "walk": 7,
+            "wait": 0,
+            "visit": 20,
+            "start": "2026-11-22T10:07:00+00:00",
+            "end": "2026-11-22T10:27:00+00:00"
+          },
+          {
+            "id": "qara",
+            "name": "Prison Qara",
+            "position": [
+              33.891017,
+              -5.5654262
+            ],
+            "walk": 12,
+            "wait": 0,
+            "visit": 15,
+            "start": "2026-11-22T10:39:00+00:00",
+            "end": "2026-11-22T10:54:00+00:00"
+          },
+          {
+            "id": "bab-el-khemis",
+            "name": "Bab El Khemis",
+            "position": [
+              33.8912766,
+              -5.5723665
+            ],
+            "walk": 13,
+            "wait": 0,
+            "visit": 10,
+            "start": "2026-11-22T11:07:00+00:00",
+            "end": "2026-11-22T11:17:00+00:00"
+          },
+          {
+            "id": "bou-inania",
+            "name": "Médersa Bou Inania de Meknès",
+            "position": [
+              33.8950318,
+              -5.5653307
+            ],
+            "walk": 14,
+            "wait": 0,
+            "visit": 25,
+            "start": "2026-11-22T11:31:00+00:00",
+            "end": "2026-11-22T11:56:00+00:00"
+          },
+          {
+            "id": "dar-jamai",
+            "name": "Dar Jamaï",
+            "position": [
+              33.8936211,
+              -5.5666012
+            ],
+            "walk": 4,
+            "wait": 0,
+            "visit": 40,
+            "start": "2026-11-22T12:00:00+00:00",
+            "end": "2026-11-22T12:40:00+00:00"
+          }
+        ],
+        "minutes": 160,
+        "geometry": [
+          [
+            33.8928645,
+            -5.564607
+          ],
+          [
+            33.8930229,
+            -5.5643797
+          ],
+          [
+            33.8931514,
+            -5.5641869
+          ],
+          [
+            33.893077,
+            -5.5641204
+          ],
+          [
+            33.8930395,
+            -5.5640826
+          ],
+          [
+            33.893019,
+            -5.5640628
+          ],
+          [
+            33.8929022,
+            -5.56395
+          ],
+          [
+            33.892885,
+            -5.5639336
+          ],
+          [
+            33.8928625,
+            -5.5639132
+          ],
+          [
+            33.8928078,
+            -5.5638759
+          ],
+          [
+            33.8927708,
+            -5.5638585
+          ],
+          [
+            33.8927598,
+            -5.5638614
+          ],
+          [
+            33.8927485,
+            -5.5638622
+          ],
+          [
+            33.892719,
+            -5.5639012
+          ],
+          [
+            33.8925143,
+            -5.5641797
+          ],
+          [
+            33.89248,
+            -5.5642181
+          ],
+          [
+            33.8924435,
+            -5.5642379
+          ],
+          [
+            33.8924063,
+            -5.5642449
+          ],
+          [
+            33.8923642,
+            -5.5642403
+          ],
+          [
+            33.8923305,
+            -5.5642321
+          ],
+          [
+            33.8922873,
+            -5.564209
+          ],
+          [
+            33.8922558,
+            -5.564183
+          ],
+          [
+            33.8921274,
+            -5.5640335
+          ],
+          [
+            33.8920823,
+            -5.5639797
+          ],
+          [
+            33.8920722,
+            -5.5639618
+          ],
+          [
+            33.8920666,
+            -5.5639413
+          ],
+          [
+            33.8919752,
+            -5.5639281
+          ],
+          [
+            33.8919131,
+            -5.5639034
+          ],
+          [
+            33.8918814,
+            -5.5638858
+          ],
+          [
+            33.8918192,
+            -5.5638547
+          ],
+          [
+            33.8917223,
+            -5.5638255
+          ],
+          [
+            33.8916143,
+            -5.5638067
+          ],
+          [
+            33.8915242,
+            -5.5637987
+          ],
+          [
+            33.8914014,
+            -5.5638095
+          ],
+          [
+            33.8913341,
+            -5.5638199
+          ],
+          [
+            33.891117,
+            -5.5638751
+          ],
+          [
+            33.8910954,
+            -5.5637983
+          ],
+          [
+            33.8910144,
+            -5.5636011
+          ],
+          [
+            33.890999,
+            -5.563555
+          ],
+          [
+            33.890999,
+            -5.5635181
+          ],
+          [
+            33.8910564,
+            -5.5634125
+          ],
+          [
+            33.8911878,
+            -5.563109
+          ],
+          [
+            33.8911919,
+            -5.5630797
+          ],
+          [
+            33.8911911,
+            -5.5630537
+          ],
+          [
+            33.891171,
+            -5.562879
+          ],
+          [
+            33.891171,
+            -5.562879
+          ],
+          [
+            33.8911911,
+            -5.5630537
+          ],
+          [
+            33.8911919,
+            -5.5630797
+          ],
+          [
+            33.8911878,
+            -5.563109
+          ],
+          [
+            33.8910564,
+            -5.5634125
+          ],
+          [
+            33.890999,
+            -5.5635181
+          ],
+          [
+            33.890999,
+            -5.563555
+          ],
+          [
+            33.8910144,
+            -5.5636011
+          ],
+          [
+            33.8910954,
+            -5.5637983
+          ],
+          [
+            33.891117,
+            -5.5638751
+          ],
+          [
+            33.8913341,
+            -5.5638199
+          ],
+          [
+            33.8914014,
+            -5.5638095
+          ],
+          [
+            33.8915242,
+            -5.5637987
+          ],
+          [
+            33.8916143,
+            -5.5638067
+          ],
+          [
+            33.8917223,
+            -5.5638255
+          ],
+          [
+            33.8918192,
+            -5.5638547
+          ],
+          [
+            33.8918814,
+            -5.5638858
+          ],
+          [
+            33.8919131,
+            -5.5639034
+          ],
+          [
+            33.8919752,
+            -5.5639281
+          ],
+          [
+            33.8920666,
+            -5.5639413
+          ],
+          [
+            33.8920722,
+            -5.5639618
+          ],
+          [
+            33.8920823,
+            -5.5639797
+          ],
+          [
+            33.8921274,
+            -5.5640335
+          ],
+          [
+            33.8922558,
+            -5.564183
+          ],
+          [
+            33.8922873,
+            -5.564209
+          ],
+          [
+            33.8923305,
+            -5.5642321
+          ],
+          [
+            33.8923642,
+            -5.5642403
+          ],
+          [
+            33.8924063,
+            -5.5642449
+          ],
+          [
+            33.8924435,
+            -5.5642379
+          ],
+          [
+            33.89248,
+            -5.5642181
+          ],
+          [
+            33.8925143,
+            -5.5641797
+          ],
+          [
+            33.892719,
+            -5.5639012
+          ],
+          [
+            33.8927485,
+            -5.5638622
+          ],
+          [
+            33.8927598,
+            -5.5638614
+          ],
+          [
+            33.8927708,
+            -5.5638585
+          ],
+          [
+            33.8928078,
+            -5.5638759
+          ],
+          [
+            33.8928625,
+            -5.5639132
+          ],
+          [
+            33.892885,
+            -5.5639336
+          ],
+          [
+            33.8929022,
+            -5.56395
+          ],
+          [
+            33.893019,
+            -5.5640628
+          ],
+          [
+            33.8930395,
+            -5.5640826
+          ],
+          [
+            33.893077,
+            -5.5641204
+          ],
+          [
+            33.8931514,
+            -5.5641869
+          ],
+          [
+            33.8930229,
+            -5.5643797
+          ],
+          [
+            33.8928645,
+            -5.564607
+          ],
+          [
+            33.8924811,
+            -5.5654684
+          ],
+          [
+            33.8924399,
+            -5.5655478
+          ],
+          [
+            33.8923851,
+            -5.5656213
+          ],
+          [
+            33.8923591,
+            -5.5656481
+          ],
+          [
+            33.8921943,
+            -5.5658385
+          ],
+          [
+            33.8920402,
+            -5.566002
+          ],
+          [
+            33.8918844,
+            -5.5657868
+          ],
+          [
+            33.891708,
+            -5.5655426
+          ],
+          [
+            33.8914192,
+            -5.5651434
+          ],
+          [
+            33.8913654,
+            -5.5650657
+          ],
+          [
+            33.8913604,
+            -5.5650615
+          ],
+          [
+            33.8913546,
+            -5.5650594
+          ],
+          [
+            33.8913485,
+            -5.5650595
+          ],
+          [
+            33.8913428,
+            -5.5650619
+          ],
+          [
+            33.891338,
+            -5.5650663
+          ],
+          [
+            33.891017,
+            -5.5654262
+          ],
+          [
+            33.891017,
+            -5.5654262
+          ],
+          [
+            33.8905422,
+            -5.5659375
+          ],
+          [
+            33.8904598,
+            -5.5660711
+          ],
+          [
+            33.890505,
+            -5.5660853
+          ],
+          [
+            33.8905346,
+            -5.566103
+          ],
+          [
+            33.8905682,
+            -5.566137
+          ],
+          [
+            33.8905961,
+            -5.5661878
+          ],
+          [
+            33.8906098,
+            -5.5662464
+          ],
+          [
+            33.8906079,
+            -5.5663073
+          ],
+          [
+            33.8905907,
+            -5.5663645
+          ],
+          [
+            33.8905699,
+            -5.5664001
+          ],
+          [
+            33.8905415,
+            -5.5664307
+          ],
+          [
+            33.8906313,
+            -5.5665869
+          ],
+          [
+            33.8909772,
+            -5.5672949
+          ],
+          [
+            33.8909541,
+            -5.5673016
+          ],
+          [
+            33.8909334,
+            -5.5673157
+          ],
+          [
+            33.8909168,
+            -5.5673361
+          ],
+          [
+            33.8909054,
+            -5.5673613
+          ],
+          [
+            33.8909003,
+            -5.5673877
+          ],
+          [
+            33.8909011,
+            -5.5674148
+          ],
+          [
+            33.8909078,
+            -5.5674408
+          ],
+          [
+            33.8909199,
+            -5.5674637
+          ],
+          [
+            33.8906742,
+            -5.5676845
+          ],
+          [
+            33.8901666,
+            -5.568159
+          ],
+          [
+            33.8900758,
+            -5.5682438
+          ],
+          [
+            33.8900073,
+            -5.5683263
+          ],
+          [
+            33.8899623,
+            -5.5683853
+          ],
+          [
+            33.8899355,
+            -5.5684792
+          ],
+          [
+            33.8899261,
+            -5.5685918
+          ],
+          [
+            33.8899277,
+            -5.5686884
+          ],
+          [
+            33.8899405,
+            -5.5688037
+          ],
+          [
+            33.8899806,
+            -5.5689378
+          ],
+          [
+            33.890024,
+            -5.5690438
+          ],
+          [
+            33.8900708,
+            -5.5691282
+          ],
+          [
+            33.8901298,
+            -5.5692067
+          ],
+          [
+            33.8902127,
+            -5.5692972
+          ],
+          [
+            33.8900814,
+            -5.5694407
+          ],
+          [
+            33.8899642,
+            -5.5695634
+          ],
+          [
+            33.8899294,
+            -5.5696188
+          ],
+          [
+            33.8898879,
+            -5.569669
+          ],
+          [
+            33.8898543,
+            -5.5696924
+          ],
+          [
+            33.8898556,
+            -5.5697023
+          ],
+          [
+            33.890044,
+            -5.5703052
+          ],
+          [
+            33.8901838,
+            -5.570581
+          ],
+          [
+            33.8906717,
+            -5.5714513
+          ],
+          [
+            33.8909044,
+            -5.5718695
+          ],
+          [
+            33.8909183,
+            -5.5718941
+          ],
+          [
+            33.8911624,
+            -5.5721229
+          ],
+          [
+            33.8911895,
+            -5.5721661
+          ],
+          [
+            33.8912338,
+            -5.5722515
+          ],
+          [
+            33.8912766,
+            -5.5723665
+          ],
+          [
+            33.8912766,
+            -5.5723665
+          ],
+          [
+            33.8912998,
+            -5.5724457
+          ],
+          [
+            33.8914313,
+            -5.5724068
+          ],
+          [
+            33.8914839,
+            -5.5723412
+          ],
+          [
+            33.8922178,
+            -5.5720924
+          ],
+          [
+            33.8922562,
+            -5.5721035
+          ],
+          [
+            33.8923268,
+            -5.5721409
+          ],
+          [
+            33.892442,
+            -5.5717943
+          ],
+          [
+            33.8924519,
+            -5.5717643
+          ],
+          [
+            33.892549,
+            -5.5715008
+          ],
+          [
+            33.8926996,
+            -5.5711516
+          ],
+          [
+            33.8929695,
+            -5.5705829
+          ],
+          [
+            33.8933451,
+            -5.569923
+          ],
+          [
+            33.8938896,
+            -5.5690177
+          ],
+          [
+            33.8939688,
+            -5.5688543
+          ],
+          [
+            33.8938808,
+            -5.5687853
+          ],
+          [
+            33.8938528,
+            -5.5687635
+          ],
+          [
+            33.8938397,
+            -5.5687523
+          ],
+          [
+            33.8939502,
+            -5.5685691
+          ],
+          [
+            33.8940403,
+            -5.5687029
+          ],
+          [
+            33.8941002,
+            -5.5685809
+          ],
+          [
+            33.894224,
+            -5.5683959
+          ],
+          [
+            33.8943669,
+            -5.5684843
+          ],
+          [
+            33.8943895,
+            -5.5684068
+          ],
+          [
+            33.8944734,
+            -5.5682764
+          ],
+          [
+            33.8945719,
+            -5.5681471
+          ],
+          [
+            33.8946209,
+            -5.5681219
+          ],
+          [
+            33.8946814,
+            -5.568046
+          ],
+          [
+            33.8947292,
+            -5.5679508
+          ],
+          [
+            33.8947819,
+            -5.5677903
+          ],
+          [
+            33.8948826,
+            -5.5672242
+          ],
+          [
+            33.894899,
+            -5.5671146
+          ],
+          [
+            33.8949462,
+            -5.5670201
+          ],
+          [
+            33.8949786,
+            -5.5669779
+          ],
+          [
+            33.8949966,
+            -5.5669275
+          ],
+          [
+            33.8950114,
+            -5.566801
+          ],
+          [
+            33.8950197,
+            -5.5662677
+          ],
+          [
+            33.8949918,
+            -5.5658466
+          ],
+          [
+            33.8949868,
+            -5.5657546
+          ],
+          [
+            33.894994,
+            -5.5655317
+          ],
+          [
+            33.8950098,
+            -5.5654157
+          ],
+          [
+            33.8950318,
+            -5.5653307
+          ],
+          [
+            33.8950318,
+            -5.5653307
+          ],
+          [
+            33.8949468,
+            -5.5652832
+          ],
+          [
+            33.894788,
+            -5.5651998
+          ],
+          [
+            33.8947746,
+            -5.5651916
+          ],
+          [
+            33.8947577,
+            -5.5652515
+          ],
+          [
+            33.8947443,
+            -5.5652668
+          ],
+          [
+            33.894622,
+            -5.565322
+          ],
+          [
+            33.8945255,
+            -5.5653858
+          ],
+          [
+            33.8945071,
+            -5.5654177
+          ],
+          [
+            33.8944534,
+            -5.5654055
+          ],
+          [
+            33.8944028,
+            -5.5653835
+          ],
+          [
+            33.8943092,
+            -5.5653254
+          ],
+          [
+            33.8941591,
+            -5.5655712
+          ],
+          [
+            33.8938253,
+            -5.5660438
+          ],
+          [
+            33.8936541,
+            -5.5662257
+          ],
+          [
+            33.8936244,
+            -5.5662795
+          ],
+          [
+            33.8936066,
+            -5.5663443
+          ],
+          [
+            33.8935933,
+            -5.5665084
+          ],
+          [
+            33.893579,
+            -5.5665437
+          ],
+          [
+            33.8936211,
+            -5.5666012
+          ]
+        ],
+        "warnings": [
+          "Ouverture inconnue pour Mausolée Moulay Ismaïl.",
+          "Ouverture inconnue pour Prison Qara.",
+          "Ouverture inconnue pour Bab El Khemis.",
+          "Ouverture inconnue pour Médersa Bou Inania de Meknès.",
+          "Ouverture inconnue pour Dar Jamaï."
+        ],
+        "departure_position": [
+          33.8928645,
+          -5.564607
+        ]
+      }
+    }
+  ]
+}

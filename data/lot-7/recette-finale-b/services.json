@@ -1,0 +1,36 @@
+{
+  "git_sha": "f8c92ff1074eb7d825b342da52d16b57b1511ee9",
+  "container": "tourismo-lot7-b-f8c92ff",
+  "database_port": 18532,
+  "database_isolated": true,
+  "api_url": "http://127.0.0.1:18770",
+  "react_url": "http://127.0.0.1:18770/",
+  "streamlit_url": "http://127.0.0.1:18571",
+  "processes": [
+    {
+      "pid": 34744,
+      "command": [
+        "C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.lot7_recette_server",
+        "--port",
+        "18770"
+      ]
+    },
+    {
+      "pid": 32360,
+      "command": [
+        "C:\\Projet_init_TourismoAi\\Tourismo-Maroc-AI\\.venv\\Scripts\\python.exe",
+        "-m",
+        "streamlit",
+        "run",
+        "streamlit_app.py",
+        "--server.address=127.0.0.1",
+        "--server.port=18571",
+        "--server.headless=true",
+        "--browser.gatherUsageStats=false"
+      ]
+    }
+  ],
+  "note": "Password randomly generated in process environment; never stored in recipe files."
+}

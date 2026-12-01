@@ -1,0 +1,25 @@
+{
+  "git_sha": "f8c92ff1074eb7d825b342da52d16b57b1511ee9",
+  "started_at_utc": "2026-11-30T20:53:06.003712+00:00",
+  "ended_at_utc": "2026-11-30T20:53:10.585585+00:00",
+  "browser": "158.0.8127.38",
+  "engine": "Installed Chrome headless via Playwright",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "photo": {
+    "path": "workspace-data\\lot-4\\images\\commons-152724069.jpg",
+    "sha256": "b72c679d9c5764c12e203a23efbfd6b0775f89c9dcb51dbdc6395daebd8d727a"
+  },
+  "results": [
+    {
+      "id": "streamlit-photo-confirmation",
+      "started_at_utc": "2026-11-30T20:53:06.690209+00:00",
+      "source": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+      "status": "passed",
+      "text": "Skip to main content\nDeploy\nTourismo AI · Meknès\n\nFonctions du guide\n\nCatalogue\n\nIdentifier une photo\n\nPromenade\n\nMonuments et artisanat\n\nRechercher par nom ou alias\n\nBab Mansour\n\nMédersa Bou Inania de Meknès\n\nMausolée Moulay Ismaïl\n\nHéri es-Souani\n\nDar Jamaï\n\nBab El Khemis\n\nBassin Agdal\n\nPrison Qara\n\nPoterie\n\nTapis\n\nBabouches\n\nZellige\n\nBab Mansour\n\nLa porte de Bab Mansour se trouve devant la place El Hédim.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\n\nLe Conseil préfectoral attribue la construction à Moulay Ismaïl.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\n\nSelon la notice « Bab Mansour Laalej » du Conseil préfectoral du tourisme de Meknès, Moulay Abdellah a achevé la porte en 1732.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\n\nL’ouverture mesure huit mètres de hauteur selon le Conseil préfectoral.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\n\nLe Conseil préfectoral décrit un arc brisé.\n\nNotice, paragraphe sur la place, la construction et l’ouverture\n\nLa mosaïque décrite par le Conseil préfectoral est à dominante verte.\n\nNotice, paragraphe sur l’ornementation et les colonnes\n\nLa notice décrit des colonnes en marbre blanc.\n\nNotice, paragraphe sur l’ornementation et les colonnes\n\nPartir de ce lieu"
+    }
+  ],
+  "passed": 1,
+  "failed": 0,
+  "react_http_routes": []
+}

@@ -1,0 +1,331 @@
+{
+  "git_sha": "f8c92ff1074eb7d825b342da52d16b57b1511ee9",
+  "note": "Immutable recipe evidence and source scripts; live service logs excluded from hashes. No commit or push performed.",
+  "files": [
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/api-events.json",
+      "bytes": 33558,
+      "sha256": "3d06da74bd1ab0672d725694a04aee4ef5baf335459dd0872277df5c3742842b"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/browser.json",
+      "bytes": 52990,
+      "sha256": "5192418865c579eff559124b883657ba448d70a38fe853e6a2672db3e15c84b4"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-clavier.png",
+      "bytes": 65997,
+      "sha256": "5fe86822ccb3512b5a66fcbf553eb57d1ef1e28c75d02e92cb7ccafe5fcfb9b1"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-correction.png",
+      "bytes": 109248,
+      "sha256": "4f2c3306ad9c4b4d5ed4c286678ab88c9e1244ca6d887769413fec7e3101e4e6"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-direct-48.png",
+      "bytes": 93272,
+      "sha256": "a248814353cc941d2c654a5b090b3b493c08d7210254f08305b19e70d8b61412"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-ecran-etroit.png",
+      "bytes": 67890,
+      "sha256": "0123d43775a4e6db05e6a5a3cdab8881914b8f93dad326ed86408d41d9531cc4"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-lieux-manquants.png",
+      "bytes": 76297,
+      "sha256": "3db9caa9a5a2a60aaa40315bb5d0680066377cf8ff1610ed64453d985ee18350"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-modele-indisponible.png",
+      "bytes": 103653,
+      "sha256": "cb9b99ee6d94834b5d16aa419346c1f630262897077948e8493de5384727d90b"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-ouverture-source.png",
+      "bytes": 103669,
+      "sha256": "21679056d3246e1706dc6ba2bfada65f9ef7e60dc44c9916b4e7efb0474130c5"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-panne-reprise.png",
+      "bytes": 71857,
+      "sha256": "1fc1a46c7a93379541abdbe65d05443d5ce71a2d12cadacbdcd9894720fd1ff3"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-photo-confirmation.png",
+      "bytes": 125207,
+      "sha256": "e1bb1be42b5c27c3961eb499d86827680f34095c94e5c994e236a8315a24962c"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-promenades.png",
+      "bytes": 129883,
+      "sha256": "78bff1fef20a37c3827f84189238303748e2c6814894a21d833ac71ba31a40ed"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-refus-effacement.png",
+      "bytes": 87650,
+      "sha256": "85490d72b1d5202b91d6e5cf06383ca10e05d29135e299be3b01667ebe57ace6"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-source-fnm.png",
+      "bytes": 3023990,
+      "sha256": "b4d05393998caf7a35449c38964a70dcba6ae30dd7ee42c810f2d1b818c5ba40"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/react-zellige-dar-jamai.png",
+      "bytes": 76444,
+      "sha256": "3a743d524a924339d77add374f5c1bd3bcd347e123ad907b69788a3a3ef36db8"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-direct-48.png",
+      "bytes": 50330,
+      "sha256": "f320f5b8cfb1038e503bb3c032b4728dd7beccd9ba4ead0cfd2bf840bf26d145"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-lieux-manquants.png",
+      "bytes": 28632,
+      "sha256": "975040e76fc82b0f855077f854258356354b2361803e17195a274fc1953503be"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-modele-indisponible.png",
+      "bytes": 70118,
+      "sha256": "d27dbe3aa5428b7641fe853acce66641723beddfb3bfdca87cf1ddb751a73993"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-ouverture-source.png",
+      "bytes": 69973,
+      "sha256": "861da6c9e0745c28970bb3e8fc8321f715cadbd6b391a09b73d9cd9314983076"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-panne-reprise.png",
+      "bytes": 38881,
+      "sha256": "bbcb47a04cce3303fc3b5134bd11b1bd2d84d1c5c0c7a5d71fadaae3b6708d39"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-photo-confirmation.png",
+      "bytes": 45674,
+      "sha256": "fba72c66e7db64fa74c0d80fc2f50dfc15eef4d2b0aff29b3173f7616f713245"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-promenades.png",
+      "bytes": 53161,
+      "sha256": "e02659426a937ba7c859343ddbdabf98cf8e50ec41cbf8cd3b65c2cf8bbbb4a3"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-source-fnm.png",
+      "bytes": 1872721,
+      "sha256": "de2c7df3ab7d337842b571e1f13242a6ea1beb414b4a1bb1d6423e973b0cfcd2"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/streamlit-zellige-dar-jamai.png",
+      "bytes": 49023,
+      "sha256": "3b28ad6b356bb96d794996c27b53578287dd68404203193a1a901a1d79eaeed4"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-01/trace.zip",
+      "bytes": 20927540,
+      "sha256": "108f4439baa31336f309cc97f0dab16476ca07c2355ec450d96b1cd4c853d08c"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/api-events.json",
+      "bytes": 58582,
+      "sha256": "c559e8f5e2be020ed8e6de231b60f7673bc0a8a8029035054686cebdd37d2b9b"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/browser.json",
+      "bytes": 7808,
+      "sha256": "d35d0d5c67e38018f3fdbad15540a004cdf0ae4b6851e5eefdb439d4c43cf711"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/streamlit-direct-48.png",
+      "bytes": 55050,
+      "sha256": "c2799a2aaab8e2c61d0a51558b3fa71012bf98e863c760d3e9362f04e9bb877c"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/streamlit-photo-confirmation.png",
+      "bytes": 45674,
+      "sha256": "fba72c66e7db64fa74c0d80fc2f50dfc15eef4d2b0aff29b3173f7616f713245"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/streamlit-promenades.png",
+      "bytes": 59603,
+      "sha256": "b211c56c03649de3dac63bee8715475561499e0d04b243ea6faaead6b141fd96"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/streamlit-refus-effacement.png",
+      "bytes": 41285,
+      "sha256": "f65e53a052dadbd7931c5aa614ea62cbef4c4f9528d998835a4830a77df2bbf7"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-02/trace.zip",
+      "bytes": 4272013,
+      "sha256": "ff07c4d8b8b1de9398cc8c6d59d3a0c4a83f2cfb093968c7df40ed9898044622"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-03/api-events.json",
+      "bytes": 59149,
+      "sha256": "ff794aef6d88d162aa059549572d2e8dd4b6f57d4e2cc41d7a84d32a5d8f2fa5"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-03/browser.json",
+      "bytes": 2314,
+      "sha256": "e8ab131d0b0cf20cea362e29a9f015994a891adea28f9c4cfc5a71d51a05ecc9"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-03/streamlit-photo-confirmation.png",
+      "bytes": 73736,
+      "sha256": "bb0ad82c832ef98c39d046721191ad46c66976b37032eb7008b5692ecd683b56"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-03/trace.zip",
+      "bytes": 1749908,
+      "sha256": "e6d137439c7c614f2f84b5b661b09ae476bafaf5de3c377540bc6eafc239053a"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/api-events.json",
+      "bytes": 91188,
+      "sha256": "759bda9172cb9556d5e39942a9e1961655840bc974c54a0dc471b9b1b2bde851"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/browser.json",
+      "bytes": 43754,
+      "sha256": "e0644e6fec44ac3254f985965ae219137126786ec35007031cd01ccc480f99d3"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/react-catalogue-vide-reprise.png",
+      "bytes": 73482,
+      "sha256": "e474dea706a7850e3bed17a21c88cd65e972a35d47cb64d881570395498c2259"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/react-direct-48.png",
+      "bytes": 78382,
+      "sha256": "361928b1adf41852fcbef5b89fd3c246e35c479ef7c072e8e4b8216a9c6fe763"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/react-fond-carte-reprise.png",
+      "bytes": 214041,
+      "sha256": "9faab669ad7c8b5eb643ac3654e7ea1a67135682f13c23dda2918de932353c7d"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/react-mobile-promenades.png",
+      "bytes": 112682,
+      "sha256": "b45ecbcdce069b24ff64634d02442047cfc8ac00561827d9ad0fd8d6f63a1270"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/react-ouverture-source-bab.png",
+      "bytes": 125207,
+      "sha256": "e1bb1be42b5c27c3961eb499d86827680f34095c94e5c994e236a8315a24962c"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/react-refus-effacement.png",
+      "bytes": 71206,
+      "sha256": "9addc2dd9a7b483be27d1a7ce81ac6ea99b5b92cb418711b1c3f067e4481c6d0"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/react-source-bab.png",
+      "bytes": 158411,
+      "sha256": "9c50b1500b6e4364fea360328e5f34d5ade9cfdca4ae1ba44a57738496af0bf5"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/streamlit-catalogue-vide-reprise.png",
+      "bytes": 29766,
+      "sha256": "a774150abd0d2dd144d0ce3441813a4f07f72f6f042bcf5b98adcd375eb15931"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/streamlit-correction.png",
+      "bytes": 58196,
+      "sha256": "9603bb1ed7e2b91d81d209e6a1616b36a4509eb348e82e525ad8e3228fdd64ab"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/streamlit-ouverture-source-bab.png",
+      "bytes": 73997,
+      "sha256": "dd6ea1d84e82049b9563ae2835d0c3653adedb31eb53f05396ba7b8b468bdf33"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-04/trace.zip",
+      "bytes": 5931631,
+      "sha256": "a5e152aa3c11b5e91e819dc7bf8bbe32aaaea3e9cd87f48bb2951693830dfc85"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/api-events.json",
+      "bytes": 140870,
+      "sha256": "5c28bed37033831ef78651dc5336c9dcdc68270cedbfb1d3b99913c4a557e6f1"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/browser.json",
+      "bytes": 60169,
+      "sha256": "7d417d7089fdcb095d68f6ba69015562fc280ed890affdbbe9eb41adbc909970"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/react-direct-48.png",
+      "bytes": 78161,
+      "sha256": "3630eec8820f2ff84d4ba13bbe8ac85b1514c5d5d8eeb3f1a446c6c2ea3b44b1"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/react-mobile-promenades.png",
+      "bytes": 171256,
+      "sha256": "4857831a32b7355661a43f763d2a7cfd954a0a3592630d030d576029f9265f90"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/react-promenades.png",
+      "bytes": 236106,
+      "sha256": "166031c83ab58a99846e8d15a0d805d7a723bc27472c9b8da8e6fe44f743a997"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/react-refus-effacement.png",
+      "bytes": 71206,
+      "sha256": "9addc2dd9a7b483be27d1a7ce81ac6ea99b5b92cb418711b1c3f067e4481c6d0"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/browser-05/trace.zip",
+      "bytes": 3269867,
+      "sha256": "37cd37de01cdf8481e17a24fe152eaeb6410be7e9eed67f7c370ffd738326417"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/comparaison-temoins.json",
+      "bytes": 56132,
+      "sha256": "dac55a0bfcea16cdc9bb18c7ac33204f1c8889c64c625ffa691e4c9637801af5"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/environment.json",
+      "bytes": 1237,
+      "sha256": "b3f37aae41de2e52dfb5d9d084996f9822931b3d22e8be86f69c65dcfb35fff2"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/services.json",
+      "bytes": 1036,
+      "sha256": "ee2fdb02bedde47a6da1176324022cfa0204cd57de79e4a0c88ed1b2a1191864"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/source-network-status.json",
+      "bytes": 7373,
+      "sha256": "47c1140e8f1e80404a29b25e302c584ae83f57635b0270160637ced7d02ea2d7"
+    },
+    {
+      "path": "data/lot-7/recette-finale-b/summary.json",
+      "bytes": 8325,
+      "sha256": "466eac89cd1a431ec44937ca13df6612a664c99683d2532f16b615354e412fdc"
+    },
+    {
+      "path": "scripts/lot7_recette_browser.py",
+      "bytes": 27431,
+      "sha256": "55a9dd5ab0807b2e37a2943f42ee9eb9c78096bc98154e1c4731006b4bc16ec9"
+    },
+    {
+      "path": "scripts/lot7_recette_server.py",
+      "bytes": 2612,
+      "sha256": "8d7ef9f4c15e89dbb88eaa9862359d5405529798e0bc55181802494cfd597a28"
+    },
+    {
+      "path": "scripts/lot7_recette_services.py",
+      "bytes": 4304,
+      "sha256": "3cd1802b561e4cfb219256f9dd5502d77968f0e2a1bd0082f721effe4a8b4cd6"
+    },
+    {
+      "path": "docs/lot-7-recette-finale.md",
+      "bytes": 14023,
+      "sha256": "14b140b6358e5cfc4c3e5b253bdb03ba7bd2052b664b81aeefbff3128081f390"
+    }
+  ]
+}
