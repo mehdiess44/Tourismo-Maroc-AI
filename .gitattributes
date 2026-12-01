@@ -1,2 +1,12 @@
 artifacts/vision.onnx filter=lfs diff=lfs merge=lfs -text
 workspace-data/lot-4/prepared-b-common/*.onnx filter=lfs diff=lfs merge=lfs -text
+
+# Preserve the working-tree bytes used for the published Windows checksums.
+artifacts/vision.json text eol=crlf
+data/catalog.json text eol=crlf
+data/network.json text eol=crlf
+data/streets.geojson text eol=crlf
+data/lot-4/*.json text eol=crlf
+data/lot-6/scenarios.json text eol=crlf
+workspace-data/lot-4/prepared-b-common/*.json text eol=crlf
+data/lot-8/*-worker.log -text whitespace=cr-at-eol

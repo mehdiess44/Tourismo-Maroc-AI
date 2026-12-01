@@ -1,5 +1,7 @@
 # Lot 7 — Intégration des interfaces
 
+**Revue du 1er décembre 2026 sur la branche de remise.** B a publié dans `5148092` le résultat de 23/24 cas sur `f8c92ff`. Sur A, la candidate affiche la limite des photos artisanales dans les deux clients. Le script de recette attend la fin du filtrage Streamlit par alias et vérifie les cinq débuts d’étape sous leur libellé actuel. Les 24 cas distincts passent après reprises sur `07519f1` et `aa46b00`, dont l’ouverture effective des sources, les parcours Zellige → Dar Jamaï, le clavier et l’écran de 390 px. Une première tentative d’ouverture de la source Bab Mansour avait rencontré la page HTTP 429 de l’hébergeur. Reprise attendue sur B au SHA partagé. [Résultats par tentative et réponses des deux clients](../data/lot-8/recette-interfaces-a.json)
+
 ## Recette de A après l’intégration de B
 
 **30 novembre 2026.** Le dernier push de B examiné est [67ceb9b](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/67ceb9b5ac72bcd0d5297ab5488dce37ba8ec0c2). Le code testé sur A est f07a28267e1a2676da326a5a7bd3aab53ecee61b. Streamlit calcule la date par défaut à Meknès et présente step.start comme le début de l’étape après l’attente. Deux régressions ont été reproduites puis corrigées. **48 tests Python et 5 tests React** passent. La compilation Vite réussit.

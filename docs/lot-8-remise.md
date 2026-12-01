@@ -1,5 +1,37 @@
 # Lot 8 · Remise locale de Tourismo AI
 
+## Revue des huit lots du 1er décembre 2026
+
+**L’export de B est restauré et utilisable sur le PC A.** B a testé `14ff60a` et déposé ses mesures dans `16d3e90`. La tête GitHub examinée est `599affb`, qui comprend aussi la recette navigateur publiée dans `5148092`. La restauration a été contrôlée avec l’API `ef900b5`, les deux clients avec `07519f1`, puis les derniers contrôles avec `aa46b00`. Entre ces deux dernières révisions, seuls les scripts de recette ont changé.
+
+| Lot | Preuve disponible | Décision ou travail restant |
+| --- | --- | --- |
+| 1 · Catalogue | Les 8 monuments et 4 familles sont accessibles par identifiant. Les 29 faits monumentaux et 16 faits artisanaux ont fait l’objet des revues documentaires. Les fiches artisanales des deux clients précisent la limite d’identification d’un objet à partir d’une photo. [Revue des monuments](lot-5-b-revue-croisee.md) · [Revue de l’artisanat](lot-5-a-revue-artisanat.md) | Rattacher la revue initiale des exemples et contre-exemples au registre d’admission avec le binôme. |
+| 2 · Audit photo | Le registre reconstitué recense 131 candidats. Les décisions couvrent les 12 classes. Le contrôle du manifeste a retrouvé les 45 JPEG, les empreintes et les groupes du gel utilisé au lot 4. [Décisions par classe](../data/lot-4/class-decisions.csv) · [Registre reconstitué](../data/lot-4/audit-candidates.json) | Retrouver le registre gelé d’origine ou faire accepter explicitement le dossier reconstitué par les deux membres. |
+| 3 · Faisabilité CPU | La chaîne réelle de reconnaissance, le rejet suivi de reprise et la lecture PostGIS ont été reproduits sur A, B et Docker. [Rapport des deux PC](lot-3-faisabilite.md) | Faisabilité locale validée. Le rapport historique rattache la remise commune au registre du lot 2 et à la relecture. L’hébergement est hors de la livraison locale. |
+| 4 · Comparaison visuelle | Lot clos dans le dépôt. Le rejeu de A retrouve les prédictions et les métriques de B pour CLIP et ResNet-50. Pour CLIP, premier candidat correct sur 9/9 connues, 2/9 acceptées au seuil gelé, 0/1 inconnue acceptée. Les quatre familles artisanales restent en recherche manuelle. [Comparaison](lot-4-comparaison.md) · [Rejeu du gel](../data/lot-8/recette-interfaces-a.json) | A et B doivent décider si cette couverture convient pour la remise visiteur. Une nouvelle calibration demande des groupes indépendants. |
+| 5 · Fiches et Qwen | Gel, JSONL officiel et 24 verdicts contrôlés par les tests intégrés. Grille A avant correction éditoriale : exactitude 12/16, couverture 15/16, justification 1/19, abstention correcte 3/8. [Grille et divergences](lot-5-a-revue-campagne.md) | B doit relire Q12 (réponse de fond) et Q13 (affirmation « principalement »), puis consigner l’accord ou le désaccord. |
+| 6 · Promenades | Même référence de calcul sur A et B. 42 acceptations et 6 refus sur 48, plus 6 témoins. Les captures B de la recette du lot 7 et les six réponses HTTP concordantes couvrent la demande de preuve visuelle du lot 6. [Comparaison A/B](../data/lot-6/comparaison-ab.json) · [Témoins B](../data/lot-7/recette-finale-b/comparaison-temoins.json) | Pour Agdal, Qara et Héri, documenter l’accès praticable ou convenir d’une restriction. Les corridors et trajets concernés sont déjà recensés. [Périmètre](../data/lot-6/perimetre-reserves-a.json) |
+| 7 · Interfaces | A a validé 24 cas navigateur distincts après reprises. Les six réponses aux trois demandes de référence concordent intégralement. B a documenté 23/24 cas sur `f8c92ff`. [Détail des essais A](../data/lot-8/recette-interfaces-a.json) · [Recette B](lot-7-recette-finale.md) | B doit reproduire sur la candidate partagée la source de Bab Mansour dans Streamlit et les parcours touchés par les corrections. |
+| 8 · Remise locale | Archive de B restaurée depuis `template0`. Les 12 documents SQL et HTTP correspondent au catalogue et les 8 points SRID 4326 correspondent au réseau. Les trois témoins HTTP reproduisent 48 min, un refus et 160 min. [Preuve SQL et HTTP](../data/lot-8/restauration-b-sur-a.json) | Obtenir le relevé d’installation indépendante de B avec les éventuels écarts au README et sa validation du SHA partagé. La recette de charge B cite un clone et un venv préparés. |
+
+### Mesures de remise sur les deux PC
+
+Même ONNX CLIP, même galerie, même photo autorisée `commons-152724069`, un worker CPU et une base PostGIS. Le P95 est la 19e valeur de la série de 20 durées triées.
+
+| Machine et SHA applicatif ou de recette | Démarrage jusqu’à la santé | Première photo | Série chaude | P95 | Maximum | Pic worker |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| PC B, Windows 11, AMD, Python 3.13.17, `14ff60a` | 2,431 s | 1,192 s | 20/20 | 0,224 s | 0,247 s | 225,8 Mio |
+| PC A, Windows 11, Intel, Python 3.13.3, `aa46b00` | 1,400 s | 0,949 s | 20/20 | 0,121 s | 0,123 s | 227,2 Mio |
+
+Chaque PC a obtenu HTTP 200, 422, puis 200. Les répertoires temporaires inspectés étaient vides, le contenu de l’export logique avant et après était identique, et la recherche des photos en brut, Base64 et hexadécimal dans le journal du worker et l’export n’a trouvé aucune occurrence. Le journal brut cité par B est absent de `16d3e90` et de `599affb`. Son relevé contient sa taille, son empreinte et le résultat du contrôle. [Brut de B](../data/lot-8/recette-b-mesures-brutes.json) · [Brut de A](../data/lot-8/recette-a-mesures-brutes.json) · [Journal de A](../data/lot-8/recette-a-worker.log)
+
+Sur A, **94 tests Python et 5 tests React** passent sur `07519f1`. TypeScript et Vite compilent. Les deux échecs d’intégrité d’archives signalés sur le SHA historique de B sont couverts par les tests verts de la révision intégrée. La recette conserve le modèle et les seuils gelés. Le rang explicite et la version ONNX figurent désormais dans les réponses de reconnaissance. Un checkout de contrôle avec `core.autocrlf=false` restitue les mêmes octets pour 11 entrées représentatives des lots 4, 5, 6 et 8.
+
+Pour la redistribution du pilote, les crédits, les licences individuelles des photos et les transformations sont décrits avec le manifeste du lot 4. La provenance de l’encodeur ONNX figure dans les actifs du lot 3 et l’attribution OpenStreetMap est affichée sur la carte. [Photos](../data/lot-4/manifest.json) · [Encodeur](lot-3-assets.md) · [Attribution cartographique](lot-7-recette-finale.md)
+
+Les sections datées du 30 novembre ci-dessous conservent la chronologie de la répétition avec l’export de A.
+
 ## Recette après les livraisons de B
 
 **30 novembre 2026 — version prête pour l’installation et la recette du PC B.** Derniers pushes de B examinés : 460ae759dfe9649a13b5627f41496254309d441c sur lot-5 et 67ceb9b5ac72bcd0d5297ab5488dce37ba8ec0c2 sur lot-7. Les publications de A intégrées sont 653f5586a71854680ccbe19930cda75fb3fd90e9 et c8bddf6b2410aa0e138f3f9493879540df4d1b91. **SHA testé du lot 8 : 642fa6f23b2005ff86f569d58242696e34c9bc69**. Le commit de ce rapport ajoute la documentation de la recette.

@@ -1,5 +1,15 @@
 # Lot 8 · Export et restauration PostGIS
 
+## Export de B restauré le 1er décembre
+
+Le fichier `tourismo-lot8-b.dump` reçu de B fait 9 693 octets. Le SHA-256 obtenu avant et après copie dans le conteneur est `52ad3009b40a6998ec2aeaa174b5649962a72b2619201e61974c99d923420abb`. Le sommaire de l’archive indique CUSTOM et pg_dump 17.5. Sur le PC A, le projet isolé `tourismo-revue-599affb` a servi la base `tourismo_restore` sur le port 15489. La vérification de vacuité a précédé la restauration transactionnelle. PostgreSQL 17.5 et PostGIS 3.5.2 ont restitué les 12 documents et huit points attendus. L’API a relu la base avant tout import de catalogue. [Identifiants, coordonnées et témoins HTTP](../data/lot-8/restauration-b-sur-a.json)
+
+Pour reproduire le contrôle de charge et de confidentialité après restauration, choisir le nom du conteneur dédié et un dossier de sortie neuf. Le script utilise le port local publié par ce conteneur et démarre son worker de mesure sur le port 18881.
+
+```powershell
+& $python -m scripts.lot8_recette_b --container tourismo-revue-599affb-db-1 --database tourismo_restore --member a --output-dir output/lot-8/rejeu-a
+```
+
 ## Remise attendue de B
 
 B transmet l’export brut, le SHA de la version testée, sa commande pg_dump, le format, le SHA-256, les versions PostgreSQL et PostGIS et les 12 identifiants attendus. Il joint les empreintes du modèle, de la galerie, du réseau et du GeoJSON des rues. La base contient les fiches et les positions PostGIS. Les fichiers de la promenade et de la vision sont récupérés séparément depuis la version livrée.

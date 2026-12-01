@@ -1,0 +1,142 @@
+{
+  "attempts": [
+    {
+      "git_sha": "ef900b5b145d1e16062d4c6073bb8a710b6fd9b8",
+      "utc": "2026-12-01T21:43:43.454849+00:00",
+      "chrome": "158.0.8127.88",
+      "cases": {
+        "react-photo-confirmation": "passed",
+        "react-correction": "passed",
+        "react-zellige-dar-jamai": "passed",
+        "react-promenades": "passed",
+        "react-modele-indisponible": "passed",
+        "react-panne-reprise": "passed",
+        "react-lieux-manquants": "passed",
+        "react-clavier": "passed",
+        "react-ecran-etroit": "passed",
+        "streamlit-photo-confirmation": "passed",
+        "streamlit-zellige-dar-jamai": "passed",
+        "streamlit-promenades": "failed",
+        "streamlit-modele-indisponible": "passed",
+        "streamlit-panne-reprise": "passed",
+        "streamlit-lieux-manquants": "passed",
+        "react-mobile-promenades": "passed",
+        "react-fond-carte-reprise": "passed",
+        "streamlit-correction": "passed",
+        "react-catalogue-vide-reprise": "passed",
+        "streamlit-catalogue-vide-reprise": "passed",
+        "react-ouverture-source": "passed",
+        "react-ouverture-source-bab": "passed",
+        "streamlit-ouverture-source": "passed",
+        "streamlit-ouverture-source-bab": "failed"
+      },
+      "local_evidence_directory": "tmp/lot8-browser-ef900b5",
+      "raw_sha256": {
+        "browser.json": "049be305028d978981f2b43cf7c5628e7b4d9989eb6c162e8e1f1c93bd7d08a8",
+        "api-events.json": "96609b612527843697cf03738101c3a6f3ecefde7e4459d2dc5f71113f809d02",
+        "trace.zip": "443d4946c8202c12ea84c3eb45029d50f10a681317a7be7e7294fc2c8004d6cc"
+      }
+    },
+    {
+      "git_sha": "07519f18c01c50b90a3fd1d334391cacd45b16c6",
+      "utc": "2026-12-01T21:46:53.615591+00:00",
+      "chrome": "158.0.8127.88",
+      "cases": {
+        "react-photo-confirmation": "passed",
+        "react-correction": "passed",
+        "react-zellige-dar-jamai": "passed",
+        "react-promenades": "passed",
+        "react-modele-indisponible": "passed",
+        "react-panne-reprise": "passed",
+        "react-lieux-manquants": "passed",
+        "react-clavier": "passed",
+        "react-ecran-etroit": "passed",
+        "streamlit-photo-confirmation": "passed",
+        "streamlit-zellige-dar-jamai": "failed",
+        "streamlit-promenades": "passed",
+        "streamlit-modele-indisponible": "passed",
+        "streamlit-panne-reprise": "passed",
+        "streamlit-lieux-manquants": "passed",
+        "react-mobile-promenades": "passed",
+        "react-fond-carte-reprise": "passed",
+        "streamlit-correction": "passed",
+        "react-catalogue-vide-reprise": "passed",
+        "streamlit-catalogue-vide-reprise": "passed",
+        "react-ouverture-source": "passed",
+        "streamlit-ouverture-source": "passed",
+        "streamlit-ouverture-source-bab": "passed"
+      },
+      "local_evidence_directory": "tmp/lot8-browser-07519f1",
+      "raw_sha256": {
+        "browser.json": "3db245978e8055f4b2c42494c077f810783f180592a2a71255e36cf572d25c4f",
+        "api-events.json": "96609b612527843697cf03738101c3a6f3ecefde7e4459d2dc5f71113f809d02",
+        "trace.zip": "40932f9da5c36e3f54b437a800b3d450f1229517d47d3a6dcf3645d500d31f13"
+      }
+    },
+    {
+      "git_sha": "aa46b005fb9ec0495c9914f1e2aa71f489821b6d",
+      "utc": "2026-12-01T23:05:49.972243+00:00",
+      "chrome": "158.0.8127.88",
+      "cases": {
+        "streamlit-zellige-dar-jamai": "passed",
+        "react-ouverture-source-bab": "passed"
+      },
+      "local_evidence_directory": "tmp/lot8-browser-aa46b00",
+      "raw_sha256": {
+        "browser.json": "1fd427be1ad8f9cdf1a2def792d0a4cc6d53fb6f67f4a3fab743d00798329736",
+        "api-events.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+        "trace.zip": "f6376016ffb0f53da1121bd0194cb9a5902f2c6edf74307b8ff62b3ed8930ae1"
+      }
+    }
+  ],
+  "witnesses": [
+    {
+      "client": "React",
+      "case": "direct",
+      "same_request_and_response": true,
+      "status": "ok",
+      "minutes": 48
+    },
+    {
+      "client": "React",
+      "case": "impossible",
+      "same_request_and_response": true,
+      "status": "infeasible",
+      "minutes": null
+    },
+    {
+      "client": "React",
+      "case": "ouverture_inconnue",
+      "same_request_and_response": true,
+      "status": "ok",
+      "minutes": 160
+    },
+    {
+      "client": "Streamlit",
+      "case": "direct",
+      "same_request_and_response": true,
+      "status": "ok",
+      "minutes": 48
+    },
+    {
+      "client": "Streamlit",
+      "case": "impossible",
+      "same_request_and_response": true,
+      "status": "infeasible",
+      "minutes": null
+    },
+    {
+      "client": "Streamlit",
+      "case": "ouverture_inconnue",
+      "same_request_and_response": true,
+      "status": "ok",
+      "minutes": 160
+    }
+  ],
+  "distinct_final_cases_passed": 24,
+  "vision_comparison": {
+    "local_sha256": "f436c59c9e7ad5f539512b32a01c774385635fb3e4ee6f6f9455016b91509a9d",
+    "published_sha256": "f436c59c9e7ad5f539512b32a01c774385635fb3e4ee6f6f9455016b91509a9d",
+    "same_predictions_and_metrics": true
+  }
+}

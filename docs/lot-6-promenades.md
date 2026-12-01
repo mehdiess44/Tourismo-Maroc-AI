@@ -1,5 +1,7 @@
 # Lot 6 — Promenades à pied à Meknès
 
+**Revue du 1er décembre 2026 sur la branche de remise.** Les preuves visuelles attendues dans le rapport du 30 novembre ont été retrouvées dans la [recette navigateur de B](lot-7-recette-finale.md), exécutée sur `f8c92ff` et publiée dans `5148092`. Les trois témoins des deux clients ont les mêmes réponses que les références du lot 6. Les captures React de la cinquième tentative montrent le trajet direct, le refus et la promenade de 160 minutes. Le réseau, le solveur et les scénarios sont inchangés. La prochaine décision du binôme porte sur les accès physiques détaillés ci-dessous. [Comparaison des six appels](../data/lot-7/recette-finale-b/comparaison-temoins.json)
+
 **Reproduction informatique validée sur A et B. Clôture du pilote en attente de la recette visuelle de B et d’une décision commune sur les limites d’accès.**
 
 La référence commune testée est [e98e5931338f87396e819204e9acdb3e4d9c113b](https://github.com/mehdiess44/Tourismo-Maroc-AI/commit/e98e5931338f87396e819204e9acdb3e4d9c113b). Le 30 novembre 2026, A a rejoué la campagne au même SHA que B. Son relevé d’origine, au SHA 89a5d88a9aa74881e218fa9d79b876e4f6a2c193, est conservé. Le rapport de B et son fichier brut ont été livrés dans ba1107c. [Premier relevé A](../data/lot-6/resultats-a.json) · [Rejeu A](../data/lot-6/resultats-a-rejeu.json) · [Rejeu B](../data/lot-6/resultats-b.json) · [Rapport B](lot-6-b-rapport-final.md)

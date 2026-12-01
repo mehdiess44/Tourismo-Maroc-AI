@@ -1,0 +1,95 @@
+{
+  "date_utc": "2026-12-01T21:43:08.872796+00:00",
+  "revision_api": "ef900b5b145d1e16062d4c6073bb8a710b6fd9b8",
+  "revision_source_declaree": "14ff60ae4225eb7a17f9c840469351df1aab1ad3",
+  "archive": "tourismo-lot8-b.dump",
+  "octets": 9693,
+  "sha256": "52ad3009b40a6998ec2aeaa174b5649962a72b2619201e61974c99d923420abb",
+  "format": "CUSTOM",
+  "pg_dump": "17.5",
+  "destination": "tourismo_restore",
+  "template": "template0",
+  "destination_vierge_verifiee": true,
+  "pg_restore": "--exit-on-error --single-transaction --no-owner --no-privileges",
+  "postgresql": "17.5 (Debian 17.5-1.pgdg110+1)",
+  "postgis": "3.5.2",
+  "health": {
+    "status": "ok",
+    "vision_configured": true,
+    "network_ready": true
+  },
+  "catalogue_sql_et_http_identique": true,
+  "fiches_http": [
+    "bab-mansour",
+    "bou-inania",
+    "moulay-ismail",
+    "heri-es-souani",
+    "dar-jamai",
+    "bab-el-khemis",
+    "agdal",
+    "qara",
+    "poterie",
+    "tapis",
+    "babouches",
+    "zellige"
+  ],
+  "coordonnees_sql_reseau_et_api": {
+    "bab-mansour": {
+      "latitude": 33.8928645,
+      "longitude": -5.564607,
+      "srid": 4326
+    },
+    "bou-inania": {
+      "latitude": 33.8950318,
+      "longitude": -5.5653307,
+      "srid": 4326
+    },
+    "moulay-ismail": {
+      "latitude": 33.891171,
+      "longitude": -5.562879,
+      "srid": 4326
+    },
+    "heri-es-souani": {
+      "latitude": 33.8807973,
+      "longitude": -5.5572796,
+      "srid": 4326
+    },
+    "dar-jamai": {
+      "latitude": 33.8936211,
+      "longitude": -5.5666012,
+      "srid": 4326
+    },
+    "bab-el-khemis": {
+      "latitude": 33.8912766,
+      "longitude": -5.5723665,
+      "srid": 4326
+    },
+    "agdal": {
+      "latitude": 33.8817728,
+      "longitude": -5.559317,
+      "srid": 4326
+    },
+    "qara": {
+      "latitude": 33.891017,
+      "longitude": -5.5654262,
+      "srid": 4326
+    }
+  },
+  "temoins_http_identiques": [
+    {
+      "id": "direct",
+      "status": "ok",
+      "minutes": 48
+    },
+    {
+      "id": "impossible",
+      "status": "infeasible",
+      "minutes": null
+    },
+    {
+      "id": "ouverture_inconnue",
+      "status": "ok",
+      "minutes": 160
+    }
+  ]
+}
