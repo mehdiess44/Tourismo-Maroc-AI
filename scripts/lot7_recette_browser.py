@@ -268,6 +268,7 @@ def run(output, only=None):
             query = page.get_by_role("textbox", name="Rechercher par nom ou alias", exact=True)
             query.fill("zellij")
             query.press("Enter")
+            expect(page.get_by_role("button", name="Bab Mansour", exact=True)).to_have_count(0)
             page.get_by_role("button", name="Zellige", exact=True).click()
             expect(page.get_by_role("heading", name="Zellige", exact=True)).to_be_visible()
             expect(page.get_by_text("Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.", exact=True)).to_be_visible()
@@ -456,6 +457,7 @@ def run(output, only=None):
         (output / "api-events.json").write_text(json.dumps(events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         browser.close()
         print(f"Browser recipe: {result['passed']} passed, {result['failed']} failed", flush=True)
+        return result
 
 
 if __name__ == "__main__":
@@ -463,4 +465,5 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=Path("data/lot-7/recette-finale-b/browser-01"))
     parser.add_argument("--only", help="Comma-separated case IDs for targeted rechecks")
     args = parser.parse_args()
-    run(ROOT / args.output, set(args.only.split(",")) if args.only else None)
+    result = run(ROOT / args.output, set(args.only.split(",")) if args.only else None)
+    raise SystemExit(1 if result["failed"] or not result["passed"] else 0)

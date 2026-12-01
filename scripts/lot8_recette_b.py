@@ -1,5 +1,6 @@
 """Recette locale B : HTTP réel, CPU et absence de conservation des photos."""
 
+import argparse
 import base64
 import hashlib
 import json
@@ -46,16 +47,17 @@ def photo(identifier, partition, manifest):
     return data, row
 
 
-def database_url():
-    env = subprocess.check_output(
-        ["docker", "inspect", "--format", "{{range .Config.Env}}{{println .}}{{end}}", "tourismo-lot8-b-db-1"],
-        text=True,
-    )
-    password, = [line.split("=", 1)[1] for line in env.splitlines() if line.startswith("POSTGRES_PASSWORD=")]
-    return "postgresql://tourismo:" + urllib.parse.quote(password, safe="") + "@127.0.0.1:15482/tourismo"
+def database_url(container, database):
+    binding = subprocess.check_output(["docker", "port", container, "5432/tcp"], text=True).strip()
+    host, port = binding.rsplit(":", 1)
+    if host != "127.0.0.1" or not port.isdecimal():
+        raise ValueError("La recette attend un unique port PostgreSQL sur 127.0.0.1.")
+    password = subprocess.check_output(["docker", "exec", container, "printenv", "POSTGRES_PASSWORD"], text=True).rstrip("\r\n")
+    destination = f"{binding}/{urllib.parse.quote(database, safe='')}"
+    return "postgresql://tourismo:" + urllib.parse.quote(password, safe="") + "@" + destination, destination
 
 
-def db_snapshot(url):
+def db_snapshot(url, container, database):
     with psycopg.connect(url) as connection:
         tables = connection.execute(
             "SELECT table_schema, table_name FROM information_schema.tables "
@@ -64,7 +66,8 @@ def db_snapshot(url):
         ).fetchall()
         entities = connection.execute("SELECT count(*) FROM entities").fetchone()[0]
         size = connection.execute("SELECT pg_database_size(current_database())").fetchone()[0]
-    dump = subprocess.run(["docker", "exec", "tourismo-lot8-b-db-1", "pg_dump", "-U", "tourismo", "-d", "tourismo", "--data-only", "--inserts"], capture_output=True, check=True).stdout
+    dump = subprocess.check_output(["docker", "exec", container, "pg_dump", "-U", "tourismo",
+                                    "-d", database, "--data-only", "--inserts"])
     return {"tables": tables, "entities": entities, "size_bytes": size, "data_dump_sha256": sha(dump)}, dump
 
 
@@ -73,8 +76,14 @@ def listing(path):
 
 
 def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    output = OUT / "recette-b-mesures-brutes.json"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--container", default="tourismo-lot8-b-db-1")
+    parser.add_argument("--database", default="tourismo")
+    parser.add_argument("--output-dir", type=Path, default=OUT)
+    parser.add_argument("--member", choices=["a", "b"], default="b")
+    args = parser.parse_args()
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    output = args.output_dir / f"recette-{args.member}-mesures-brutes.json"
     if output.exists():
         raise FileExistsError(output)
     manifest = json.loads((ROOT / "data/lot-4/manifest.json").read_text(encoding="utf-8"))
@@ -92,8 +101,8 @@ def main():
     with socket.socket() as probe:
         assert probe.connect_ex(("127.0.0.1", PORT)) != 0, "port occupied"
 
-    url = database_url()
-    before_db, before_dump = db_snapshot(url)
+    url, destination = database_url(args.container, args.database)
+    before_db, before_dump = db_snapshot(url, args.container, args.database)
     report = {
         "started_utc": datetime.now(timezone.utc).isoformat(),
         "git_sha": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
@@ -108,7 +117,7 @@ def main():
         "unknown_id": UNKNOWN_ID, "unknown_sha256": unknown["sha256"],
         "abstained_known_id": ABSTAINED_KNOWN_ID,
         "abstained_known_sha256": abstained_known["sha256"],
-        "port": PORT, "worker_count": 1, "database": "127.0.0.1:15482/tourismo",
+        "port": PORT, "worker_count": 1, "database": destination,
         "database_before": before_db,
     }
     with tempfile.TemporaryDirectory(prefix="tourismo-lot8-b-") as temp:
@@ -116,7 +125,7 @@ def main():
         env = os.environ.copy()
         env.update(TMP=str(tmp), TEMP=str(tmp), TMPDIR=str(tmp), TOURISMO_DATABASE_URL=url)
         report["temp_before"] = listing(tmp)
-        log_path = OUT / "recette-b-worker.log"
+        log_path = args.output_dir / f"recette-{args.member}-worker.log"
         worker = (
             "import os; from tourismo.api import app; from tourismo.vision import load_model; import uvicorn; "
             "app.add_api_route('/lot8-worker',lambda:{'pid':os.getpid(),'providers':load_model()[1].get_providers()}); "
@@ -167,15 +176,19 @@ def main():
                 report["worker_rss_mib"] = round(psutil.Process(worker_info["pid"]).memory_info().rss / 1048576, 1)
             finally:
                 if process.poll() is None:
+                    children = psutil.Process(process.pid).children(recursive=True)
+                    for child in reversed(children):
+                        child.terminate()
                     process.terminate()
                     try:
                         process.wait(timeout=10)
                     except subprocess.TimeoutExpired:
                         process.kill()
                         process.wait()
+                    psutil.wait_procs(children, timeout=5)
         report["temp_after_worker"] = listing(tmp)
         log_bytes = log_path.read_bytes()
-        after_db, after_dump = db_snapshot(url)
+        after_db, after_dump = db_snapshot(url, args.container, args.database)
         report["database_after"] = after_db
         markers = {"known_raw": image, "known_base64": base64.b64encode(image),
                    "known_hex": image.hex().encode(), "unknown_raw": unknown_image,
@@ -191,8 +204,16 @@ def main():
                 ("temp_after_first_valid", "temp_after_invalid", "temp_after_second_valid", "temp_after_warm", "temp_after_worker")),
         }
     report["completed_utc"] = datetime.now(timezone.utc).isoformat()
-    output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    with output.open("x", encoding="utf-8") as stream:
+        stream.write(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     print(output)
+    warm, privacy = report["warm"], report["privacy_scan"]
+    if not (warm["biz_successes"] == 20 and warm["max_seconds"] < 30
+            and warm["fastapi_peak_working_set_mib"] is not None and warm["fastapi_peak_working_set_mib"] <= 400
+            and [report[key]["status_code"] for key in ("first_recognition", "invalid_recognition", "second_valid_recognition")] == [200, 422, 200]
+            and privacy["database_dump_unchanged"] and privacy["temp_empty_after_each"]
+            and not privacy["photo_markers_in_worker_log"] and not privacy["photo_markers_in_database_dump_after"]):
+        raise SystemExit("Un critère de recette a échoué. Voir le relevé brut.")
 
 
 if __name__ == "__main__":
