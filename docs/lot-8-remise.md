@@ -2,6 +2,8 @@
 
 ## Revue des huit lots du 1er décembre 2026
 
+**Candidate applicative finale testée sur A : `7de2717`.** Les 94 tests Python, les 6 tests React et la compilation TypeScript/Vite réussissent. Les 24 cas navigateur ont passé sur ce même SHA en deux exécutions : 23 à la première, puis la source de Bab Mansour dans Streamlit après la levée de la limitation HTTP 429. La reprise du catalogue React se fait désormais depuis le bouton affiché à l’utilisateur. Le protocole de mesure CPU et le backend sont identiques à `aa46b00`. [Preuves par cas](../data/lot-8/recette-interfaces-a.json)
+
 **L’export de B est restauré et utilisable sur le PC A.** B a testé `14ff60a` et déposé ses mesures dans `16d3e90`. La tête GitHub examinée est `599affb`, qui comprend aussi la recette navigateur publiée dans `5148092`. La restauration a été contrôlée avec l’API `ef900b5`, les deux clients avec `07519f1`, puis les derniers contrôles avec `aa46b00`. Entre ces deux dernières révisions, seuls les scripts de recette ont changé.
 
 | Lot | Preuve disponible | Décision ou travail restant |
@@ -29,6 +31,20 @@ Chaque PC a obtenu HTTP 200, 422, puis 200. Les répertoires temporaires inspect
 Sur A, **94 tests Python et 5 tests React** passent sur `07519f1`. TypeScript et Vite compilent. Les deux échecs d’intégrité d’archives signalés sur le SHA historique de B sont couverts par les tests verts de la révision intégrée. La recette conserve le modèle et les seuils gelés. Le rang explicite et la version ONNX figurent désormais dans les réponses de reconnaissance. Un checkout de contrôle avec `core.autocrlf=false` restitue les mêmes octets pour 11 entrées représentatives des lots 4, 5, 6 et 8.
 
 Pour la redistribution du pilote, les crédits, les licences individuelles des photos et les transformations sont décrits avec le manifeste du lot 4. La provenance de l’encodeur ONNX figure dans les actifs du lot 3 et l’attribution OpenStreetMap est affichée sur la carte. [Photos](../data/lot-4/manifest.json) · [Encodeur](lot-3-assets.md) · [Attribution cartographique](lot-7-recette-finale.md)
+
+### Correspondance avec le cahier des charges
+
+| Exigences | Contrôle et portée |
+| --- | --- |
+| F01–F05, F15, F16 | Les deux clients utilisent la même API pour la reconnaissance, la correction et la recherche. Zellige ouvre Dar Jamaï et transmet ce départ à la promenade. Les candidats sont ordonnés, filtrés par type et portent le rang, le score et le SHA-256 du modèle chargé. La vision du pilote couvre deux monuments. [Contrat HTTP](lot-8-api.md) · [Parcours navigateur](../data/lot-8/recette-interfaces-a.json) |
+| F06–F08, IA05 | Les dossiers documentent les passages, les formulations retenues et les affirmations écartées. Les réponses Qwen avant correction sont archivées séparément des fiches publiées. La notation A est reproductible et deux arbitrages restent à relire par B. [Dossiers monumentaux](../data/lot-5/dossiers-monuments-a.json) · [Revue du corpus et des sorties](lot-5-a-revue-campagne.md) |
+| F09–F14, D05, IA06 | Les cas contrôlés couvrent contraintes, horaires connus ou inconnus, étapes obligatoires, refus et validateur indépendant. Les témoins des interfaces établissent la concordance du tracé, de l’ordre et des durées. La praticabilité des trois accès reste une décision distincte. [Validation](lot-6-b-validation.md) · [Comparaison](../data/lot-6/comparaison-ab.json) |
+| D01–D04, IA01–IA03, IA08 | Les 45 photos admises ont un crédit, une licence, une source et un groupe. Les partitions ont été vérifiées et les deux modèles rejoués sur le test gelé. Le registre initial du lot 2 reste manquant. Les résultats artisanaux sont déclarés non mesurés faute de classe admise. [Décisions](../data/lot-4/class-decisions.csv) · [Test final](../data/lot-8/vision-b-all-models.json) |
+| IA04 | L’export ResNet-50 dispose d’une comparaison PyTorch/ONNX sur validation. Pour CLIP, A a comparé le modèle quantifié et le FP32 de la même révision amont. Les neuf premiers candidats concordent. L’unique inconnue est acceptée en FP32 et refusée par le modèle livré au seuil gelé. [Écarts, latence et mémoire](lot-4-comparaison.md#effet-de-la-quantification-clip-sur-la-validation) |
+| D06, Q05–Q08 | Les tests d’API couvrent les demandes invalides, les erreurs de décodage et la taille des photos. Les clients gèrent l’indisponibilité, la reprise, l’absence de résultat, le clavier et l’écran étroit. Le visiteur utilise les routes publiques de consultation et les calculs. La synchronisation du catalogue utilise un script de maintenance avec ses paramètres fournis par l’environnement. [Contrat de l’API](lot-8-api.md) · [Tests API](../tests/test_app.py) |
+| Q01–Q04 | Les durées individuelles, le processus mesuré et les contrôles de confidentialité des deux PC sont consignés ci-dessus. Les résultats concernent la chaîne locale à un worker. |
+| Q09–Q10 | L’archive de B a été restaurée. Les tailles et SHA-256 des six fichiers de remise ont aussi été revérifiés sur A : catalogue, réseau, rues, scénarios, galerie et ONNX. Le relevé de l’installation indépendante de B reste attendu. [Empreintes de référence](../data/lot-8/verification-api-a.json) · [Restauration](lot-8-restauration.md) |
+| IA07 | Aucune session d’évaluation de satisfaction avec des testeurs distants n’est documentée. Satisfaction non mesurée. |
 
 Les sections datées du 30 novembre ci-dessous conservent la chronologie de la répétition avec l’export de A.
 

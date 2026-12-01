@@ -1,0 +1,427 @@
+{
+  "git_sha": "5d969ef63591f7759efbffd0a4266e2085a092c0",
+  "upstream_revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+  "manifest_sha256": "470e3c824518a65c380a46f8dba4d75ae39058af8ecdeba62ebf498c89a7fa87",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "onnxruntime": "1.32.0",
+  "provider": "CPUExecutionProvider",
+  "threads_intra_inter": [
+    2,
+    1
+  ],
+  "float32": {
+    "sha256": "fd6e1402a588279d1723c7534d4bcba5bc0b14b47dfab0e46f8c47b8270d7d40",
+    "bytes": 351685709,
+    "threshold": 0.8774516582489014,
+    "gallery_ids": [
+      "bab-mansour-2007",
+      "bab-mansour-2018",
+      "commons-111476823",
+      "commons-125508532",
+      "commons-23556019",
+      "commons-23556020",
+      "commons-2995084",
+      "commons-40362329",
+      "commons-49015167",
+      "commons-5392379",
+      "commons-57733050",
+      "commons-57733060",
+      "commons-58485545",
+      "commons-65783966",
+      "commons-69639296",
+      "commons-72839407",
+      "commons-72839416",
+      "commons-72839420",
+      "commons-72839424",
+      "commons-72839426",
+      "commons-72839427",
+      "commons-82105317",
+      "commons-82323643",
+      "commons-92861291",
+      "commons-9530560",
+      "commons-95576006"
+    ],
+    "metrics": {
+      "count": 9,
+      "groups": 4,
+      "known_total": 8,
+      "top1_correct": 8,
+      "macro_f1": 0.582010582010582,
+      "unknown_total": 1,
+      "unknown_accepted": 1,
+      "labels": [
+        "bab-mansour",
+        "heri-es-souani",
+        null
+      ],
+      "confusion": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "predictions": [
+        {
+          "id": "commons-152724069",
+          "group": "commons-author-imtkkan",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.9366627931594849,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-22910495",
+          "group": "commons-author-chrismartinfromdecaturgeorgiausa",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.9068558216094971,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-72641430",
+          "group": "commons-author-bilalsucced",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.9109957814216614,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92840527",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.9285653829574585,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92840564",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": null,
+          "candidate": "bab-mansour",
+          "score": 0.8863081336021423,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92861708",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.9648861289024353,
+          "threshold": 0.8774516582489014,
+          "prediction": "heri-es-souani",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92861709",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.844092845916748,
+          "threshold": 0.8774516582489014,
+          "prediction": null,
+          "status": "uncertain"
+        },
+        {
+          "id": "commons-92861710",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.9312515258789062,
+          "threshold": 0.8774516582489014,
+          "prediction": "heri-es-souani",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92861711",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.9467220306396484,
+          "threshold": 0.8774516582489014,
+          "prediction": "heri-es-souani",
+          "status": "candidate"
+        }
+      ]
+    },
+    "load_seconds": 0.5638583999825642,
+    "warm_seconds": [
+      0.080891,
+      0.07677,
+      0.081,
+      0.089118,
+      0.078919,
+      0.075232,
+      0.073993,
+      0.075146,
+      0.075227
+    ],
+    "warm_median_seconds": 0.07677,
+    "peak_mib": 442.0703125
+  },
+  "quantized": {
+    "sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+    "bytes": 89117001,
+    "threshold": 0.8774516582489014,
+    "gallery_ids": [
+      "bab-mansour-2007",
+      "bab-mansour-2018",
+      "commons-111476823",
+      "commons-125508532",
+      "commons-23556019",
+      "commons-23556020",
+      "commons-2995084",
+      "commons-40362329",
+      "commons-49015167",
+      "commons-5392379",
+      "commons-57733050",
+      "commons-57733060",
+      "commons-58485545",
+      "commons-65783966",
+      "commons-69639296",
+      "commons-72839407",
+      "commons-72839416",
+      "commons-72839420",
+      "commons-72839424",
+      "commons-72839426",
+      "commons-72839427",
+      "commons-82105317",
+      "commons-82323643",
+      "commons-92861291",
+      "commons-9530560",
+      "commons-95576006"
+    ],
+    "metrics": {
+      "count": 9,
+      "groups": 4,
+      "known_total": 8,
+      "top1_correct": 8,
+      "macro_f1": 0.8412698412698413,
+      "unknown_total": 1,
+      "unknown_accepted": 0,
+      "labels": [
+        "bab-mansour",
+        "heri-es-souani",
+        null
+      ],
+      "confusion": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "predictions": [
+        {
+          "id": "commons-152724069",
+          "group": "commons-author-imtkkan",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.9155676364898682,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-22910495",
+          "group": "commons-author-chrismartinfromdecaturgeorgiausa",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.8796781301498413,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-72641430",
+          "group": "commons-author-bilalsucced",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.8774516582489014,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92840527",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "bab-mansour",
+          "candidate": "bab-mansour",
+          "score": 0.9262385368347168,
+          "threshold": 0.8774516582489014,
+          "prediction": "bab-mansour",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92840564",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": null,
+          "candidate": "bab-mansour",
+          "score": 0.873970627784729,
+          "threshold": 0.8774516582489014,
+          "prediction": null,
+          "status": "uncertain"
+        },
+        {
+          "id": "commons-92861708",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.9452266693115234,
+          "threshold": 0.8774516582489014,
+          "prediction": "heri-es-souani",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92861709",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.8107377290725708,
+          "threshold": 0.8774516582489014,
+          "prediction": null,
+          "status": "uncertain"
+        },
+        {
+          "id": "commons-92861710",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.8968198895454407,
+          "threshold": 0.8774516582489014,
+          "prediction": "heri-es-souani",
+          "status": "candidate"
+        },
+        {
+          "id": "commons-92861711",
+          "group": "prazeres-2015",
+          "kind": "monument",
+          "expected": "heri-es-souani",
+          "candidate": "heri-es-souani",
+          "score": 0.924626350402832,
+          "threshold": 0.8774516582489014,
+          "prediction": "heri-es-souani",
+          "status": "candidate"
+        }
+      ]
+    },
+    "load_seconds": 0.23197990003973246,
+    "warm_seconds": [
+      0.062848,
+      0.056435,
+      0.056202,
+      0.058167,
+      0.059013,
+      0.056903,
+      0.056825,
+      0.05625,
+      0.057183
+    ],
+    "warm_median_seconds": 0.056903,
+    "peak_mib": 184.7578125
+  },
+  "differences": [
+    {
+      "id": "commons-152724069",
+      "score_delta_quantized_minus_float": -0.0210951566696167,
+      "candidate_changed": false,
+      "decision_changed": false
+    },
+    {
+      "id": "commons-22910495",
+      "score_delta_quantized_minus_float": -0.02717769145965576,
+      "candidate_changed": false,
+      "decision_changed": false
+    },
+    {
+      "id": "commons-72641430",
+      "score_delta_quantized_minus_float": -0.03354412317276001,
+      "candidate_changed": false,
+      "decision_changed": false
+    },
+    {
+      "id": "commons-92840527",
+      "score_delta_quantized_minus_float": -0.0023268461227416992,
+      "candidate_changed": false,
+      "decision_changed": false
+    },
+    {
+      "id": "commons-92840564",
+      "score_delta_quantized_minus_float": -0.01233750581741333,
+      "candidate_changed": false,
+      "decision_changed": true
+    },
+    {
+      "id": "commons-92861708",
+      "score_delta_quantized_minus_float": -0.019659459590911865,
+      "candidate_changed": false,
+      "decision_changed": false
+    },
+    {
+      "id": "commons-92861709",
+      "score_delta_quantized_minus_float": -0.033355116844177246,
+      "candidate_changed": false,
+      "decision_changed": false
+    },
+    {
+      "id": "commons-92861710",
+      "score_delta_quantized_minus_float": -0.034431636333465576,
+      "candidate_changed": false,
+      "decision_changed": false
+    },
+    {
+      "id": "commons-92861711",
+      "score_delta_quantized_minus_float": -0.022095680236816406,
+      "candidate_changed": false,
+      "decision_changed": false
+    }
+  ]
+}

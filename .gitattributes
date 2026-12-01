@@ -8,5 +8,6 @@ data/network.json text eol=crlf
 data/streets.geojson text eol=crlf
 data/lot-4/*.json text eol=crlf
 data/lot-6/scenarios.json text eol=crlf
+data/lot-8/vision-b-all-models.json text eol=crlf
 workspace-data/lot-4/prepared-b-common/*.json text eol=crlf
 data/lot-8/*-worker.log -text whitespace=cr-at-eol

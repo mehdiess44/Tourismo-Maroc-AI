@@ -87,6 +87,57 @@
         "api-events.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
         "trace.zip": "f6376016ffb0f53da1121bd0194cb9a5902f2c6edf74307b8ff62b3ed8930ae1"
       }
+    },
+    {
+      "git_sha": "7de2717740f0a0e29eaf6186e5b1cb854b8a1bf3",
+      "utc": "2026-12-01T23:11:15.962211+00:00",
+      "chrome": "158.0.8127.88",
+      "cases": {
+        "react-photo-confirmation": "passed",
+        "react-correction": "passed",
+        "react-zellige-dar-jamai": "passed",
+        "react-promenades": "passed",
+        "react-modele-indisponible": "passed",
+        "react-panne-reprise": "passed",
+        "react-lieux-manquants": "passed",
+        "react-clavier": "passed",
+        "react-ecran-etroit": "passed",
+        "streamlit-photo-confirmation": "passed",
+        "streamlit-zellige-dar-jamai": "passed",
+        "streamlit-promenades": "passed",
+        "streamlit-modele-indisponible": "passed",
+        "streamlit-panne-reprise": "passed",
+        "streamlit-lieux-manquants": "passed",
+        "react-mobile-promenades": "passed",
+        "react-fond-carte-reprise": "passed",
+        "streamlit-correction": "passed",
+        "react-catalogue-vide-reprise": "passed",
+        "streamlit-catalogue-vide-reprise": "passed",
+        "react-ouverture-source": "passed",
+        "react-ouverture-source-bab": "passed",
+        "streamlit-ouverture-source": "passed",
+        "streamlit-ouverture-source-bab": "failed"
+      },
+      "local_evidence_directory": "tmp/lot8-browser-7de2717",
+      "raw_sha256": {
+        "browser.json": "1b94efe6b7e66d7683cc5b7301b5eeb011700ae9d9e3b4ec8418e7d38c845014",
+        "api-events.json": "96609b612527843697cf03738101c3a6f3ecefde7e4459d2dc5f71113f809d02",
+        "trace.zip": "95400e146d5c15feb6e24bcabb5421a6709aef958244a7e33dbc8caff9657b0e"
+      }
+    },
+    {
+      "git_sha": "7de2717740f0a0e29eaf6186e5b1cb854b8a1bf3",
+      "utc": "2026-12-01T23:15:51.789465+00:00",
+      "chrome": "158.0.8127.88",
+      "cases": {
+        "streamlit-ouverture-source-bab": "passed"
+      },
+      "local_evidence_directory": "tmp/lot8-browser-7de2717-reprise",
+      "raw_sha256": {
+        "browser.json": "3087e6d2a58032f89395017b2ca7700e02e25dcc2cafc9eee94b54b15aa89626",
+        "api-events.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+        "trace.zip": "5a89d9cafd39583a325efba6bde8553da7a46179741cfe188d067729a92a4470"
+      }
     }
   ],
   "witnesses": [
@@ -138,5 +189,7 @@
     "local_sha256": "f436c59c9e7ad5f539512b32a01c774385635fb3e4ee6f6f9455016b91509a9d",
     "published_sha256": "f436c59c9e7ad5f539512b32a01c774385635fb3e4ee6f6f9455016b91509a9d",
     "same_predictions_and_metrics": true
-  }
+  },
+  "final_application_sha": "7de2717740f0a0e29eaf6186e5b1cb854b8a1bf3",
+  "witnesses_git_sha": "7de2717740f0a0e29eaf6186e5b1cb854b8a1bf3"
 }
