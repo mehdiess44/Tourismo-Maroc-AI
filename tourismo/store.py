@@ -3,6 +3,8 @@ import os
 from pathlib import Path
 import unicodedata
 
+from psycopg import OperationalError
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 ARTIFACTS = ROOT / "artifacts"
@@ -15,10 +17,18 @@ def read_json(path, default=None):
 
 
 def catalog():
-    if dsn := os.getenv("TOURISMO_DATABASE_URL"):
+    dsn = os.getenv("TOURISMO_DATABASE_URL")
+    if secret := os.getenv("TOURISMO_DATABASE_URL_FILE"):
+        try:
+            dsn = Path(secret).read_text(encoding="utf-8").strip()
+        except (OSError, UnicodeError):
+            raise OperationalError("Database configuration unavailable") from None
+    if os.getenv("TOURISMO_REQUIRE_DATABASE") == "1" and not dsn:
+        raise OperationalError("Database configuration required")
+    if dsn:
         import psycopg
 
-        with psycopg.connect(dsn) as connection:
+        with psycopg.connect(dsn, connect_timeout=3, options="-c statement_timeout=5000") as connection:
             rows = connection.execute("SELECT document FROM entities ORDER BY position")
             return [document for (document,) in rows]
     return read_json(DATA / "catalog.json")

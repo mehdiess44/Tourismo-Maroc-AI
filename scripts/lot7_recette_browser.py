@@ -61,12 +61,19 @@ def run(output, only=None):
             page = context.new_page()
             page.set_default_timeout(15000)
             record = {"id": name, "started_at_utc": datetime.now(timezone.utc).isoformat()}
+            documents = []
+            def document_response(response):
+                if response.request.resource_type == "document" and not response.url.startswith((API, ST)):
+                    documents.append({"url": response.url, "status": response.status})
+            context.on("response", document_response)
             try:
                 action(page, record)
                 record["status"] = "passed"
             except Exception as exc:
                 record.update(status="failed", error=str(exc), traceback=traceback.format_exc())
             finally:
+                context.remove_listener("response", document_response)
+                record["external_documents"] = documents
                 try:
                     page.screenshot(path=str(output / (name + ".png")), full_page=True)
                     record["text"] = page.locator("body").inner_text(timeout=3000)
@@ -116,6 +123,7 @@ def run(output, only=None):
             page.get_by_role("textbox", name="Rechercher dans le catalogue").fill("zellij")
             page.get_by_role("button", name="artisanat Zellige", exact=False).click()
             expect(page.get_by_role("heading", name="Zellige", exact=True)).to_be_visible()
+            expect(page.get_by_text("Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.", exact=True)).to_be_visible()
             expect(page.locator('a[href="https://fnm.ma/museums/37"]')).to_be_visible()
             page.get_by_role("button", name="Dar Jamaï", exact=True).click()
             expect(page.get_by_role("heading", name="Dar Jamaï", exact=True)).to_be_visible()
@@ -267,8 +275,10 @@ def run(output, only=None):
             query = page.get_by_role("textbox", name="Rechercher par nom ou alias", exact=True)
             query.fill("zellij")
             query.press("Enter")
+            expect(page.get_by_role("button", name="Bab Mansour", exact=True)).to_have_count(0)
             page.get_by_role("button", name="Zellige", exact=True).click()
             expect(page.get_by_role("heading", name="Zellige", exact=True)).to_be_visible()
+            expect(page.get_by_text("Une photo seule ne permet pas de vérifier l’origine ou l’authenticité de l’objet.", exact=True)).to_be_visible()
             expect(page.locator('a[href="https://fnm.ma/museums/37"]')).to_be_visible()
             page.get_by_role("button", name="Dar Jamaï", exact=True).click()
             expect(page.get_by_role("heading", name="Dar Jamaï", exact=True)).to_be_visible()
@@ -304,8 +314,8 @@ def run(output, only=None):
             page.get_by_role("button", name="Calculer la promenade", exact=True).click()
             expect(page.get_by_text("Ouverture inconnue pour Dar Jamaï.", exact=True)).to_be_visible()
             expect(page.get_by_text("Total : 160 min", exact=False)).to_be_visible()
-            rows = page.get_by_test_id("stMarkdownContainer").filter(has_text="— arrivée")
-            assert rows.count() == 5
+            rows = page.get_by_test_id("stMarkdownContainer").filter(has_text="— début")
+            expect(rows).to_have_count(5)
             assert "Dar Jamaï" in rows.last.inner_text() and "12:40" in rows.last.inner_text() and "visite 40 min" in rows.last.inner_text()
             record["minutes"] = [48, None, 160]
 
@@ -398,7 +408,7 @@ def run(output, only=None):
                 expect(page.get_by_text(re.compile("Aucune fiche trouvée"))).to_be_visible()
                 fault("normal")
                 if client == "react":
-                    page.reload()
+                    page.get_by_role("button", name="Recharger le catalogue", exact=True).click()
                     expect(page.get_by_role("button", name="artisanat Zellige", exact=False)).to_be_visible()
                 else:
                     query = page.get_by_role("textbox", name="Rechercher par nom ou alias", exact=True)
@@ -436,6 +446,9 @@ def run(output, only=None):
                 source = popup.value
                 source.wait_for_load_state("domcontentloaded", timeout=30000)
                 record["opened_source_url"] = source.url
+                record["source_title"] = source.title()
+                record["source_excerpt"] = source.locator("body").inner_text()[:600]
+                source.screenshot(path=str(output / (client + "-source-bab.png")), full_page=True)
                 expect(source.get_by_text("Bab Mansour Laalej", exact=True).first).to_be_visible()
                 source.screenshot(path=str(output / (client + "-source-bab.png")), full_page=True)
                 source.close()
@@ -454,6 +467,7 @@ def run(output, only=None):
         (output / "api-events.json").write_text(json.dumps(events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         browser.close()
         print(f"Browser recipe: {result['passed']} passed, {result['failed']} failed", flush=True)
+        return result
 
 
 if __name__ == "__main__":
@@ -461,4 +475,5 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=Path("data/lot-7/recette-finale-b/browser-01"))
     parser.add_argument("--only", help="Comma-separated case IDs for targeted rechecks")
     args = parser.parse_args()
-    run(ROOT / args.output, set(args.only.split(",")) if args.only else None)
+    result = run(ROOT / args.output, set(args.only.split(",")) if args.only else None)
+    raise SystemExit(1 if result["failed"] or not result["passed"] else 0)

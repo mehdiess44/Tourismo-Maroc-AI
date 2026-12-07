@@ -3,10 +3,13 @@
 **/__pycache__
 frontend/node_modules
 frontend/dist
-artifacts
+artifacts/*
+!artifacts/vision.onnx
+!artifacts/vision.json
 workspace-data
 tmp
 output
 .env
 .git
+data/finalisation-20261206
 .env.*

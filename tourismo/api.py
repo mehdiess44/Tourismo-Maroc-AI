@@ -3,12 +3,19 @@ from typing import Literal
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
+from psycopg import Error as DatabaseError
 
 from tourismo.planning import Trip, plan
 from tourismo.store import ARTIFACTS, DATA, ROOT, catalog, normalize, read_json
 from tourismo.vision import MAX_BYTES, decode, recognize
 
 app = FastAPI(title="Tourismo AI")
+
+
+@app.exception_handler(DatabaseError)
+async def database_unavailable(request: Request, error: DatabaseError):
+    # Ne pas exposer les détails de connexion ni les secrets dans la réponse.
+    return JSONResponse({"detail": "Catalogue temporairement indisponible. Réessayez."}, status_code=503)
 
 
 @app.middleware("http")
