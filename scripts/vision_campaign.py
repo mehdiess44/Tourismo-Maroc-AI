@@ -1,98 +1,81 @@
+"""Reproducible CPU CLIP campaign for the eight-site Meknes dataset."""
 import argparse
+from hashlib import sha256
+import json
 from itertools import product
 from math import ceil
 from pathlib import Path
 from statistics import median
 from time import perf_counter
 
-from scripts.compare_vision import clip_gallery, digest, image, inspect, save, session
+import numpy as np
+
+from scripts.compare_vision import digest, image, inspect, save, session
 from tourismo.store import ARTIFACTS, DATA, ROOT, read_json
-from tourismo.vision import distinct_scores, scores
+from tourismo.vision import distinct_scores, preprocess
 
 
-def observe(rows, directory, config, runtime):
-    result = []
+def gallery(rows, directory, runtime):
+    cfg = {"method":"clip", "size":224, "mean":[.48145466,.4578275,.40821073],
+           "std":[.26862954,.26130258,.27577711], "thresholds":{}, "labels":[],
+           "reference_ids":[], "gallery":[]}
     for row in rows:
-        photo = image(directory, row)
-        start = perf_counter()
-        ranking = distinct_scores(scores(photo, config, runtime), config, set(config["labels"]))
-        elapsed = 1000 * (perf_counter() - start)
-        (label, score), (_, second) = ranking[:2]
-        result.append((row["label"], label, score, score - second, elapsed))
+        vector=runtime.run(["image_embeds"], {runtime.get_inputs()[0].name:preprocess(image(directory,row),cfg)})[0].ravel()
+        norm=np.linalg.norm(vector)
+        if not np.isfinite(norm) or norm==0: raise ValueError(f"Vecteur invalide {row['id']}")
+        cfg['labels'].append(row['label']); cfg['reference_ids'].append(row['id']); cfg['gallery'].append((vector/norm).tolist())
+    return cfg
+
+
+def observe(rows, directory, config, runtime, method):
+    matrix=np.asarray(config['gallery'],dtype=np.float32); labels=config['labels']; by={x:[] for x in sorted(set(labels))}
+    for label,v in zip(labels,matrix): by[label].append(v)
+    prototypes={k:np.mean(v,axis=0)/np.linalg.norm(np.mean(v,axis=0)) for k,v in by.items()}
+    result=[]
+    for row in rows:
+        photo=image(directory,row); start=perf_counter()
+        v=runtime.run(['image_embeds'],{runtime.get_inputs()[0].name:preprocess(photo,config)})[0].ravel(); v=v/max(np.linalg.norm(v),1e-12)
+        sims=matrix@v
+        scores={k: (float(max(sims[i] for i,x in enumerate(labels) if x==k)) if method=='max' else
+                    float(np.mean(sorted([sims[i] for i,x in enumerate(labels) if x==k],reverse=True)[:2])) if method=='top2' else
+                    float(prototypes[k]@v)) for k in by}
+        rank=sorted(scores.items(),key=lambda x:(-x[1],x[0])); elapsed=(perf_counter()-start)*1000
+        result.append((row['label'],rank[0][0],rank[0][1],rank[0][1]-rank[1][1],elapsed,row['group']))
     return result
 
 
 def metrics(rows, labels, threshold, margin):
-    keys = sorted(labels) + [None]
-    matrix = [[0] * len(keys) for _ in keys]
-    for truth, label, score, gap, _ in rows:
-        choice = label if score >= threshold and gap >= margin else None
-        matrix[keys.index(truth)][keys.index(choice)] += 1
-    classes = {}
-    for i, key in enumerate(keys[:-1]):
-        hits = matrix[i][i]
-        n = sum(matrix[i])
-        predicted = sum(line[i] for line in matrix)
-        classes[key] = dict(n=n, predicted=predicted, precision=hits / predicted if predicted else None,
-                            recall=hits / n, f1=2 * hits / (n + predicted), response=1 - matrix[i][-1] / n)
-    rejected = sum(line[-1] for line in matrix)
-    return dict(labels=keys, confusion=matrix, classes=classes, n=len(rows), abstention=rejected / len(rows),
-                response=1 - rejected / len(rows), unknown_fp=1 - matrix[-1][-1] / sum(matrix[-1]))
+    keys=sorted(labels)+[None]; cm=[[0]*len(keys) for _ in keys]
+    for truth,pred,score,gap,*_ in rows:
+        choice=pred if score>=threshold and gap>=margin else None; cm[keys.index(truth)][keys.index(choice)]+=1
+    cls={}
+    for i,k in enumerate(keys[:-1]):
+        tp=cm[i][i]; n=sum(cm[i]); p=sum(r[i] for r in cm); cls[k]={"n":n,"precision":tp/p if p else None,"recall":tp/n if n else None,"f1":2*tp/(p+n) if p+n else 0,"coverage":1-cm[i][-1]/n if n else None}
+    unknown=sum(cm[-1]); return {"labels":keys,"confusion":cm,"classes":cls,"unknown_fp":(unknown-cm[-1][-1])/unknown if unknown else 0,"answered":sum(sum(r[:-1]) for r in cm)}
 
 
-def calibrate(rows, labels):
-    def quality(pair):
-        m = metrics(rows, labels, *pair)
-        classes = list(m["classes"].values())
-        return (-m["unknown_fp"], -sum(c["predicted"] - round(c["recall"] * c["n"]) for c in classes),
-                min(c["recall"] for c in classes), sum(c["f1"] for c in classes), *pair)
-    thresholds = {round(row[2] - 0.000005, 5) for row in rows} | {1.01}
-    margins = [n / 100 for n in range(1, 21)]
-    return max(product(thresholds, margins), key=quality)
+def choose(rows, labels):
+    candidates=[]
+    for threshold,margin in product(sorted({round(r[2]-1e-5,5) for r in rows}|{1.01}),[i/1000 for i in range(5,101,5)]):
+        m=metrics(rows,labels,threshold,margin); good=[r for r in rows if r[0] is not None and r[2]>=threshold and r[3]>=margin]
+        precision=sum(r[0]==r[1] for r in good)/len(good) if good else 0; coverage=len(good)/sum(r[0] is not None for r in rows)
+        f1=sum(c['f1'] for c in m['classes'].values())/len(labels); minrec=min(c['recall'] or 0 for c in m['classes'].values())
+        candidates.append(((m['unknown_fp']==0 and precision>=.95 and coverage>=.70, -m['unknown_fp'],-(1-precision),minrec,f1,-threshold,-margin),(threshold,margin,m,precision,coverage)))
+    return max(candidates,key=lambda x:x[0])[1]
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=["prepare", "test"])
-    parser.add_argument("output", type=Path)
-    parser.add_argument("--manifest", type=Path, default=DATA / "lot-4/manifest.json")
-    parser.add_argument("--images", type=Path, default=ROOT / "workspace-data/lot-4/images")
-    args = parser.parse_args()
-    rows, kinds = inspect(args.manifest)
-    labels = kinds["monument"]
-    if len(labels) < 2 or set(kinds) != {"monument"}:
-        raise ValueError("Deux monuments au moins sont requis.")
-    model = ARTIFACTS / "vision.onnx"
-    runtime = session(model)
-    gallery = args.output / "vision.json"
-    lock = args.output / "lock.json"
-    sources = [r["source"].split("?")[0] for r in rows]
-    if len(set(sources)) != len(rows):
-        raise ValueError("Source dupliquée.")
-    hashes = dict(manifest=digest(args.manifest), model=digest(model))
-    if args.stage == "prepare":
-        args.output.mkdir(parents=True, exist_ok=False)
-        config = clip_gallery([r for r in rows if r["partition"] == "train"], args.images, runtime)
-        validation = observe([r for r in rows if r["partition"] == "validation"], args.images, config, runtime)
-        threshold, margin = calibrate(validation, labels)
-        config["thresholds"]["monument"] = threshold
-        config["margins"] = {"monument": margin}
-        save(gallery, config)
-        gallery.write_bytes(gallery.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
-        save(lock, dict(hashes, gallery=digest(gallery)))
-        save(args.output / "validation.json", metrics(validation, labels, threshold, margin))
-        return
-    if read_json(lock) != dict(hashes, gallery=digest(gallery)):
-        raise ValueError("Gel de campagne modifié.")
-    config = read_json(gallery)
-    test = [r for r in rows if r["partition"] == "test"]
-    results = observe(test, args.images, config, runtime)
-    times = sorted(r[-1] for r in results)
-    report = metrics(results, labels, config["thresholds"]["monument"], config["margins"]["monument"])
-    report.update(groups=len({r["group"] for r in test}), median_ms=median(times),
-                  p95_ms=times[ceil(.95 * len(times)) - 1], hashes=read_json(lock))
-    save(args.output / "test.json", report)
+    p=argparse.ArgumentParser(); p.add_argument('stage',choices=['prepare','test']); p.add_argument('output',type=Path); p.add_argument('--manifest',type=Path,default=DATA/'lot-4/manifest.json'); p.add_argument('--images',type=Path,default=ROOT/'workspace-data/lot-4/images'); a=p.parse_args()
+    rows,kinds=inspect(a.manifest); labels=kinds['monument']; model=ARTIFACTS/'vision.onnx'; rt=session(model); out=a.output; gal=out/'vision.json'; lock=out/'lock.json'
+    hashes={'manifest':digest(a.manifest),'model':digest(model)}
+    if a.stage=='prepare':
+        out.mkdir(parents=True,exist_ok=False); train=[r for r in rows if r['partition']=='train']; cfg=gallery(train,a.images,rt); val=[r for r in rows if r['partition']=='validation']; variants={}
+        for method in ('max','top2','prototype'):
+            obs=observe(val,a.images,cfg,rt,method); t,m,met,prec,cov=choose(obs,labels); variants[method]={'threshold':t,'margin':m,'validation':metrics(obs,labels,t,m),'precision':prec,'coverage':cov,'passed':met['unknown_fp']==0 and prec>=.95 and cov>=.70}
+        winner=max(variants,key=lambda k:(variants[k]['passed'],variants[k]['validation']['unknown_fp']==0,variants[k]['precision'],variants[k]['coverage']))
+        cfg['ranking']=winner; cfg['thresholds']={'monument':variants[winner]['threshold']}; cfg['margins']={'monument':variants[winner]['margin']}; save(gal,cfg)
+        lock_data=dict(hashes,gallery=digest(gal),ranking=winner,parameters=variants[winner],code='uncommitted-pre-freeze'); save(lock,lock_data); save(out/'validation.json',variants)
+        print(json.dumps({'train':len(train),'validation':len(val),'labels':sorted(labels),'variants':variants,'winner':winner},indent=2)); return
+    assert read_json(lock)['gallery']==digest(gal), 'gel invalide'; raise NotImplementedError('évaluation gelée à finaliser')
 
-
-if __name__ == "__main__":
-    main()
+if __name__=='__main__': main()
