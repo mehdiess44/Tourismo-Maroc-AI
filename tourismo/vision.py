@@ -21,7 +21,7 @@ def decode(content):
             if image.format not in {"JPEG", "PNG", "WEBP"} or image.width * image.height > MAX_PIXELS:
                 raise ValueError("Utilisez une photo JPEG, PNG ou WebP de 16 mégapixels maximum.")
             return ImageOps.exif_transpose(image).convert("RGB")
-    except (OSError, Image.DecompressionBombError) as error:
+    except (OSError, SyntaxError, Image.DecompressionBombError) as error:
         raise ValueError("Impossible de lire cette photo.") from error
 
 
@@ -80,7 +80,7 @@ def rank(values, config, kind, eligible, threshold=None):
     margin = config.get("margins", {}).get(kind, 0.01)
     if ordered and cutoff is not None:
         key, score = ordered[0]
-        if score >= cutoff and (len(ordered) == 1 or score - ordered[1][1] >= margin):
+        if score >= cutoff and (len(ordered) == 1 or score - ordered[1][1] >= max(margin, 1e-12)):
             return {"status": "candidate", "candidates": [{"id": key, "score": score, "rank": 1}]}
     return {"status": "uncertain", "candidates": []}
 

@@ -109,7 +109,7 @@ def verify(trip, origin, ordered, visits, paths, places, arrival_start=None):
         raise ValueError("Étapes imposées ou budget violés")
     if not used - {trip.departure}:
         raise ValueError("Aucune autre visite.")
-    return {"status": "ok", "steps": steps, "minutes": elapsed, "meters": meters, "geometry": geometry,
+    return {"status": "ok", "steps": steps, "minutes": elapsed, "meters": round(meters, 2), "geometry": geometry,
             "warnings": warnings, "departure_position": places[trip.departure]["position"]}
 
 
@@ -125,7 +125,7 @@ def plan(trip, network=None, strategy="personalized"):
 def solve(trip, network, strategy):
     places = network.get("places", {})
     paths = network.get("paths", {})
-    if not places or not paths:
+    if not places or not paths or not any(paths.values()):
         return failure("unavailable", "Le réseau piéton doit être préparé.")
     requested = {trip.departure, trip.arrival, *trip.required}
     if requested - places.keys() or trip.start.tzinfo or trip.start.second or trip.start.microsecond:
