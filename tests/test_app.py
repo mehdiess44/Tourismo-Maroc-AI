@@ -109,10 +109,13 @@ def test_walk_scenarios(hours, speed, interest):
         assert sum(sum(step[key] for key in ("walk", "wait", "visit")) for step in result["steps"]) == result["minutes"]
         assert result["geometry"][-1] == result["steps"][-1]["position"]
         stops = [step for step in result["steps"] if step["visit"]]
-        if stops:
-            assert len(result["warnings"]) == len(stops)
-        else:
-            assert "directement" in result["warnings"][0]
+        assert stops
+        for stop in stops:
+            place = network["places"][stop["id"]]
+            if "published_windows" not in place:
+                assert f"Ouverture inconnue pour {place['name']}." in result["warnings"]
+            if place.get("confirm_access"):
+                assert f"Accès à confirmer pour {place['name']}." in result["warnings"]
 
 
 def test_required_closed_and_waiting():
@@ -151,4 +154,4 @@ def test_required_arrival_is_a_single_last_visit(strategy):
     assert plan(short, data, strategy)["status"] == "infeasible"
     places["dar-jamai"]["hours"] = {"2026-11-22": []}
     assert plan(trip, data, strategy)["status"] == "infeasible"
-    assert plan(Trip(**base), data, strategy)["steps"][-1]["visit"] == 0
+    assert plan(Trip(**base), data, strategy)["status"] == "infeasible"
