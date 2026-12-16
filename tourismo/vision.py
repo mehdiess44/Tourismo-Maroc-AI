@@ -99,10 +99,11 @@ def recognize(image, kind, eligible):
     with inference_lock:
         try:
             config, session = load_model()
+            model_version = config.get("model_version")
             candidate_gallery = ARTIFACTS / "vision-candidate.json"
             if candidate_gallery.is_file():
                 candidate = read_json(candidate_gallery)
-                candidate["model_version"] = config.get("model_version")
+                candidate["model_version"] = model_version
                 config = candidate
             result = rank(scores(image, config, session), config, kind, eligible)
             result["model_version"] = config["model_version"]
