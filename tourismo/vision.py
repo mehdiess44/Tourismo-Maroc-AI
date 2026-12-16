@@ -2,6 +2,8 @@ from functools import lru_cache
 from hashlib import file_digest
 from math import isfinite
 from io import BytesIO
+import os
+from pathlib import Path
 from threading import Lock
 
 from PIL import Image, ImageOps
@@ -100,13 +102,14 @@ def recognize(image, kind, eligible):
         try:
             config, session = load_model()
             model_version = config.get("model_version")
-            candidate_gallery = ARTIFACTS / "vision-candidate.json"
-            if candidate_gallery.is_file():
+            configured = os.getenv("TOURISMO_VISION_CANDIDATE")
+            candidate_gallery = Path(configured) if configured else None
+            if candidate_gallery is not None and candidate_gallery.is_file():
                 candidate = read_json(candidate_gallery)
-                candidate["model_version"] = model_version
+                candidate["model_version"] = model_version or candidate.get("model_version")
                 config = candidate
             result = rank(scores(image, config, session), config, kind, eligible)
-            result["model_version"] = config["model_version"]
+            result["model_version"] = config.get("model_version")
             return result
         except Exception:
             if hasattr(load_model, "cache_clear"):

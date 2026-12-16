@@ -1,6 +1,5 @@
 """Reproducible CPU CLIP campaign for the eight-site Meknes dataset."""
 import argparse
-from hashlib import sha256
 import json
 from itertools import product
 from math import ceil
@@ -65,7 +64,7 @@ def choose(rows, labels):
 
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('stage',choices=['prepare','test']); p.add_argument('output',type=Path); p.add_argument('--manifest',type=Path,default=DATA/'lot-4/manifest.json'); p.add_argument('--images',type=Path,default=ROOT/'workspace-data/lot-4/images'); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('stage',choices=['prepare','test']); p.add_argument('output',type=Path); p.add_argument('--manifest',type=Path,default=DATA/'vision-final/manifest.json'); p.add_argument('--images',type=Path,default=ROOT/'workspace-data/vision-final/images'); a=p.parse_args()
     rows,kinds=inspect(a.manifest); labels=kinds['monument']; model=ARTIFACTS/'vision.onnx'; rt=session(model); out=a.output; gal=out/'vision.json'; lock=out/'lock.json'
     hashes={'manifest':digest(a.manifest),'model':digest(model)}
     if a.stage=='prepare':
@@ -77,6 +76,7 @@ def main():
         lock_data=dict(hashes,gallery=digest(gal),ranking=winner,parameters=variants[winner],code='uncommitted-pre-freeze'); save(lock,lock_data); save(out/'validation.json',variants)
         print(json.dumps({'train':len(train),'validation':len(val),'labels':sorted(labels),'variants':variants,'winner':winner},indent=2)); return
     frozen=read_json(lock)
+    if (out/'test.json').exists(): raise ValueError('Résultat test déjà présent; aucune seconde passe autorisée.')
     if frozen.get('test_started'): raise ValueError('Passe test déjà consommée.')
     if frozen.get('gallery')!=digest(gal) or frozen.get('model')!=digest(model): raise ValueError('Gel invalide.')
     frozen['test_started']=True; save(lock,frozen)

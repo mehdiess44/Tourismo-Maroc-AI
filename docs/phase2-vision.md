@@ -34,4 +34,4 @@ Les classes petites et les groupes d'auteurs limités rendent les intervalles la
 
 Venv: Python 3.13.17, NumPy 2.5.5, ONNX Runtime 1.32.0, pytest 9.2.0. `torchvision` manque et PyPI est inaccessible; la collecte de la suite complète échoue dans `test_lot4_pipeline.py`. Les tests dataset et API passent. `agy` était indisponible; les deux analyses de délégation ont donc été faites localement, sans partage de photos ni vecteurs.
 
-Galerie candidate: `workspace-data/phase2/candidate-8c/vision.json`. FastAPI: `Copy-Item workspace-data/phase2/candidate-8c/vision.json artifacts/vision-candidate.json; .venv/Scripts/python.exe -m uvicorn tourismo.api:app`. Retour: `Remove-Item artifacts/vision-candidate.json`.
+Galerie candidate: `workspace-data/phase2/candidate-8c/vision.json`. FastAPI en mode candidat: `$env:TOURISMO_VISION_CANDIDATE='workspace-data/phase2/candidate-8c/vision.json'; .\.venv\Scripts\python.exe -m uvicorn tourismo.api:app`. Retour au comportement historique: `Remove-Item Env:TOURISMO_VISION_CANDIDATE` puis redémarrer le serveur. Sans cette variable, la galerie et le comportement historiques restent utilisés.
