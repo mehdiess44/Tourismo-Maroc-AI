@@ -378,7 +378,7 @@
   "description": "Qara Prison - outside",
   "date": "2018-10-22 15:51:08",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 5,
   "group": "author-4e2699fadbfd566e",
@@ -391,7 +391,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-82105173",
@@ -408,7 +408,7 @@
   "description": "Qara Prison - inside",
   "date": "2018-10-22 16:01:38",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 7,
   "group": "author-4e2699fadbfd566e",
@@ -421,7 +421,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-82105174",
@@ -438,7 +438,7 @@
   "description": "Qara Prison - outside",
   "date": "2018-10-22 15:56:48",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 3,
   "group": "author-4e2699fadbfd566e",
@@ -451,7 +451,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-82105175",
@@ -468,7 +468,7 @@
   "description": "Qara Prison - inside",
   "date": "2018-10-22 16:03:35",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 1,
   "group": "author-4e2699fadbfd566e",
@@ -481,7 +481,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-82675913",
@@ -498,7 +498,7 @@
   "description": "Il s'agit d'un vaste souterrain de Meknès.",
   "date": "2019-09-28 12:24:41",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 3,
   "group": "author-87433729f83b4cf0",
@@ -511,7 +511,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "validation"
  },
  {
   "id": "commons-82675919",
@@ -528,7 +528,7 @@
   "description": "couvrait à l'époque des centaines de kilomètres de surface souterraine.",
   "date": "2019-09-28 12:30:57",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 1,
   "group": "author-87433729f83b4cf0",
@@ -541,7 +541,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "validation"
  },
  {
   "id": "commons-82675920",
@@ -558,7 +558,7 @@
   "description": "s’étend aujourd’hui entre la place Lehdime et la place Lalla Aouda.",
   "date": "2019-09-28 12:29:24",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 2,
   "group": "author-87433729f83b4cf0",
@@ -571,7 +571,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "validation"
  },
  {
   "id": "commons-82679555",
@@ -588,7 +588,7 @@
   "description": "سجن قارا أو حبس قارا هو عبارة عن معلمة تاريخية، بني في القرن 18 م بعهد المولى إسماعيل داخل القصبة الإسماعيلية بمدينة مكناس، صمم على شكل شبه مستطيل، مقسم إلى ثلاث قاعات واسعة في كل منها مجموعة منا الأقواس والدعامات الضخمة. و هو أكبر سجن في المغرب",
   "date": "2019-09-05 13:29:26",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 1,
   "group": "author-00ee61433d81e709",
@@ -601,7 +601,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "test"
  },
  {
   "id": "commons-92860312",
@@ -618,7 +618,7 @@
   "description": "Meknes Morocco",
   "date": "2013-10-17 16:58",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 2,
   "group": "author-001d301a17c91756",
@@ -631,7 +631,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-92860328",
@@ -648,7 +648,7 @@
   "description": "Meknes Morocco",
   "date": "2013-10-17 16:51",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 1,
   "group": "author-001d301a17c91756",
@@ -661,7 +661,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-97165442",
@@ -678,7 +678,7 @@
   "description": "prison habs kara meknes",
   "date": "2020-10-01",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 2,
   "group": "author-3ea5e32b34850e71",
@@ -691,7 +691,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-97168032",
@@ -708,7 +708,7 @@
   "description": "habsse kara meknes",
   "date": "2020-11-16 17:11:39",
   "query": "\"Qara\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 1,
   "group": "author-3ea5e32b34850e71",
@@ -721,7 +721,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-24200452",
@@ -8256,7 +8256,7 @@
   "description": "The prison of Kara is a prison built in the eighteenth century under the reign of Sultan Ismail ben Sherif, it is in the city of Meknes, the prison looks like a vast dark underground built like a labyrinth.",
   "date": "2016-05-24",
   "query": "\"prison\" Meknes",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 1,
   "group": "author-5cf1f5091aaf3076",
@@ -8269,7 +8269,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "test"
  },
  {
   "id": "commons-95576006",
@@ -8422,7 +8422,7 @@
   "description": "contient des bouches d'aération pour faire pénétrer de l'air dans la prison.",
   "date": "2019-09-28 12:26:53",
   "query": "Category:Qara Prison",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 4,
   "group": "author-87433729f83b4cf0",
@@ -8435,7 +8435,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "validation"
  },
  {
   "id": "commons-89400671",
@@ -8452,7 +8452,7 @@
   "description": "Underground Prison",
   "date": "2018-01-23 15:40",
   "query": "Category:Qara Prison",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "order": 1,
   "group": "author-167f953594b98d9a",
@@ -8465,7 +8465,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "commons-97129312",
@@ -15687,7 +15687,7 @@
   "description": "حبس قارا وهو الاسم المتداول، بمثابة لغز حير الكثيرين من المحبين للاكتشاف وركوب المغامرة. مساحته تظل مجهولة لما يحتويه من دهاليز يصعب معها الرجوع الى المدخل . يقال ان داخله مفقود والخارج منه مولود ، يقال انه على طول كلمترات وكيلومترات ، وقد تاه فيه بعض الأجانب ولم يعودا الى يومنا هذا. دهاليزه مثل تلك اللعبة التي تبحث فيها عن نقطة الخروج . تدخل في دهليز لتجد غرفة بها دهاليز اخرى ، تخرج من دهليز لتجد نفسك في غرفة اخرى بها دهاليز ،وهكذا...",
   "date": "2015-04-10 18:04:04",
   "query": "\"حبس قارا\"",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "group": "author-19f779097d5c6ac9",
   "original_sha256": "518bb4b7814ed16633aa8f3bfccf226f74081229294c86b468134419ebc93fe7",
@@ -15699,7 +15699,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "train"
  },
  {
   "id": "ov-cc348b33-52c8-413d-9a33-9a8e65f1827f",
@@ -18328,7 +18328,7 @@
   "size": null,
   "description": "\"Prison de Kara\" by Pedro Nuno Caetano is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
   "date": null,
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "group": "author-29480775ff8db266",
   "original_sha256": "0c94de3a9d417945e11ffc741e8490c388e7680df29f783d9b21321b8cde9c0b",
@@ -18341,7 +18341,7 @@
   "license_evidence": "https://www.flickr.com/photos/12962905@N05/50053819102 JSON-LD license",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "test"
  },
  {
   "id": "ov-d57e7077-3771-4983-aaec-e88f55fb3286",
@@ -20322,18 +20322,20 @@
   "description": "Qubbat al-Khayyatin, Moulay Ismail's reception hall for ambassadors, Meknes.",
   "date": "2010-05-10 00:33:30",
   "query": "Khayyatin",
-  "status": "quarantine",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "group": "author-0463c42e53967e0d",
   "original_sha256": "ccc1455e8c66bbe078939320daaccea0a00f167bc315cb9bb7b6a0d912bea300",
-  "sha256": "aa47e77a3c63c00655dfa1d7ad2d5fc2319158c235c7cba2b36c2a7ce5f901aa",
+  "sha256": "d59ddbf7b1adb0556da8e1376dcb77bd8e44ad48530e87d31d382c33da22d16c",
   "original_width": 1279,
   "original_height": 755,
-  "prepared_width": 1279,
-  "prepared_height": 755,
-  "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
-  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé",
-  "final_label": "qara"
+  "prepared_width": 288,
+  "prepared_height": 288,
+  "transformations": "Entrance detail (991, 300, 1279, 588) xyxy from original, RGB JPEG Q92, CC BY-SA 4.0",
+  "entrance_detail": true,
+  "reason": "Entrée en brique, ouvertures latérales et évents sur la place, comparaison avec commons-82675913. Pavillon exclu.",
+  "final_label": "qara",
+  "partition": "validation"
  },
  {
   "id": "commons-92850396",
@@ -20546,7 +20548,7 @@
   "description": "ساحة تاريخية واسعة تقع في مدينة مكناس بالمغرب فوق دهاليز \"سجن قارة\" الأثري",
   "date": "2026-10-21",
   "query": "سجن قارة",
-  "status": "experimental-manifest",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "group": "author-4cae82a364a85295",
   "original_sha256": "0e92472bd9d999a904c0af19af214f5315809d6b7953842a262180cf1cc14934",
@@ -20558,7 +20560,7 @@
   "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
   "reason": "Concordance visuelle de la planche et des métadonnées du site",
   "final_label": "qara",
-  "partition": null
+  "partition": "test"
  },
  {
   "id": "commons-92861190",
@@ -20603,18 +20605,20 @@
   "description": "place habss kara",
   "date": "2020-11-29 15:21:56",
   "query": "Category:Qubba al-Khayyatin",
-  "status": "quarantine",
+  "status": "manifest",
   "retrieved_at": "2026-12-16",
   "group": "author-dfece45bd6a5e1ba",
   "original_sha256": "25050f573f208bc3266ba12f60894743866a8192b7c8cc07bb91fa712841c4ec",
-  "sha256": "1ef8dea7bb45d9d32e753f81021ab77289127849ca4e35b5fa2ea5b4a1d17cb4",
+  "sha256": "c7e36deed3afa174a542bcf4650fad8f5877c947a1e0d4f030b4a538814380aa",
   "original_width": 3072,
   "original_height": 2304,
-  "prepared_width": 2048,
-  "prepared_height": 1536,
-  "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92",
-  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé",
-  "final_label": "qara"
+  "prepared_width": 512,
+  "prepared_height": 512,
+  "transformations": "Entrance detail (2560, 972, 3072, 1484) xyxy from original, RGB JPEG Q92, CC BY-SA 4.0",
+  "entrance_detail": true,
+  "reason": "Entrée en brique, ouvertures latérales et évents sur la place, comparaison avec commons-82675913. Pavillon exclu.",
+  "final_label": "qara",
+  "partition": "train"
  },
  {
   "id": "commons-89357470",

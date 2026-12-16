@@ -12086,12 +12086,13 @@
   "retrieved_at": "2026-12-16",
   "group": "author-0463c42e53967e0d",
   "original_sha256": "ccc1455e8c66bbe078939320daaccea0a00f167bc315cb9bb7b6a0d912bea300",
-  "sha256": "aa47e77a3c63c00655dfa1d7ad2d5fc2319158c235c7cba2b36c2a7ce5f901aa",
+  "sha256": "d59ddbf7b1adb0556da8e1376dcb77bd8e44ad48530e87d31d382c33da22d16c",
   "original_width": 1279,
   "original_height": 755,
-  "prepared_width": 1279,
-  "prepared_height": 755,
-  "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92"
+  "prepared_width": 288,
+  "prepared_height": 288,
+  "transformations": "Entrance detail (991, 300, 1279, 588) xyxy from original, RGB JPEG Q92, CC BY-SA 4.0",
+  "entrance_detail": true
  },
  {
   "id": "commons-92850396",
@@ -12346,12 +12347,13 @@
   "retrieved_at": "2026-12-16",
   "group": "author-dfece45bd6a5e1ba",
   "original_sha256": "25050f573f208bc3266ba12f60894743866a8192b7c8cc07bb91fa712841c4ec",
-  "sha256": "1ef8dea7bb45d9d32e753f81021ab77289127849ca4e35b5fa2ea5b4a1d17cb4",
+  "sha256": "c7e36deed3afa174a542bcf4650fad8f5877c947a1e0d4f030b4a538814380aa",
   "original_width": 3072,
   "original_height": 2304,
-  "prepared_width": 2048,
-  "prepared_height": 1536,
-  "transformations": "EXIF transpose; RGB; fit within 2048; strip metadata; JPEG Q92"
+  "prepared_width": 512,
+  "prepared_height": 512,
+  "transformations": "Entrance detail (2560, 972, 3072, 1484) xyxy from original, RGB JPEG Q92, CC BY-SA 4.0",
+  "entrance_detail": true
  },
  {
   "id": "commons-89357470",

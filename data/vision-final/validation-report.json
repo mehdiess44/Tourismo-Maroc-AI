@@ -1,6 +1,6 @@
 {
- "verdict": "PARTIAL_DATASET",
- "strict": 236,
+ "verdict": "READY_FOR_PHASE_2_WITH_GAPS",
+ "strict": 256,
  "classes": {
   "bab-mansour": 30,
   "unknown": 40,
@@ -9,10 +9,11 @@
   "bab-el-khemis": 20,
   "bou-inania": 30,
   "dar-jamai": 26,
-  "heri-es-souani": 30
+  "heri-es-souani": 30,
+  "qara": 20
  },
- "experimental": 18,
+ "experimental": 0,
  "reserve": 93,
- "checked": 347,
- "sha256": "15ec5810621e4eea1396072f178ed074d415ff160d6131e5447cbe2ed7ff96f0"
+ "checked": 349,
+ "sha256": "6fbbe2bd0b951110b090d1147c8d9d6a1fee417942bb19312d5f7b93a0559edc"
 }

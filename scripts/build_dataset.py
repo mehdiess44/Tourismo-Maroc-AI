@@ -133,8 +133,8 @@ def subset(groups, weights, low, high, target, minimum, rng):
                key=lambda v: (abs(sum(weights[g] for g in v) - target), -len(v)), default=())
 
 
-def attempt(by_label, locked, order, rng):
-    assigned, selected = {}, {}
+def attempt(by_label, locked, order, rng, initial=None):
+    assigned, selected = dict(initial or {}), {}
     loss = 0
     for label in order:
         pool = by_label[label]
@@ -200,7 +200,28 @@ def build(root=ROOT):
     out = root / "data/vision-final"
     labels = [r["id"] for r in read(root / "data/catalog.json") if r["kind"] == "monument"]
     rows, locked, duplicates = consolidate(root, read(out / "reviewed.json"), labels)
-    selected = split(rows, locked)
+    baseline = out / "baseline-partitions.json"
+    if baseline.exists():
+        fixed = read(baseline)
+        selected = defaultdict(list)
+        assigned = {}
+        extra = defaultdict(list)
+        for r in rows:
+            if r["id"] in fixed:
+                part = fixed[r["id"]]
+                if assigned.setdefault(r["group"], part) != part:
+                    raise ValueError("Conflicting baseline groups")
+                selected[r["label"]].append(dict(r, partition=part))
+            if r.get("entrance_detail"):
+                locked.add(r["group"])
+            extra[r["label"]].append(r)
+        if sum(map(len, selected.values())) != len(fixed):
+            raise ValueError("Missing baseline rows")
+        labels_to_add = sorted(k for k in extra if k and k not in selected)
+        added, _ = attempt(extra, locked, labels_to_add, random.Random(20261216), assigned)
+        selected.update(added)
+    else:
+        selected = split(rows, locked)
     strict = sorted((r for group in selected.values() for r in group), key=lambda r: r["id"])
     ids = {r["id"] for r in strict}
     experimental = [r for r in rows if r["label"] not in selected and r["label"] is not None]

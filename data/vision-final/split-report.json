@@ -85,15 +85,15 @@
   },
   {
     "label": "qara",
-    "images": 18,
-    "groups": 10,
-    "missing_images": 2,
+    "images": 20,
+    "groups": 12,
+    "missing_images": 0,
     "missing_groups": 0,
     "missing_test_groups": 0,
-    "strict": 0,
-    "train": 0,
-    "validation": 0,
-    "test": 0
+    "strict": 20,
+    "train": 11,
+    "validation": 5,
+    "test": 4
   },
   {
     "label": "unknown",

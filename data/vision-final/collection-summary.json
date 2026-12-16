@@ -1,9 +1,8 @@
 {
  "records": 895,
  "status": {
-  "quarantine": 294,
-  "experimental-manifest": 18,
-  "manifest": 236,
+  "quarantine": 292,
+  "manifest": 256,
   "metadata_verified": 145,
   "duplicate": 21,
   "reserve": 93,
@@ -12,12 +11,12 @@
   "historical": 2
  },
  "new_review": {
-  "approved_automatic": 305,
-  "quarantine": 137,
+  "approved_automatic": 307,
+  "quarantine": 135,
   "duplicate": 20
  },
  "licenses": {
-  "https://creativecommons.org/licenses/by-sa/4.0": 167,
+  "https://creativecommons.org/licenses/by-sa/4.0": 169,
   "https://creativecommons.org/licenses/by-sa/2.0": 23,
   "https://creativecommons.org/licenses/by-sa/3.0": 49,
   "https://creativecommons.org/licenses/by/3.0": 24,

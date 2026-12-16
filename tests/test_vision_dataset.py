@@ -70,3 +70,17 @@ class TestSplits(unittest.TestCase):
             sig = signature(path)
             self.assertTrue(all((v ^ sig).bit_count() > 5 for v in signatures))
             signatures.append(sig)
+
+def test_qara_extension():
+    folder = ROOT / "data/vision-final"
+    baseline = read(folder / "baseline-partitions.json")
+    rows = read(folder / "manifest.json")
+    assert {r["id"]: r["partition"] for r in rows if r["id"] in baseline} == baseline
+    assert len({r["label"] for r in rows if r["label"]}) == 8
+    qara = [r for r in rows if r["label"] == "qara"]
+    assert len(qara) >= 20
+    assert len({r["original_sha256"] for r in qara}) == len(qara)
+    details = [r for r in qara if r.get("entrance_detail")]
+    assert len(details) == len({r["author"] for r in details}) == 2
+    assert all(r["partition"] != "test" and min(r["prepared_width"], r["prepared_height"]) >= 224 for r in details)
+    assert not read(folder / "missing-data.json")
