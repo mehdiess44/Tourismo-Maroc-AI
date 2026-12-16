@@ -8,7 +8,13 @@ Galerie séparée du modèle livré, construite avec 123 images d'entraînement.
 
 ## Validation
 
-Top2 couvre 34 % des monuments connus, précision des réponses 100 %, fausses acceptations inconnues 0/20. La cible de couverture de 70 % échoue; le candidat demeure expérimental. Max et prototype figurent dans validation.json.
+| Méthode | Seuil | Marge | Précision des réponses | Couverture connue | Faux positifs inconnus | Macro-F1 huit classes |
+|---|---:|---:|---:|---:|---:|---:|
+| Maximum par classe | 0,79797 | 0,045 | 100 % | 32 % | 0/20 | 0,478 |
+| Moyenne top2 par classe | 0,78697 | 0,045 | 100 % | 34 % | 0/20 | 0,496 |
+| Prototype moyen normalisé | 0,90767 | 0,015 | 100 % | 26 % | 0/20 | 0,381 |
+
+Top2 est retenu selon les critères de sélection, mais la couverture visée de 70 % échoue nettement. Les inconnues sont rejetées 20/20 en validation. Ces métriques proviennent de validation uniquement; le candidat demeure expérimental.
 
 ## Test exploratoire déjà observé
 
