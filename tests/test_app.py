@@ -82,7 +82,7 @@ def test_recognition_handles_missing_onnx(monkeypatch, tmp_path):
 def test_catalog_and_upload():
     assert len(client.get("/catalog").json()) == 12
     assert client.get("/catalog", params={"q": "medersa"}).json()[0]["id"] == "bou-inania"
-    assert client.get("/entities/zellige").json()["related"] == ["dar-jamai"]
+    assert client.get("/entities/zellige").json()["related"] == ["dar-jamai", "bou-inania"]
     assert client.get("/entities/nonexistent").status_code == 404
     assert client.post("/recognitions", data={"kind": "monument"},
                        files={"photo": ("test.jpg", b"invalid")}).status_code == 422

@@ -53,10 +53,43 @@
         "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
         "passage": "Notice, paragraphe sur l’ornementation et les colonnes",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Face à la place El Hédim, Bab Mansour se distingue par son arc brisé de huit mètres de haut.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Construction et décor de l’arc",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Moulay Ismaïl a lancé la construction de cette porte que son fils Moulay Abdellah a achevée en 1732.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Construction et décor de l’arc",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Deux détails guident le regard du sol vers l’arc. Les colonnes de marbre blanc portent des chapiteaux de style antique. Un treillis en relief se détache sur une mosaïque à dominante verte.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+        "passage": "Construction et décor de l’arc",
+        "checked_on": "2026-12-16"
       }
     ],
     "related": [],
-    "status": "source_identifiee"
+    "status": "source_identifiee",
+    "summary": "Face à la place El Hédim, Bab Mansour se distingue par son arc brisé de huit mètres de haut.",
+    "history": "Moulay Ismaïl a lancé la construction de cette porte que son fils Moulay Abdellah a achevée en 1732.",
+    "architecture": "Deux détails guident le regard du sol vers l’arc. Les colonnes de marbre blanc portent des chapiteaux de style antique. Un treillis en relief se détache sur une mosaïque à dominante verte.",
+    "visit_minutes": 10,
+    "position": [
+      33.8928645,
+      -5.564607
+    ],
+    "crafts": [],
+    "published_hours": {
+      "text": "24 h/24",
+      "url": "https://visit-meknes.com/fr/portfolio/bab-mansour-laalej-2/",
+      "passage": "Infos & contact",
+      "checked_on": "2026-12-16"
+    }
   },
   {
     "id": "bou-inania",
@@ -66,7 +99,8 @@
     ],
     "interests": [
       "architecture",
-      "histoire"
+      "histoire",
+      "artisanat"
     ],
     "kind": "monument",
     "facts": [
@@ -93,15 +127,51 @@
         "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
         "passage": "Notice, premier paragraphe puis description de la cour",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Au cœur de la médina de Meknès, la médersa réunissait une école coranique et des chambres pour les étudiants.",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Fondation mérinide, cour et chambres",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Le sultan mérinide Abou El Hassan a fait bâtir cette école. Son fils Abou Inan a achevé les travaux et donné son nom à la médersa.",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Fondation mérinide, cour et chambres",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Un vestibule mène à la cour rectangulaire. Sur les murs, les zelliges côtoient le plâtre ciselé et le cèdre sculpté. Les chambres occupent l’étage.",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Fondation mérinide, cour et chambres",
+        "checked_on": "2026-12-16"
       }
     ],
-    "related": [],
+    "related": [
+      "zellige"
+    ],
     "status": "source_identifiee",
     "published_hours": {
-      "text": "09 h–12 h et 14 h–18 h",
+      "text": "9 h–12 h et 14 h–18 h",
       "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
-      "checked_on": "2026-11-22"
-    }
+      "passage": "Infos & contact",
+      "checked_on": "2026-12-16"
+    },
+    "summary": "Au cœur de la médina de Meknès, la médersa réunissait une école coranique et des chambres pour les étudiants.",
+    "history": "Le sultan mérinide Abou El Hassan a fait bâtir cette école. Son fils Abou Inan a achevé les travaux et donné son nom à la médersa.",
+    "architecture": "Un vestibule mène à la cour rectangulaire. Sur les murs, les zelliges côtoient le plâtre ciselé et le cèdre sculpté. Les chambres occupent l’étage.",
+    "visit_minutes": 25,
+    "position": [
+      33.8950318,
+      -5.5653307
+    ],
+    "crafts": [
+      {
+        "id": "zellige",
+        "type": "decor",
+        "source": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/"
+      }
+    ]
   },
   {
     "id": "moulay-ismail",
@@ -126,15 +196,43 @@
         "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
         "passage": "Notice, premier paragraphe, passage sur les tombeaux royaux",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Le mausolée abrite la sépulture de Moulay Ismaïl et celles de plusieurs membres de sa famille.",
+        "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+        "passage": "Restauration, cour et antichambre",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Le Conseil préfectoral date la construction de 1703 et la restauration de 1960. Une généalogie de la dynastie alaouite figure sur le mur du fond.",
+        "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+        "passage": "Restauration, cour et antichambre",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Après les patios, une colonnade entoure la cour des ablutions. Dans l’antichambre, observez la fontaine de marbre et le plafond de cèdre.",
+        "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
+        "passage": "Restauration, cour et antichambre",
+        "checked_on": "2026-12-16"
       }
     ],
     "related": [],
     "status": "source_identifiee",
     "published_hours": {
-      "text": "09 h–18 h 30",
+      "text": "9 h–18 h 30",
       "url": "https://visit-meknes.com/fr/portfolio/le-tombeau-de-moulay-ismail-mausolee/",
-      "checked_on": "2026-11-22"
-    }
+      "passage": "Infos & contact",
+      "checked_on": "2026-12-16"
+    },
+    "summary": "Le mausolée abrite la sépulture de Moulay Ismaïl et celles de plusieurs membres de sa famille.",
+    "history": "Le Conseil préfectoral date la construction de 1703 et la restauration de 1960. Une généalogie de la dynastie alaouite figure sur le mur du fond.",
+    "architecture": "Après les patios, une colonnade entoure la cour des ablutions. Dans l’antichambre, observez la fontaine de marbre et le plafond de cèdre.",
+    "visit_minutes": 20,
+    "position": [
+      33.891171,
+      -5.562879
+    ],
+    "crafts": []
   },
   {
     "id": "heri-es-souani",
@@ -165,10 +263,43 @@
         "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
         "passage": "Notice, les deux points sur Dar Al Ma et les greniers",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Dans la cité impériale, Héri es-Souani réunit les greniers et la maison de l’eau, Dar Al Ma.",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Dar Al Ma et Les Greniers",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Des canalisations souterraines desservaient les puits et le bassin voisin. Le Conseil préfectoral attribue la chute de la couverture des greniers au séisme de 1755.",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Dar Al Ma et Les Greniers",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "La partie couverte compte dix salles de puits. Du côté des greniers, les rangées d’arcades permettent de repérer le départ des anciennes voûtes.",
+        "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+        "passage": "Dar Al Ma et Les Greniers",
+        "checked_on": "2026-12-16"
       }
     ],
     "related": [],
-    "status": "source_identifiee"
+    "status": "source_identifiee",
+    "summary": "Dans la cité impériale, Héri es-Souani réunit les greniers et la maison de l’eau, Dar Al Ma.",
+    "history": "Des canalisations souterraines desservaient les puits et le bassin voisin. Le Conseil préfectoral attribue la chute de la couverture des greniers au séisme de 1755.",
+    "architecture": "La partie couverte compte dix salles de puits. Du côté des greniers, les rangées d’arcades permettent de repérer le départ des anciennes voûtes.",
+    "visit_minutes": 25,
+    "position": [
+      33.8807973,
+      -5.5572796
+    ],
+    "crafts": [],
+    "published_hours": {
+      "text": "9 h–12 h et 15 h–18 h 30",
+      "url": "https://visit-meknes.com/fr/portfolio/heri-souani-et-dar-el-ma/",
+      "passage": "Infos & contact",
+      "checked_on": "2026-12-16"
+    }
   },
   {
     "id": "dar-jamai",
@@ -200,10 +331,51 @@
         "url": "https://fnm.ma/museums/37",
         "passage": "À propos du musée, paragraphes sur la résidence d’origine et le musée actuel",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Sur la place El Hdim, le Musée national de la musique présente plus de cent instruments dans un ancien palais.",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée et Nos collections",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Construite en 1882, la demeure du grand vizir Mohamed Ben Larbi Jamaï accueille un hôpital militaire en 1912 puis un musée en 1920. Après les travaux lancés en 2019, le musée rouvre en mars 2022 autour de la musique marocaine.",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée et Nos collections",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "La restauration du palais hispano-mauresque a préservé les décors de zellige, de bois et de plâtre ainsi que le jardin andalou.",
+        "url": "https://fnm.ma/museums/37",
+        "passage": "À propos du musée et Nos collections",
+        "checked_on": "2026-12-16"
       }
     ],
-    "related": [],
-    "status": "source_identifiee"
+    "related": [
+      "zellige"
+    ],
+    "status": "source_identifiee",
+    "summary": "Sur la place El Hdim, le Musée national de la musique présente plus de cent instruments dans un ancien palais.",
+    "history": "Construite en 1882, la demeure du grand vizir Mohamed Ben Larbi Jamaï accueille un hôpital militaire en 1912 puis un musée en 1920. Après les travaux lancés en 2019, le musée rouvre en mars 2022 autour de la musique marocaine.",
+    "architecture": "La restauration du palais hispano-mauresque a préservé les décors de zellige, de bois et de plâtre ainsi que le jardin andalou.",
+    "visit_minutes": 40,
+    "position": [
+      33.8936211,
+      -5.5666012
+    ],
+    "crafts": [
+      {
+        "id": "zellige",
+        "type": "decor",
+        "source": "https://fnm.ma/museums/37"
+      }
+    ],
+    "published_hours": {
+      "text": "10 h–18 h, fermé le mardi",
+      "url": "https://fnm.ma/museums/37",
+      "passage": "Informations pratiques",
+      "checked_on": "2026-12-16"
+    }
   },
   {
     "id": "bab-el-khemis",
@@ -232,10 +404,37 @@
         "url": "https://visit-meknes.com/fr/le-tour-des-remparts/",
         "passage": "Le Tour des Remparts, paragraphe sur Bab el Khemis",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bab El Khemis desservait le quartier des jardins et l’ancien mellah.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+        "passage": "Fronton et disparition du quartier",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Moulay Ismaïl fit construire cette porte. Le Conseil préfectoral la décrit comme le dernier vestige du quartier des jardins, détruit en 1729 sous Moulay Abdellah.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+        "passage": "Fronton et disparition du quartier",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Le fronton portait une inscription à la gloire de Moulay Ismaïl qui datait la construction de l’an 1098 de l’hégire.",
+        "url": "https://visit-meknes.com/fr/portfolio/bab-el-khemis/",
+        "passage": "Fronton et disparition du quartier",
+        "checked_on": "2026-12-16"
       }
     ],
     "related": [],
-    "status": "source_identifiee"
+    "status": "source_identifiee",
+    "summary": "Bab El Khemis desservait le quartier des jardins et l’ancien mellah.",
+    "history": "Moulay Ismaïl fit construire cette porte. Le Conseil préfectoral la décrit comme le dernier vestige du quartier des jardins, détruit en 1729 sous Moulay Abdellah.",
+    "architecture": "Le fronton portait une inscription à la gloire de Moulay Ismaïl qui datait la construction de l’an 1098 de l’hégire.",
+    "visit_minutes": 10,
+    "position": [
+      33.8912766,
+      -5.5723665
+    ],
+    "crafts": []
   },
   {
     "id": "agdal",
@@ -278,10 +477,43 @@
         "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
         "passage": "Notice, paragraphes sur le réservoir et son alimentation",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Au nord-ouest des greniers de la cité impériale, le bassin Agdal porte aussi le nom de Sahrij Souani.",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Dimensions et alimentation en eau",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Ce réservoir de la fin du XVIIe siècle recevait l’eau de dix norias de Dar Al Ma par des conduites en terre cuite.",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Dimensions et alimentation en eau",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Le bassin mesure 319 mètres de long sur 149 mètres de large. Le Conseil préfectoral indique une profondeur d’environ trois mètres.",
+        "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+        "passage": "Dimensions et alimentation en eau",
+        "checked_on": "2026-12-16"
       }
     ],
     "related": [],
-    "status": "source_identifiee"
+    "status": "source_identifiee",
+    "summary": "Au nord-ouest des greniers de la cité impériale, le bassin Agdal porte aussi le nom de Sahrij Souani.",
+    "history": "Ce réservoir de la fin du XVIIe siècle recevait l’eau de dix norias de Dar Al Ma par des conduites en terre cuite.",
+    "architecture": "Le bassin mesure 319 mètres de long sur 149 mètres de large. Le Conseil préfectoral indique une profondeur d’environ trois mètres.",
+    "visit_minutes": 15,
+    "position": [
+      33.8817728,
+      -5.559317
+    ],
+    "crafts": [],
+    "published_hours": {
+      "text": "24 h/24",
+      "url": "https://visit-meknes.com/fr/portfolio/sahrij-souani/",
+      "passage": "Infos & contact",
+      "checked_on": "2026-12-16"
+    }
   },
   {
     "id": "qara",
@@ -312,6 +544,24 @@
         "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
         "passage": "Notice, localisation du souterrain et description des salles",
         "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Dans la kasbah ismaïlienne, un escalier près de Koubet Al Khayatine mène au souterrain de Habs Qara.",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Souterrain, accès et usages successifs",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Le Conseil préfectoral situe cet ensemble au début du XVIIIe siècle et rapporte que les salles ont temporairement servi à stocker des vivres après le règne de Moulay Ismaïl.",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Souterrain, accès et usages successifs",
+        "checked_on": "2026-12-16"
+      },
+      {
+        "text": "Dans les trois salles, des piliers portent des files d’arcades. Au-dessus se succèdent des voûtes en berceau surbaissé.",
+        "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
+        "passage": "Souterrain, accès et usages successifs",
+        "checked_on": "2026-12-16"
       }
     ],
     "related": [],
@@ -319,8 +569,18 @@
     "published_hours": {
       "text": "10 h–17 h",
       "url": "https://visit-meknes.com/fr/portfolio/habs-qara/",
-      "checked_on": "2026-11-22"
-    }
+      "passage": "Infos & contact",
+      "checked_on": "2026-12-16"
+    },
+    "summary": "Dans la kasbah ismaïlienne, un escalier près de Koubet Al Khayatine mène au souterrain de Habs Qara.",
+    "history": "Le Conseil préfectoral situe cet ensemble au début du XVIIIe siècle et rapporte que les salles ont temporairement servi à stocker des vivres après le règne de Moulay Ismaïl.",
+    "architecture": "Dans les trois salles, des piliers portent des files d’arcades. Au-dessus se succèdent des voûtes en berceau surbaissé.",
+    "visit_minutes": 15,
+    "position": [
+      33.891017,
+      -5.5654262
+    ],
+    "crafts": []
   },
   {
     "id": "poterie",
@@ -471,10 +731,17 @@
         "url": "https://mda.gov.ma/fr/communaute-des-professionnels/mise-en-relation-2/region-fes-meknes/",
         "passage": "Tableau Fès, Ensemble d’Artisanat de Fès, Produits et Adresse",
         "checked_on": "2026-11-30"
+      },
+      {
+        "text": "La cour présente un décor de zelliges.",
+        "url": "https://visit-meknes.com/fr/portfolio/medersa-bou-inania/",
+        "passage": "Notice, premier paragraphe puis description de la cour",
+        "checked_on": "2026-11-29"
       }
     ],
     "related": [
-      "dar-jamai"
+      "dar-jamai",
+      "bou-inania"
     ],
     "status": "source_identifiee"
   }
