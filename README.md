@@ -1,5 +1,7 @@
 # Tourismo AI · Pilote de Meknès
 
+La [recette locale Docker et PostGIS](docs/recette-locale.md) explique comment construire l’image, vérifier les artefacts, importer le catalogue et tester la restauration. Le guide ci-dessous décrit aussi le lancement natif de React et Streamlit sous Windows.
+
 Explorez 8 monuments et 4 familles artisanales, ouvrez les sources des fiches et calculez une promenade à pied. La reconnaissance photo sur CPU propose des candidats pour Bab Mansour et Héri es-Souani. Le catalogue manuel donne accès aux 12 fiches.
 
 Ce guide décrit l’installation locale sous Windows avec PowerShell. La remise rassemble les versions testées, les preuves et l’état des deux clients. [Rapport de remise](docs/lot-8-remise.md) · [Contrat de l’API](docs/lot-8-api.md) · [Restauration PostGIS](docs/lot-8-restauration.md)
@@ -12,8 +14,8 @@ Cloner une copie neuve. Pour une recette à deux, remplacer la révision de la b
 
 ```powershell
 $env:GIT_LFS_SKIP_SMUDGE = '1'
-git clone --branch lot-8 --single-branch https://github.com/mehdiess44/Tourismo-Maroc-AI.git Tourismo-Maroc-AI-lot8
-Set-Location Tourismo-Maroc-AI-lot8
+git clone https://github.com/mehdiess44/Tourismo-Maroc-AI.git Tourismo-Maroc-AI
+Set-Location Tourismo-Maroc-AI
 git rev-parse HEAD
 Remove-Item Env:GIT_LFS_SKIP_SMUDGE
 git lfs install --local

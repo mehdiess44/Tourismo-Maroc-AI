@@ -39,6 +39,17 @@ function submitPhoto(){
 }
 
 describe('parcours photo et fiches de B',()=>{
+  it('attend la réponse avant de signaler un catalogue vide et permet son rechargement',async()=>{
+    let finish!: (items: typeof catalog)=>void;
+    const pending = new Promise<typeof catalog>(resolve=>{finish=resolve;});
+    call.mockImplementationOnce(()=>pending as never);
+    render(<App/>);
+    expect(screen.getByText('Chargement du catalogue…')).toBeTruthy();
+    expect(screen.queryByText(/Aucune fiche trouvée/)).toBeNull();
+    finish([]);
+    fireEvent.click(await screen.findByRole('button',{name:'Recharger le catalogue'}));
+    expect(await screen.findByRole('button',{name:/artisanat Zellige/i})).toBeTruthy();
+  });
   it('retrouve un alias, charge la fiche exacte et ouvre le lieu associé',async()=>{
     render(<App/>);
     fireEvent.change(screen.getByRole('textbox',{name:'Rechercher dans le catalogue'}),{target:{value:'zellij'}});

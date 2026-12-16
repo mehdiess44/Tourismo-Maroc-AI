@@ -124,3 +124,23 @@ Les deux PC respectent le plafond de 400 Mio et la limite de moins de 30 s par r
 - PC B — [Recette HTTP et PostGIS](../data/lot-4/b-clip-recipe.json) · [Mesures à chaud](../data/lot-4/b-clip-warm.json)
 
 **Clôture du lot 4.** Le choix de CLIP est documenté, le test gelé est publié et la chaîne photo → candidat → fiche PostGIS a été reproduite sur les deux PC. Le test gelé reste la référence pour la limite d’abstention. CLIP n’a accepté que 2 photos connues sur 9 au seuil retenu.
+
+## Effet de la quantification CLIP sur la validation
+
+Le PC A a comparé les deux encodeurs ONNX de la même révision amont. Le SHA-256 de la variante quantifiée téléchargée pour le pilote correspond à celui de cette publication. Chaque encodeur reconstruit sa galerie avec les mêmes 26 images d’entraînement, puis prédit les mêmes 9 images de validation au seuil déjà gelé de 0,8774516582489014. Aucun paramètre ni aucune partition n’a été modifié. [Révision des deux encodeurs](https://huggingface.co/Xenova/clip-vit-base-patch32/tree/6b7c523703ae26e39be4b03774966f8571c7f523/onnx) · [Prédictions et mesures de A](../data/lot-8/clip-precision-a.json)
+
+| Validation CPU sur A | Flottant FP32 | Quantifié livré |
+| --- | ---: | ---: |
+| Premier candidat correct parmi les images connues | 8/8 | 8/8 |
+| Macro-F1 après abstention | 0,5820 | 0,8413 |
+| Inconnues acceptées | 1/1 | 0/1 |
+| Temps médian par photo après préparation de la galerie | 76,8 ms | 56,9 ms |
+| Pic du processus de comparaison | 442,1 Mio | 184,8 Mio |
+
+Les neuf premiers candidats sont identiques. Seule la décision d’abstention pour l’inconnue `commons-92840564` change. Le plus grand écart absolu de score est 0,03443 environ. La variante quantifiée reproduit les neuf décisions archivées. Les deux mesures ont utilisé un processus neuf par encodeur, exécuté en série, avec deux threads intra-opérateur et un thread inter-opérateurs. La durée par photo inclut la vérification de son empreinte, le décodage, le prétraitement, l’inférence et le classement. Le pic du worker HTTP est mesuré séparément dans le lot 8.
+
+Pour rejouer la comparaison, récupérer le fichier `onnx/vision_model.onnx` de la révision amont ci-dessus. Depuis la racine, lancer la commande avec le Python du projet et un fichier de sortie neuf. Le script contrôle les deux SHA-256 avant mesure.
+
+```powershell
+& $python -m scripts.compare_clip_precision C:/recette/vision_model.onnx C:/recette/clip-precision.json
+```

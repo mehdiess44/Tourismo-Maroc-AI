@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgis/postgis:17-3.5@sha256:01a6a70e41e6c4467c8f55f6063555ed72db2d6662cd0d571040d42eadaeb6f6
+    environment:
+      POSTGRES_DB: tourismo
+      POSTGRES_USER: tourismo
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets:
+      - db_password
+    ports:
+      - "127.0.0.1:${TOURISMO_DB_PORT:-15496}:5432"
+    volumes:
+      - delivery-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U tourismo -d tourismo"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  app:
+    image: ${TOURISMO_IMAGE:?Image immuable requise}
+    environment:
+      TOURISMO_DATABASE_URL_FILE: /run/secrets/api_database_url
+      TOURISMO_REQUIRE_DATABASE: "1"
+    secrets:
+      - api_database_url
+    ports:
+      - "127.0.0.1:${TOURISMO_APP_PORT:-18960}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    user: "65534:65534"
+secrets:
+  db_password:
+    file: ${TOURISMO_DB_PASSWORD_FILE:?Fichier de secret requis}
+  api_database_url:
+    file: ${TOURISMO_API_DATABASE_URL_FILE:?Fichier de secret requis}
+volumes:
+  delivery-db:

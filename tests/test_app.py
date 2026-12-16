@@ -1,5 +1,6 @@
 from copy import deepcopy
 from io import BytesIO
+import json
 
 import pytest
 from fastapi.testclient import TestClient
@@ -13,6 +14,69 @@ client = TestClient(app)
 network = read_json(DATA / "network.json")
 base = {"departure": "bab-mansour", "arrival": "dar-jamai", "day": "2026-11-22",
         "start": "10:00", "hours": 3, "speed": 4, "interests": ["architecture"]}
+
+
+@pytest.mark.parametrize("empty_gallery", [None, {}])
+def test_empty_gallery_is_unavailable_then_recovers_without_restart(monkeypatch, tmp_path, empty_gallery):
+    import onnxruntime
+    from tourismo import vision
+
+    monkeypatch.setattr(vision, "ARTIFACTS", tmp_path)
+    for name in ("TOURISMO_DATABASE_URL", "TOURISMO_DATABASE_URL_FILE", "TOURISMO_REQUIRE_DATABASE"):
+        monkeypatch.delenv(name, raising=False)
+    (tmp_path / "vision.onnx").write_bytes(b"isolated-inference-fixture")
+    gallery = tmp_path / "vision.json"
+    gallery.write_text(json.dumps(empty_gallery), encoding="utf-8")
+    sessions = []
+    def fake_session(*args, **kwargs):
+        sessions.append(object())
+        return sessions[-1]
+    monkeypatch.setattr(onnxruntime, "InferenceSession", fake_session)
+    monkeypatch.setattr(vision, "scores", lambda *args: [0.9])
+    image = BytesIO()
+    Image.new("RGB", (16, 16), "red").save(image, "PNG")
+    isolated = TestClient(app, raise_server_exceptions=False)
+    def send():
+        return isolated.post("/recognitions", data={"kind": "monument"},
+                             files={"photo": ("synthetic.png", image.getvalue(), "image/png")})
+    vision.load_model.cache_clear()
+    try:
+        response = send()
+        assert response.status_code == 200
+        assert response.json() == {"status": "unavailable", "model_version": None, "candidates": []}
+        assert sessions == []
+        assert len(isolated.get("/catalog").json()) == 12
+        gallery.write_text(json.dumps({"labels": ["bab-mansour"], "thresholds": {"monument": 0.8}}), encoding="utf-8")
+        response = send()  # Pas de cache_clear ni de redémarrage après rétablissement.
+        assert response.status_code == 200
+        assert response.json()["status"] == "candidate"
+        assert response.json()["candidates"][0]["id"] == "bab-mansour"
+        assert len(sessions) == 1
+    finally:
+        vision.load_model.cache_clear()
+
+
+def test_recognition_returns_rank_and_loaded_model_version(monkeypatch):
+    from tourismo import vision
+
+    config = {"labels": ["bab-mansour", "heri-es-souani"], "thresholds": {"monument": 0.8},
+              "model_version": "sha256:test"}
+    monkeypatch.setattr(vision, "load_model", lambda: (config, object()))
+    monkeypatch.setattr(vision, "scores", lambda *args: [0.5, 0.9])
+    result = vision.recognize(None, "monument", set(config["labels"]))
+    assert result["model_version"] == config["model_version"]
+    assert [(row["id"], row["rank"]) for row in result["candidates"]] == [
+        ("heri-es-souani", 1), ("bab-mansour", 2)]
+
+
+def test_recognition_handles_missing_onnx(monkeypatch, tmp_path):
+    from tourismo import vision
+
+    monkeypatch.setattr(vision, "ARTIFACTS", tmp_path)
+    (tmp_path / "vision.json").write_text("{}", encoding="utf-8")
+    vision.load_model.cache_clear()
+    assert vision.recognize(None, "monument", set()) == {
+        "status": "unavailable", "model_version": None, "candidates": []}
 
 
 def test_catalog_and_upload():
