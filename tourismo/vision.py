@@ -1,5 +1,6 @@
 from functools import lru_cache
 from hashlib import file_digest
+from math import isfinite
 from io import BytesIO
 from threading import Lock
 
@@ -63,27 +64,35 @@ def scores(image, config, session):
     return output
 
 
-def rank(values, config, kind, eligible, threshold=None):
+def distinct_scores(values, config, eligible):
     best = {}
     for identifier, value in zip(config["labels"], values, strict=True):
+        if not isfinite(value):
+            raise ValueError("Similarité invalide.")
         if identifier in eligible:
             best[identifier] = max(best.get(identifier, float("-inf")), float(value))
-    ordered = sorted(best.items(), key=lambda pair: (-pair[1], pair[0]))
-    threshold = config["thresholds"].get(kind) if threshold is None else threshold
-    state = "candidate" if ordered and threshold is not None and ordered[0][1] >= threshold else "uncertain"
-    return {"status": state, "candidates": [{"id": key, "score": val} for key, val in ordered[:3]]}
+    return sorted(best.items(), key=lambda pair: (-pair[1], pair[0]))
+
+
+def rank(values, config, kind, eligible, threshold=None):
+    ordered = distinct_scores(values, config, eligible)
+    cutoff = config["thresholds"].get(kind) if threshold is None else threshold
+    margin = config.get("margins", {}).get(kind, 0.01)
+    if ordered and cutoff is not None:
+        key, score = ordered[0]
+        if score >= cutoff and (len(ordered) == 1 or score - ordered[1][1] >= margin):
+            return {"status": "candidate", "candidates": [{"id": key, "score": score, "rank": 1}]}
+    return {"status": "uncertain", "candidates": []}
 
 
 def recognize(image, kind, eligible):
-    from onnxruntime.capi.onnxruntime_pybind11_state import InvalidProtobuf, NoSuchFile
-
     with inference_lock:
         try:
             config, session = load_model()
-        except (FileNotFoundError, InvalidProtobuf, NoSuchFile, ValueError):
+            result = rank(scores(image, config, session), config, kind, eligible)
+            result["model_version"] = config["model_version"]
+            return result
+        except Exception:
+            if hasattr(load_model, "cache_clear"):
+                load_model.cache_clear()
             return {"status": "unavailable", "model_version": None, "candidates": []}
-        result = rank(scores(image, config, session), config, kind, eligible)
-        result["model_version"] = config["model_version"]
-        for position, candidate in enumerate(result["candidates"], start=1):
-            candidate["rank"] = position
-        return result

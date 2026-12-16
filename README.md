@@ -26,7 +26,7 @@ Get-FileHash artifacts/vision.onnx,artifacts/vision.json -Algorithm SHA256
 | Fichier | SHA-256 de la configuration testée |
 | --- | --- |
 | artifacts/vision.onnx | 583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299 |
-| artifacts/vision.json | d7fa92bb991efed4f3f22325de02eabb7a49f65eb41531a2bf4438c6dacd1434 |
+| artifacts/vision.json | c8ee0a6dd01d3d7c9692b66ff6cebdc9adbbe01f279bdb4321a1654c7821e3db |
 
 Si un fichier ONNX pèse quelques centaines d’octets, Git LFS doit encore récupérer le binaire. Le téléchargement ciblé évite de récupérer les modèles expérimentaux du lot 4. Vérifier les empreintes avant de poursuivre. Les fichiers LFS de recherche sont nécessaires uniquement pour les essais qui les utilisent explicitement.
 

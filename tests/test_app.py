@@ -66,7 +66,7 @@ def test_recognition_returns_rank_and_loaded_model_version(monkeypatch):
     result = vision.recognize(None, "monument", set(config["labels"]))
     assert result["model_version"] == config["model_version"]
     assert [(row["id"], row["rank"]) for row in result["candidates"]] == [
-        ("heri-es-souani", 1), ("bab-mansour", 2)]
+        ("heri-es-souani", 1)]
 
 
 def test_recognition_handles_missing_onnx(monkeypatch, tmp_path):

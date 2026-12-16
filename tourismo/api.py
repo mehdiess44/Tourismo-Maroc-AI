@@ -55,7 +55,10 @@ def entity(identifier: str):
 @app.post("/recognitions")
 def recognition(kind: Literal["monument", "artisanat"] = Form(), photo: UploadFile = File()):
     try:
-        image = decode(photo.file.read(MAX_BYTES + 1))
+        content = photo.file.read(MAX_BYTES + 1)
+        if len(content) > MAX_BYTES:
+            raise HTTPException(413, "La photo dépasse 5 Mio.")
+        image = decode(content)
     except ValueError as error:
         raise HTTPException(422, str(error)) from error
     finally:

@@ -13,7 +13,7 @@ import onnxruntime
 from PIL import Image, ImageOps
 
 from tourismo.store import DATA, read_json
-from tourismo.vision import preprocess, rank, scores
+from tourismo.vision import distinct_scores, preprocess, scores
 
 PARTITIONS = {"train", "validation", "test"}
 MODELS = ("clip", "resnet50")
@@ -99,11 +99,11 @@ def predictions(rows, directory, config, runtime, eligible):
     result = []
     for row in rows:
         kind = row["kind"]
-        first = rank(scores(image(directory, row), config, runtime), config, kind, eligible[kind])["candidates"][0]
-        if not math.isfinite(first["score"]):
+        label, score = distinct_scores(scores(image(directory, row), config, runtime), config, eligible[kind])[0]
+        if not math.isfinite(score):
             raise ValueError(f"Score non fini : {row['id']}")
         result.append(dict(id=row["id"], group=row["group"], kind=kind,
-                           expected=row["label"], candidate=first["id"], score=first["score"]))
+                           expected=row["label"], candidate=label, score=score))
     return result
 
 
@@ -204,7 +204,7 @@ def train_resnet(train, directory, resnet_path, validation, eligible):
             actual = actual.ravel()
             errors.append(float(np.max(np.abs(expected - actual))))
             kind = row["kind"]
-            first = lambda values: rank(values, config, kind, eligible[kind])["candidates"][0]["id"]
+            first = lambda values: distinct_scores(values, config, eligible[kind])[0][0]
             if first(expected) != first(actual):
                 mismatches.append(row["id"])
     if mismatches:
