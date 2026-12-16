@@ -12,7 +12,7 @@ import numpy as np
 
 from scripts.compare_vision import digest, image, inspect, save, session
 from tourismo.store import ARTIFACTS, DATA, ROOT, read_json
-from tourismo.vision import distinct_scores, preprocess
+from tourismo.vision import distinct_scores, preprocess, rank
 
 
 def gallery(rows, directory, runtime):
@@ -39,8 +39,8 @@ def observe(rows, directory, config, runtime, method):
         scores={k: (float(max(sims[i] for i,x in enumerate(labels) if x==k)) if method=='max' else
                     float(np.mean(sorted([sims[i] for i,x in enumerate(labels) if x==k],reverse=True)[:2])) if method=='top2' else
                     float(prototypes[k]@v)) for k in by}
-        rank=sorted(scores.items(),key=lambda x:(-x[1],x[0])); elapsed=(perf_counter()-start)*1000
-        result.append((row['label'],rank[0][0],rank[0][1],rank[0][1]-rank[1][1],elapsed,row['group']))
+        ranked=sorted(scores.items(),key=lambda x:(-x[1],x[0])); elapsed=(perf_counter()-start)*1000
+        result.append((row['label'],ranked[0][0],ranked[0][1],ranked[0][1]-ranked[1][1],elapsed,row['group']))
     return result
 
 
@@ -76,6 +76,13 @@ def main():
         cfg['ranking']=winner; cfg['thresholds']={'monument':variants[winner]['threshold']}; cfg['margins']={'monument':variants[winner]['margin']}; save(gal,cfg)
         lock_data=dict(hashes,gallery=digest(gal),ranking=winner,parameters=variants[winner],code='uncommitted-pre-freeze'); save(lock,lock_data); save(out/'validation.json',variants)
         print(json.dumps({'train':len(train),'validation':len(val),'labels':sorted(labels),'variants':variants,'winner':winner},indent=2)); return
-    assert read_json(lock)['gallery']==digest(gal), 'gel invalide'; raise NotImplementedError('évaluation gelée à finaliser')
+    frozen=read_json(lock)
+    if frozen.get('test_started'): raise ValueError('Passe test déjà consommée.')
+    if frozen.get('gallery')!=digest(gal) or frozen.get('model')!=digest(model): raise ValueError('Gel invalide.')
+    frozen['test_started']=True; save(lock,frozen)
+    config=read_json(gal); test=[r for r in rows if r['partition']=='test']; obs=observe(test,a.images,config,rt,config['ranking'])
+    t=config['thresholds']['monument']; m=config['margins']['monument']; report=metrics(obs,labels,t,m)
+    times=sorted(r[4] for r in obs); report.update(groups=len({r['group'] for r in test}),median_ms=median(times),p95_ms=times[ceil(.95*len(times))-1],hashes=frozen)
+    save(out/'test.json',report)
 
 if __name__=='__main__': main()

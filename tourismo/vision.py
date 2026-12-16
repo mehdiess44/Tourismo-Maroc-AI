@@ -78,6 +78,16 @@ def rank(values, config, kind, eligible, threshold=None):
     ordered = distinct_scores(values, config, eligible)
     cutoff = config["thresholds"].get(kind) if threshold is None else threshold
     margin = config.get("margins", {}).get(kind, 0.01)
+    if config.get("ranking") == "top2":
+        import numpy as np
+        refs = np.asarray(values, dtype="float32")
+        labels = config["labels"]
+        grouped = {}
+        for label, value in zip(labels, refs, strict=True):
+            if label in eligible:
+                grouped.setdefault(label, []).append(float(value))
+        ordered = sorted(((label, sum(sorted(v, reverse=True)[:2]) / min(2, len(v)))
+                          for label, v in grouped.items()), key=lambda pair: (-pair[1], pair[0]))
     if ordered and cutoff is not None:
         key, score = ordered[0]
         if score >= cutoff and (len(ordered) == 1 or score - ordered[1][1] >= max(margin, 1e-12)):
@@ -89,6 +99,11 @@ def recognize(image, kind, eligible):
     with inference_lock:
         try:
             config, session = load_model()
+            candidate_gallery = ARTIFACTS / "vision-candidate.json"
+            if candidate_gallery.is_file():
+                candidate = read_json(candidate_gallery)
+                candidate["model_version"] = config.get("model_version")
+                config = candidate
             result = rank(scores(image, config, session), config, kind, eligible)
             result["model_version"] = config["model_version"]
             return result
