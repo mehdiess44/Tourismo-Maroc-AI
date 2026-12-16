@@ -2,7 +2,7 @@
 
 La [recette locale Docker et PostGIS](docs/recette-locale.md) explique comment construire l’image, vérifier les artefacts, importer le catalogue et tester la restauration. Le guide ci-dessous décrit aussi le lancement natif de React et Streamlit sous Windows.
 
-Explorez 8 monuments et 4 familles artisanales, ouvrez les sources des fiches et calculez une promenade à pied. La reconnaissance photo sur CPU propose des candidats pour Bab Mansour et Héri es-Souani. Le catalogue manuel donne accès aux 12 fiches.
+Explorez 8 monuments et 4 familles artisanales, ouvrez les sources des fiches et calculez une promenade à pied. Le pilote CPU propose au plus une fiche pour Bab Mansour ou Héri es-Souani. Les objectifs de couverture restent hors de portée sur le test actuel. Voir [les mesures](docs/vision-evaluation.md), [le contrat v1](docs/api-v1.md) et [la livraison backend](docs/backend-delivery.md). Le catalogue manuel donne accès aux 12 fiches.
 
 Ce guide décrit l’installation locale sous Windows avec PowerShell. La remise rassemble les versions testées, les preuves et l’état des deux clients. [Rapport de remise](docs/lot-8-remise.md) · [Contrat de l’API](docs/lot-8-api.md) · [Restauration PostGIS](docs/lot-8-restauration.md)
 
