@@ -1,0 +1,3236 @@
+{
+ "new/dar-jamai/commons-116871948": {
+  "hash": "eed56340a62a68fa16547b6292bf04f0cd3793c32e26f99775e7c6619ccc7472",
+  "number": 1,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-32377711": {
+  "hash": "68bf769a3662e4e4ade952452ecee4c5e02e1cc7b00c5e76658d8cbbf7e9cc21",
+  "number": 14,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-3800678": {
+  "hash": "c071b628df15801a4bbf1cb13dc19fea81672b2df4d8f0000cbebf69ff1f5f24",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-3789045": {
+  "hash": "ba6d656ffc39d7016956c6cb367aad7c5d73d919679140f73aae3df1768d8d89",
+  "number": 20,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-62785827": {
+  "hash": "88408ecb5dbbc322f2c597c7966451afde6f7bd35292165d4ccb64722c62fc42",
+  "number": 33,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-48628391": {
+  "hash": "d6d6d29c59155fb58fc5c9d45d32d955720c2265b256eb1a212d90e3e7c28155",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-108838581": {
+  "hash": "9f4d3707f3071b583ff6d3a281959562f97508ce29655b6f82b7e7b06cedfed6",
+  "number": 2,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-82675919": {
+  "hash": "00b7fe41a239061633eed8b40b789da0210501f98ce649a7b2b2c779a26aef3c",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-24200452": {
+  "hash": "62ab86f89d28db389d90a44bbfdad9cf9c780ff510008c0dee91e216875b3c4d",
+  "number": 8,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-84829221": {
+  "hash": "2c2a9aafd3a00afa54b35ec4917d41684c7d0570badb43a4f41d1672a58b4b2a",
+  "number": 25,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/agdal/commons-92861176": {
+  "hash": "8e2a22267f9bb23dfa018f2023bb37a26a17132afd2870da1fb210ee15e4c27b",
+  "number": 18,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-612813": {
+  "hash": "3e9acc35941dda7b59a2198d34915076f8db4212833efb7a82d943edbc18e02f",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-3789658": {
+  "hash": "45867aeb2264acc1bf73d6724207beec17fc6ba8a63bb07d2c5411fd0b7207e1",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-3788390": {
+  "hash": "9a36cfc82548ad751a51ea9cb1009f09d293a9859467b99991c9426dfd4e1159",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-73912441": {
+  "hash": "23071275472b2e4e085376ce804fd8f3ebfed44154e103d1c07e831806099248",
+  "number": 12,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-82679555": {
+  "hash": "63d288997e238c33153a123496f322d454d8b1949b0605544d752aac079ee445",
+  "number": 8,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-82624555": {
+  "hash": "5f0067dcef621fe0bc71fa3e93fcc9edcec5468bf92407c79af231448e178ef4",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-48640201": {
+  "hash": "79a96f8420ea21595ff42ba584d350711a77d3ab7f4a45e74312544937e00153",
+  "number": 17,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-92861714": {
+  "hash": "33540c0be00cd402cacabd40c191ef12b393f0960d0ca403dd53af48fbe38245",
+  "number": 19,
+  "status": "duplicate",
+  "label": "agdal",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/bou-inania/commons-54924706": {
+  "hash": "268ac14764832243a869c4b082e85bc7d8742836f02be9120fbd19d6214e756e",
+  "number": 22,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-104483451": {
+  "hash": "58091f2e3915fca61019ac9da5520307001e356fddcd8fa5287462eee2dd23bd",
+  "number": 1,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-25579363": {
+  "hash": "6d84a494f988d265910f1e67385611d9b146b3e89893833d93aa583951b73992",
+  "number": 2,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-57325357": {
+  "hash": "b06ccdffea0e008ca0eca64420e2a74469bb549ed62e17c2fca1c001829daa92",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-92860328": {
+  "hash": "4b1d950ac1f6b833327204bdf942ea8a8a52ecc8cdefebd4ecf548c7abc8b7b3",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883454": {
+  "hash": "533cf6c17e995064454489e92b906c7f8bdaa6860eb9b74bd872fd3194c9bea8",
+  "number": 21,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-204062917": {
+  "hash": "4591f1b9c98f55a82fdb97b8f8674a0214704912e41653f9f0453209575656f7",
+  "number": 12,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-48838631": {
+  "hash": "24c38c3cbb3914f8cf84809a0a21b9a2a90ee75c77cfbc7393d7cfc87588aa50",
+  "number": 8,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-86120917": {
+  "hash": "a7508af681c4d3f7d76e8833adc325b46926dfa8769c548ab33e7f09bebf52ab",
+  "number": 25,
+  "status": "duplicate",
+  "label": "bou-inania",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/moulay-ismail/commons-27811562": {
+  "hash": "b99b49cc13450c98f290f28bdb0782c2e8805d3b6a5eef04154de28b8717eb53",
+  "number": 9,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-83231775": {
+  "hash": "cd0ff1d979c3d077e4931162227b1250602daa2c85f7339bc3f2a37434e2de07",
+  "number": 10,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/unknown/commons-141773085": {
+  "hash": "4f2c12352ab90f6dabd7bf8c40c859224f28a796608971f25c9453ce74fd559b",
+  "number": 3,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-97168032": {
+  "hash": "73f307f8c78a4d86a66984527c7ea0acc3df1fcf7782891c678de9285e9ed046",
+  "number": 12,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92861275": {
+  "hash": "67e68a379f453e1e1fe218381e02fd686ddd150f0a3d5e8ee36c991767f53123",
+  "number": 15,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-35948699": {
+  "hash": "a40eb794eef6070c7391ef3ee791078709eda6cba3f73c36e2f8efb5553f797a",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-110086942": {
+  "hash": "739227b3c6ad12b55a4742218499c0b3bc096c4929faab2a6ab931b7a7fc027f",
+  "number": 1,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-95681891": {
+  "hash": "9c59fb9ffc8cfd50b3d803c9a61b9573d29b2c73e221ed0d8903fdb52447eff6",
+  "number": 34,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-62178623": {
+  "hash": "863e026eecddbea6a6a6be9f9c41e7738c4830867698cfd677c92cd01367a0e4",
+  "number": 32,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-104483431": {
+  "hash": "92da236513be28bc0e61602596564e5f3ae9f6e355d2e48f70eaa2c12bd0a2d6",
+  "number": 1,
+  "status": "duplicate",
+  "label": "bab-mansour",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/unknown/commons-57753575": {
+  "hash": "af285c8a1ae2b885fbfbbb9482889b46c8472ea6775cddcf84ebaacbf9a907d0",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/dar-jamai/commons-117864323": {
+  "hash": "ce35481a4fe3591fb1c4634a2e6ded5df6c57a38195788e86272f644b796d8e0",
+  "number": 2,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-5392350": {
+  "hash": "cd13d24d4bada59a6937ba536a6e79d5dc9acef7e53ec4b681658db8b0d731a6",
+  "number": 20,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-92860630": {
+  "hash": "7e9442551d63a12bf97cbf331927c95cd0bee63739c3fd68c1a6862377be8ed9",
+  "number": 17,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-134298251": {
+  "hash": "b09f1b5aba941de3c9ccff372e71b24a1ca6d13a8866e6a3c0c06651ff84099e",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-5392444": {
+  "hash": "110eaf89e91fadbdab503d7d00b7f90d68ce3585d6f352d5e78c5f5ef2ff213d",
+  "number": 19,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-92840538": {
+  "hash": "53b43c1394089426351fefe06046299f69f289469fde0d9a8f968fa0c622184c",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-23502779": {
+  "hash": "97f1e7e45e1283180d1126baeb114e88c10c81a7174e8e45428eb9c44792b02d",
+  "number": 9,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-82675920": {
+  "hash": "cd323d721e81ce8d274134c8b969cdc1a3167908f2126024ad0e5c4924b5c701",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-153178789": {
+  "hash": "c0a74a9abf6aac1d3912592b446ab1542f777086ccb2390b0c78633fc85b1fa5",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-12155716": {
+  "hash": "3cbda097bb78dd7765d04887d32bde69ad338aa7a5f1f3b1f40a186a1f7bc983",
+  "number": 2,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-87236827": {
+  "hash": "10896e5e6eddf59948fdd2606a26cfff2c27da1720ee9bf2c52c40ffa275527b",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-108794394": {
+  "hash": "7a46df3caff12ae6401c35fb9433b2f0f43a81641327a1437fa35bf1c68a7c52",
+  "number": 2,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-55033177": {
+  "hash": "4bd1380fc1c3cab245ef91353b4d7f239c89a2ba36a7c4d70ad2145d2c07605c",
+  "number": 22,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-93488126": {
+  "hash": "de75b07326bc4a1a9b7806104fd2f247101216fc7989a82c3d5cd6c73c5ecfd9",
+  "number": 19,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-157451061": {
+  "hash": "1c84c9016f1c6cd9513fbd43a3ffcdd1cec2913b724b3b2cda519905154f1c96",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-97165442": {
+  "hash": "18ec0bf35ee4b29e7d5fc3b59e09cfa23e19c1701f222462120190b87b3f12db",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-89148754": {
+  "hash": "10b8b6abd8140ed5fb6b820517475d60a4d0adfab9e05c717d7e1b8da6f74bdb",
+  "number": 13,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-167266609": {
+  "hash": "bca2ffb746b13bb8a97a3b851dfcdc04bbee9ac3e25a0d863c0d6b6e6b605598",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-82416164": {
+  "hash": "54e6ccdaedc9e7563e86f6c442d4947fc7761314bb417ea536bddb6260a58f38",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-93696110": {
+  "hash": "cc55b4e937f6b67b17370ab6acfbf3a8f5f03419a7099007824b7169424e06dc",
+  "number": 30,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-93696086": {
+  "hash": "80af9238a4d5c666640a0e2d5d0b96aa30bf0df4490e9d87dc0136db52352e9d",
+  "number": 46,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-57733112": {
+  "hash": "547720928a28a45a2325834245e8083d9ccbb6077c5595495f387017738b27d0",
+  "number": 8,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/unknown/commons-178802712": {
+  "hash": "0d73bb99e2a3917c8002218893a4b4b22e0b8092999201cdc72057f65c6aa5c6",
+  "number": 8,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-92860312": {
+  "hash": "b2af7c4b73319a746a13e8d7f723a48441c96bdcf41908d81773e0e1ecec8d0d",
+  "number": 9,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-27744624": {
+  "hash": "3cb4b5d27387208e181743f77ab6f4653b5abc82473cadbcd36a23c931f461f4",
+  "number": 9,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-93696259": {
+  "hash": "59df6e1d05f969cfdae95a09650e930b3dc0a2d4cfc2e57f3b30ca6d2de8d7fe",
+  "number": 29,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-165069134": {
+  "hash": "f7a75170e257295774c6f20352fcff18b9e473b8e3a53490ff89beb12502b186",
+  "number": 5,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-92040489": {
+  "hash": "5df233537a35058e2c5e30a87bfbe9d203fc78c2d89178120078a5390d574b1d",
+  "number": 27,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-125508553": {
+  "hash": "df72b949f6de65741e76675559a2270a3dfabb2f4f6bad4a02f4163c4b0c24e2",
+  "number": 4,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-mansour/commons-85686979": {
+  "hash": "156d22eb055576343a712017fc9dc802a81fe5a50b5c24edc8bb85cbcd75266a",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-108832875": {
+  "hash": "457b84bf15ecd5e65f3e051c5f929cab700a695b3415544854b71dda4e4042b9",
+  "number": 1,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/dar-jamai/commons-89401533": {
+  "hash": "5473bf5aeebb2d5f82d92f94eed4e4eead7086ac24256ecca37d36bb3b9cc258",
+  "number": 14,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-52129772": {
+  "hash": "66584e75819eb7cabf0416e551b3f7a39f8c494b5a9cff4d944ab24bc42bebfb",
+  "number": 19,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-77170418": {
+  "hash": "408c7f51c1e487dae33115cdf5dd84efa70789a57aa47fda84eb1d074d8fd258",
+  "number": 9,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-95866040": {
+  "hash": "5f9f83cde68773791bdc3b2edfb35ded62684bfa8d94ad276ca7230104d08997",
+  "number": 35,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-38945606": {
+  "hash": "1bcdabb3d6ec269d9a3851b9640507fec8b035cea275eb17f27413b03c87ef2a",
+  "number": 17,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-mansour/commons-48496264": {
+  "hash": "9b77815e41517fafccaf45f534f15e7b2b636b259dab42f100d19ec0d1915057",
+  "number": 5,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/unknown/commons-157621855": {
+  "hash": "94a6053d432e845135229fa0cc74f55bb5ac6118138bc4c3c1840728e763bc31",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-82675913": {
+  "hash": "304eff786a5f484f7d2e0596eac57405aacc24114afea97c53f6c10394100043",
+  "number": 5,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883429": {
+  "hash": "60f56892d9d49a1d064ef3ae67f0d75caa6e34840a1e1f7f1d8aa9b6d9f5da79",
+  "number": 17,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-57733130": {
+  "hash": "75c480d1c0a553457a90ed1471676806dd84051b8e6ec493283c014e311675a3",
+  "number": 21,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-87236837": {
+  "hash": "ef25aa56bfe39a0e07b99b19ca3e1fb6943b994506f8e9b6ad12507e1566273a",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-82564133": {
+  "hash": "ae0abee84cfcbbaed75860811ed7851945f8a8e66ab788cd4f0a2625029768fd",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-92860580": {
+  "hash": "f99b8cc0d20a25af38eeb205361052fc13b6b108b76b9c1bac8f788bd2ec74e3",
+  "number": 44,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-92882418": {
+  "hash": "41867d98fd877f44ec3a305b67c52a04da787ede7ef06abda6cc5005dbfde94b",
+  "number": 17,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/unknown/commons-83308818": {
+  "hash": "d4a11abb3ec234a753133ee93e4f5674ea144db7389bbd306ee50833961795a6",
+  "number": 14,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/dar-jamai/commons-82624561": {
+  "hash": "5c685fa8ef6f4b7841892302f80a55a648ecbebbe545d99efabc7d50c1b20263",
+  "number": 12,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-93696066": {
+  "hash": "44b4d56b86eab5ee295735a758b2c2729150018cd365196ed709b92676a43c40",
+  "number": 27,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-82416165": {
+  "hash": "1f47b69b4c8f4df2996ab45ef14007204b6c9e1d36388e01d6d548feadf9f60f",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-97124597": {
+  "hash": "21aa353a95ea24b34779d8e92992159b32889638a9354fde8189fb701750c0a5",
+  "number": 38,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-35766787": {
+  "hash": "6202af4897fadeb19ebdaae21b64cf94b11f9ee315f9a739d7caf53062825dbf",
+  "number": 12,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-89402098": {
+  "hash": "0c03eab420d13afeec3d85555b6abfe67e2bff281c1cdf7640808a2768389e16",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-153179185": {
+  "hash": "9ed5a764df145d794749d31bd723aefe1d128d6c6fce5a21ba1b313a1dcb8991",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-93696181": {
+  "hash": "8ae318085bc6dc749b5dffaa7b5ffacfc6fe9439b22d9fb5527d564e38bc8dc5",
+  "number": 28,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-87236828": {
+  "hash": "2547bd3f27adf6cb3a393a05bff6753b731d2a660c2260fce4aea4f0d9832e0f",
+  "number": 14,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-17155636": {
+  "hash": "3d11fde5dba8135bdab572544c42acb37d193ab3a45c1f1a530aea438d72b0eb",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-92860530": {
+  "hash": "16c24e65da09a2997f09034c6ef24b743b1e3d1e08fa187eeeacc22db54bcd90",
+  "number": 41,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-32229491": {
+  "hash": "ec2a879816178394415774b3e8e8e1eaa009121c4bba7bb90c75f2762161fcf0",
+  "number": 3,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/commons-27744643": {
+  "hash": "07663a364cb24998cfb3b3277ed505aaa26736fdc862e8f17db5fdc11d128ede",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-153493022": {
+  "hash": "2cc82d28c422c48fd708c0f5e3d03d67ab690bbda4214162c04cf80b481fe2da",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/agdal/commons-82416168": {
+  "hash": "009e320cf99471f345c7b1d08dc24fdb452d7a9a6af9f37b9aeeadabc012239c",
+  "number": 12,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-93488217": {
+  "hash": "365407e96c6bb9bbac748ce3dd8cc90b24f77e30e2e06bffffca2c0f77b7a51d",
+  "number": 28,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-51693540": {
+  "hash": "35f45a584897f3a27ca4050871f5dbf0dc65159e84d65649fae8a3bcfbee3fd5",
+  "number": 18,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-mansour/commons-72839415": {
+  "hash": "73a14cf3275c323d5f9b2d91c8aa587544770d64e4f394bf20e40254252cd9c0",
+  "number": 9,
+  "status": "duplicate",
+  "label": "bab-mansour",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/dar-jamai/commons-92883436": {
+  "hash": "881f7810ceb1a9be11d2c34b73517a7801735ecfd55d89c713a5fb56a22611af",
+  "number": 18,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-193196482": {
+  "hash": "314ebfacadcaf11172fa9786967917daaf8a224280f477635ea801f0c76aed05",
+  "number": 8,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/agdal/commons-87236831": {
+  "hash": "1d547f6fb9a040013bfef8504d45ca79bc1a41bbcd6d416f9a5ee245d220297b",
+  "number": 15,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-103327010": {
+  "hash": "34f3bc49b700234f3149b76899177ad862887570beefd0cd4f6f022264b09d8d",
+  "number": 1,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-92860250": {
+  "hash": "b2b2a595435af1e2fa28c41e20091f432e9e41aa18bc354b0b6d3a116737f235",
+  "number": 34,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-92840535": {
+  "hash": "5ffe601604b84dd655c330af12b5028560de2974b96cce4ee8363be2a00bc3d1",
+  "number": 15,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/commons-153179687": {
+  "hash": "f2e3f206e826181fd3442170345f006b0347f14787671f0a83ec919d2cda4b7c",
+  "number": 7,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-193205432": {
+  "hash": "ce261faeeadd3219b602706f07fabe95829a5b8402793368db6216714fa51dc5",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/bou-inania/commons-24519365": {
+  "hash": "46d018a0977951d74f7261447e566b6a0477021033307f741fd6bfe5527156d8",
+  "number": 15,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-57732950": {
+  "hash": "b605dbf4d678546e87e2a8419a6c3aad55dc16f88f7400a0bdefe5036198abd9",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-85686981": {
+  "hash": "103be51fc7635da2e390e63fea771849a00856ec30069b3108da639cfac832eb",
+  "number": 12,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/commons-92883448": {
+  "hash": "74f22ccddc011e3f63b6ccc91869dbb6976d1d36b188c6534d281591a950ef72",
+  "number": 20,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-97730237": {
+  "hash": "c326e2a18ec0111cb56448056d8a078afb94626224e47b26da02e95a7f0399e9",
+  "number": 32,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-152650813": {
+  "hash": "d9eefac61a733bc51421c541279e4e0bb5b16bbaa048985658911377f2cef192",
+  "number": 8,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-27744633": {
+  "hash": "f81550f18a06e3c62b449f595ff71b8fe2f2e70a00a2d29115bef5353d4a9302",
+  "number": 8,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-57733046": {
+  "hash": "524fe21575a5ed8eb58b7fb4be6e12d9eb77c5ee020f76677c04f6c6ee6f8f9e",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-153178211": {
+  "hash": "c8885f963f1211745e33b26f5207212f5ff4f72f2090a5eaf9657ae5ed3dc465",
+  "number": 3,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-66904459": {
+  "hash": "7bbefc18c53b0e92a3d5a95254f4444d2d4659e599b46c120e22a4c29505086d",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-3789064": {
+  "hash": "7f9b4eb0411bad3af3abe4f190f560fdaaa144aa563a1efc535bed31ffdcef52",
+  "number": 21,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-92861166": {
+  "hash": "660bf126974dad74659253174ae83f01060d077a9b912b92424b643b3a36efcd",
+  "number": 45,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-92882419": {
+  "hash": "8c4044ebca316d4ff89d90e377c22ce241a44de5ebc583582078fcd855b6cf18",
+  "number": 18,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/commons-92883428": {
+  "hash": "c00d8721f3fa374dabd2f06c98f99b341a901a2988507bc9f543249ca6809558",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-95710811": {
+  "hash": "95e52d1ad1ac2a1750ecc4bc48c1082e065b647b74c9c001f25e929eee614835",
+  "number": 31,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-134298244": {
+  "hash": "84fd101db58745663e118f688a43431c154057e3e9e722e1c40ad91a380f6818",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-2995092": {
+  "hash": "516516515c86c01359eb236621ad364f514da40a62a81214c637bcc572714a2a",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/commons-92840529": {
+  "hash": "8279a4601face1ff7cd8514e96197e32c780221f94c0b9c06d57c8e2cdb21b9d",
+  "number": 14,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-153179090": {
+  "hash": "44d3e699a08513df987559ec1a693b6df75611c05d178dd86fea3fde9220b7bf",
+  "number": 5,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-148657274": {
+  "hash": "13d5dad6d06370a30f6bbfdd45d7ffcd86f42cddbf2dcb608fc1cc3db03c2e76",
+  "number": 3,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-95681890": {
+  "hash": "05ef38dc17cb931062c0907e9fabd03d69fc52cd37e23eca46e4fbffadf2fb70",
+  "number": 33,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-92860538": {
+  "hash": "df68817fa1cbef8aa6e5eea766a9ae070c099cb5cb8a136873c4965184a8f12a",
+  "number": 42,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883437": {
+  "hash": "9bfe57126ded6f3beebc930ce4c13b33d92c98903b74ca71239a599833d00e88",
+  "number": 19,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-112454091": {
+  "hash": "aae311e3adbe23dbe81c6259409a71070b8634bcbffca02af380df58fb456ab7",
+  "number": 1,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-20102178": {
+  "hash": "24a938dbe311f9fbe6c8bb03a95a8e6923e7d919597a0db683f10827e369bbd1",
+  "number": 14,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-32179900": {
+  "hash": "a6977b686f5b7b40c06c5dfb9adad9b83902e4cbb6f509782282bb6a61ad494e",
+  "number": 11,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-51907484": {
+  "hash": "5bffd8d63a75023f6657d5972e24aae3fd63c16078207e42a8e8395832e11cf9",
+  "number": 18,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-93696093": {
+  "hash": "0cf85d3a99dc8c85bd62ea31d50869ef26cf438a89a591412336c011702b259e",
+  "number": 29,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-108465389": {
+  "hash": "828e5f930722e5bdba7647bcf2a6b879c8fca833a361aa827a488f7c8f0cee6f",
+  "number": 3,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-202123996": {
+  "hash": "075a7900097a5c83173deb96df875ef46ef0cc9a41f0b3e1fc1a5f8761c9a6ee",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-92040459": {
+  "hash": "60ebb42420eb1ed88adc5a8ca255fbc4e229ccd1839aec803c7873a1ba24a068",
+  "number": 26,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-24519433": {
+  "hash": "83bfe464be313ad99102504ecb6c9cf52bb48438a3376617a79f08d6cfc9feb6",
+  "number": 6,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-23556016": {
+  "hash": "c9dd19df629eed8183baf0b6c3a2705b3d868f4a5d7df67910fa1da23c2458d3",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-95866041": {
+  "hash": "336e5c8d4adffe4d7f9a020570f9c0b6fd9e83b44b52d155e72aa02176fa2799",
+  "number": 36,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-23556027": {
+  "hash": "e1e4f342dbe664478a2ad034df199c7ecf33265e86ec54ccc59221ef13b9b3d9",
+  "number": 5,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-32377715": {
+  "hash": "79166868613c8b785169ffd339ac16d4c3225ea1bfab52dae832136c592a48bc",
+  "number": 15,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-96197287": {
+  "hash": "3e005d1f08fb94a0361d24f7bddd4344de5e4216df7fce111eb88d7e70816c12",
+  "number": 37,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-58861430": {
+  "hash": "2b2b7fc79ea9df1925f94ed9afb73cf6a157cbff2006021ea046178c5c2fdd09",
+  "number": 29,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-84829215": {
+  "hash": "c2bf6d3d15a272bc42ecb9b12528e3d0c227c91342f290f3781d87701ec5e29a",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/bou-inania/commons-153870712": {
+  "hash": "3aeccb57aa1428c6fb52d7a400a7d7c7092fe1a6b496ba77604311dc6599a515",
+  "number": 12,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-5392541": {
+  "hash": "d29fa019cb72f2ad76b89df7bce9509416a6be16445143f9d25e083a91f11a24",
+  "number": 21,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-165730653": {
+  "hash": "734517e1f4452272c13e92bbe87e8cd8ea9ac1dd9d18bf54c9d4cc44885ab7ef",
+  "number": 5,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-134298247": {
+  "hash": "fbfbe39bf4bab268ee05342c864a84eed55a1a8333d74e117ebebc9427460048",
+  "number": 5,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-92860517": {
+  "hash": "2bea98c9537aa42e1e89f52518b7a338fe429bfef013257667c806061b10b4d3",
+  "number": 40,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-57733148": {
+  "hash": "a87782b59c9578f1fff5e1ac0582b0d3a121f3b537b4571f31a67cb8e25392a8",
+  "number": 22,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-95681888": {
+  "hash": "75ae3b2529f42a5ebcb5735849b6a530556daaecb7ac4011b7476cb1796608d3",
+  "number": 32,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-38944903": {
+  "hash": "89f6a9cc5dd0c70101c28aeea796dc8966251680ccff392e899481fdc87f328e",
+  "number": 14,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-193201777": {
+  "hash": "267507dae3f02af401cabde7e12ba9ccd5949ae6aff487a78fb3c5d751816612",
+  "number": 9,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-25290445": {
+  "hash": "95afac5e91919d325ff44a6f23db2275de074749428085ea4d5b47ed1da8a527",
+  "number": 16,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-57732982": {
+  "hash": "89cbaa5b47ff2b4f7b2a84be16e73735aa80525056bab19db3124da217ae5f05",
+  "number": 28,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-93987965": {
+  "hash": "0de9ec639ea77ebebd28314fc92a190a99d747af5f6f94c41d83ed51bfcf6f38",
+  "number": 30,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/bou-inania/commons-153043701": {
+  "hash": "866ed2e8f328392e0d9a061420ba6103d49b0a43f41582bce2e37a05c5821305",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-27741214": {
+  "hash": "5f85c1e4bc2ad7b4b807083bdfa14d86bdb30986d5042b4956c4331a20e42e81",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-165730906": {
+  "hash": "cc2b01a06ed43ed8bf0a2022b2d5b46481905f196c4ad1389ec81e488be505f4",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-134298249": {
+  "hash": "c7e6bac6ad932da26feea168fb3d39fd7971e20c4b3fb666bf89bf0d58def895",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-92860566": {
+  "hash": "efe9ac2f03e4a63949ad840b79eb31f5d77ad7539493f7726d7ce960805cdff9",
+  "number": 43,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/commons-90586557": {
+  "hash": "70bbaa92669c5b772dc6ccfd15668f04c87828d896712f655e1ccd708130e794",
+  "number": 26,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/bou-inania/commons-95681886": {
+  "hash": "4f3b274a6ebb29ad57cb081e6c01d1fae4ed2cfe960da94e5071fdf8970b0d2c",
+  "number": 31,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-108465317": {
+  "hash": "1f7e585395ba8e25dc5e7182eeb6e172d2825bfa42541e4eea911c4125ca318a",
+  "number": 2,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-25290503": {
+  "hash": "02f2362946bd4f96b40534f1abf0ccd2d926e7720ded93891b55df422168be9c",
+  "number": 17,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-58861464": {
+  "hash": "a47a1896f60fab9c4a8164c567ba2eeb00963673e55f518e165b0b835d09c4c4",
+  "number": 31,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-152922073": {
+  "hash": "5f97ceeab6b6da9aa76805402f21c02f08a998235497b5f41d3055a915b61f4c",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-5392487": {
+  "hash": "05e44f9bc04022e5e8d414523e9133a8f04f1dc1108091a55df792f68f28f85f",
+  "number": 20,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-134298242": {
+  "hash": "64dfebd1c7701e4795303cd6a949c0d0d4eeac7be55bc1ecceaeffa48c96b638",
+  "number": 3,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-92860479": {
+  "hash": "78a2803ecc556ceb0c47e04eb4d7cb18e41b7695a5f4b3289e1a7d732a3e37bb",
+  "number": 38,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-25298330": {
+  "hash": "66ed1c655fc99a115e12ace9e0a0fdcbfeba50ce1bd159272c41ea96b4481b99",
+  "number": 19,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-38945073": {
+  "hash": "2b9fc31ea8116870f9224bb64310bc40876ce1e6a119c01803982c47d44b601c",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-152651602": {
+  "hash": "72dc4cec4b65d388ac44248594219c2f3bc1f60b25d51a13ed6cf805f325f6a0",
+  "number": 9,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/moulay-ismail/commons-57732958": {
+  "hash": "48077a36de3a93109f64a0b96008c063f062e9b06c1c4ba1760a2d6dde506df9",
+  "number": 25,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-25290585": {
+  "hash": "297fb0ee0f0f0c4ed98d1fdc9be967116c9441551d5a1c507ae27826645192b6",
+  "number": 18,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-92860428": {
+  "hash": "3acfa4248428696fa93c275bf879750f14441465ed9532e9fe51296fd74b438e",
+  "number": 36,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-58861444": {
+  "hash": "54d1e8e7145de8f4554f9974bf2e40bb4f35f1757cdfeb5a61aa220df06bd956",
+  "number": 30,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-92860446": {
+  "hash": "d4290906913077b7768a74d904a59e1ca6047eb75b8a333d087e5ffc2a53bacb",
+  "number": 37,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-38944991": {
+  "hash": "04820427e0581d2b28dc37f4ea97e8ffd1442efb97806573070b56a1753e0260",
+  "number": 15,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-57732972": {
+  "hash": "afcd5da366ee755db78ef46687bdf2947745d6e9f0fa3f099965f7aeba66a0f8",
+  "number": 27,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-92860341": {
+  "hash": "bff74e22afe7b1747748746860ed99636304d7eda06602dab5ba95fe4fb6f4f6",
+  "number": 35,
+  "status": "quarantine",
+  "label": "moulay-ismail",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/moulay-ismail/commons-55033187": {
+  "hash": "30e3db531c8e50c3a85245fec82850491f325c28a435d009455fcfa93cf47f93",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-92860507": {
+  "hash": "c8e4c179a626097693ecdb2309eec2fb7779fbae765be3e53bebeba099bbf369",
+  "number": 39,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/moulay-ismail/commons-57732962": {
+  "hash": "523003ea8219eb8bd2eb483f173f18865689322a465848d01c7b1c4c6e7a0985",
+  "number": 26,
+  "status": "approved_automatic",
+  "label": "moulay-ismail",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-116871936": {
+  "hash": "5b3ef28de5c295629e25ec56138de2502557434dfad419a183229f4d8c3142b4",
+  "number": 3,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-82231173": {
+  "hash": "84b920d12e3d3164788ba5c436c4f5ca46cd0f1944a4e59ab42dad912a03181c",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-82624573": {
+  "hash": "0bbae0a78acef5257417fa15b0460c341d3ddaf4cd0561c558da79134ce1dd55",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-202371461": {
+  "hash": "0768333f4665ec97dc25ea154aa1b9e624c244f338b838ab335b973d182f0d25",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-153876139": {
+  "hash": "10fffa21ee71d444fde5ab5cbbb0eadc3f7afb3987a2c431372719245df712ed",
+  "number": 5,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-137900713": {
+  "hash": "5070639477b2a49ea776c36b1c74f4851fe1274edbf44c43d3f5fb68f69bf179",
+  "number": 1,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-111723136": {
+  "hash": "fa431464d51b20a1e9fa0639af0df50ad593f4de3b0749e061187f92602fc79d",
+  "number": 2,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-153876123": {
+  "hash": "8cc20092f2f08f08c9f014e59e63550c4bc6a717c0b6288f2b49d30a0cbdea53",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-137900727": {
+  "hash": "39f6ea293c9bd72e1fe631f18a8ae9f920c8fa93e1831c4a59782c71574639f7",
+  "number": 2,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-165068290": {
+  "hash": "e3a5fbe566a23516ac951e7c600609595d22cfb2a003e81f67689a6817886dba",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-137900740": {
+  "hash": "1ea440c144873cb0fd211c9955f4c3f1519042dad6ad121b0afc4bd858d08faa",
+  "number": 3,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-82105175": {
+  "hash": "a9b6a095649f0c239fca7c30f774ba82583d8cde6597269d4fb0f8d2d1e9bd48",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883441": {
+  "hash": "f9a073a250e846b1c9f0b2ffa860ef89d664eb8207fc6c2e78eed2b930844ff9",
+  "number": 28,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/commons-3789957": {
+  "hash": "906f9bacf1bb8c01b018df29c154a3f146a4d73c88ea34617cc26007c233b6e0",
+  "number": 5,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-165069087": {
+  "hash": "0942974b42a9a1c202a5355dfc82f22869c38c7237dc7ecd9c7898ffe5100000",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-29822956": {
+  "hash": "41280002b695d5c8bb57376e9a5dbad558c735736c7aeff53503b7002a466289",
+  "number": 37,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/bou-inania/commons-116871935": {
+  "hash": "8c0591507492e6d5204b519ab4f1e22cfd9ed91f7cfa3e990945ee4a0245e830",
+  "number": 39,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-97129312": {
+  "hash": "af243d928eaacf217deb43427cbd72ed34c781e80bc0711ecd5664b4bc705283",
+  "number": 19,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/commons-27089095": {
+  "hash": "5d3139a4dafb6b949e803220e8f76a9ecc70094bd36134a8b483c06c3713e2fd",
+  "number": 3,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-165068866": {
+  "hash": "a379f6abff3e6e41a2aec466b5640d00c192503f791228c6d30359fca31be152",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-51407756": {
+  "hash": "22f91bd7c0817e7672969a1baaf828553ac1a44c5ef11bb4c92dafcaa7f7d37f",
+  "number": 41,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/bou-inania/commons-55033170": {
+  "hash": "315785dd6d590c1012c24e0b652a321cf4b82d03d77d64c1277814af4c0e6e30",
+  "number": 44,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-89400671": {
+  "hash": "0546225a18c91ccfec7f72218374215830c3b1dac78fa59b03df22b3d285f30c",
+  "number": 18,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883431": {
+  "hash": "b239801376c462cf6d2a7139e373a2ce12de7ce019216c5e29d1675b1dd25466",
+  "number": 25,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/commons-55033135": {
+  "hash": "c52a085a301be51a569cdc3727a6c6fc4edfbe8be387492a20e1edd6f03515e1",
+  "number": 8,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-74403162": {
+  "hash": "402e83d8d20d47e4a34411392e66f58a477fa1604855b57e39800ba88268b106",
+  "number": 52,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/bou-inania/commons-167299779": {
+  "hash": "3c2d4b4cc08b4e2a366cf68e673a722e46c1bcdde5840e1a0d5213306ff252e7",
+  "number": 41,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/commons-38773708": {
+  "hash": "7fac96e488e5f626d9af7647ef2b235dc325188d858f525eb47df8a05facdded",
+  "number": 6,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-66910989": {
+  "hash": "ab4aec19800bc70bd99d96c078ec8733c67668e01d4af75bd8c5f0153dbc112f",
+  "number": 45,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/bou-inania/commons-116871949": {
+  "hash": "7bdbc5ce81fe6790d79c02e4afdccfbcf5ff90ac6cee548af9b7690d539f280e",
+  "number": 40,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-82105174": {
+  "hash": "f9f1673cf1661530d1366d8a7ca057bd43d278116d2dcd12c2da9680b1a32411",
+  "number": 15,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883453": {
+  "hash": "abd861c7c77e9166d3404d364401bbe0e4f38be7825b04b3a26b9efd99dd55a9",
+  "number": 29,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/commons-92860814": {
+  "hash": "3b79ab88533be149f3b37e2229f85effbe2203ce857a6a15b1246106e5337856",
+  "number": 20,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-93908447": {
+  "hash": "4be6d371a574fd072f6e92540975d58b2d3f6d1da94dff40b6f4e170d1521b9f",
+  "number": 56,
+  "status": "quarantine",
+  "label": null,
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-58861482": {
+  "hash": "f34ffeb06d94078dee6f233767191e6888827a8360cb757ed9718a1f58757b50",
+  "number": 46,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/commons-30439638": {
+  "hash": "75fcb4c65f22ba9de537b0a07f916f392aee49d5653fb796d8789250bf6dc819",
+  "number": 4,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-28438596": {
+  "hash": "a01bdbed681a6113fb2e6d94c3efc3e64fee468aad6e01c43d5b560b8bb18604",
+  "number": 36,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/bou-inania/commons-167299833": {
+  "hash": "90479f1c0099b359e53b14b1cf8143b8cdbd180d712d6edecc5ad46aacd2e643",
+  "number": 43,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-82675915": {
+  "hash": "583e60605a792c66b2b43d88c73227cc9c8a6121f0cf5bfc6867fa05a40d55be",
+  "number": 17,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883435": {
+  "hash": "f12d1a6cbeb4893ddbc46b7adcb1e88a465bcd149192551cb6c6664637eeb199",
+  "number": 27,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/commons-9428114": {
+  "hash": "ddd3eb3a27e686189868c5e38855f08a29e41efd35f8a8f4bf0249a80e65436d",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-93876731": {
+  "hash": "fe6c1f4c0e0aaff654ed50d4466878ba9369923633d27399a1879663242849d9",
+  "number": 55,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/bou-inania/commons-58861473": {
+  "hash": "cb254050e5238b9546d1ed4f980f62b07cb53a9f7f70f43a70a87860c7ccefc0",
+  "number": 45,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-82105171": {
+  "hash": "e5b86bb11339f9b03281f294541ab6c4dd3e13bbb4d40eb6fca1d44b8fc5a33c",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/commons-92860718": {
+  "hash": "9d311e363385aaa2822e019f20ab65f57e42a987483c543d66ede293a9e30522",
+  "number": 17,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-73052727": {
+  "hash": "833004312ae9b8dcd581448ffa812ff786ed2a2f368893748a3e9017bab034de",
+  "number": 49,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/bou-inania/commons-167299810": {
+  "hash": "ec00495ca060c40d6fb6364fbd96627318d05f85ea4b7751c99f0100d744a8c8",
+  "number": 42,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/commons-89357477": {
+  "hash": "a05d6945355271b0cb5ccc40e83402f2f28865f1901196151ba1fc63580fc2d0",
+  "number": 23,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/commons-92861715": {
+  "hash": "6b8d68b47c8a10e85c0dd3e5a551bc4ac803b898b1b109caed3b0adf61dc20e4",
+  "number": 22,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-71290575": {
+  "hash": "670dc0220edc548f5c16495d7b331795effb0d527c64b459ba2c87ffb89cc4ff",
+  "number": 48,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/qara/commons-82105173": {
+  "hash": "c55d9f167c5fc5c8432a619192762bc1d5a3b18f0d0cff8b976264ade82999cf",
+  "number": 14,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-89357476": {
+  "hash": "e107e491206b015b0af72fca27f46239ea9df8d9452b19726af4b346855dc035",
+  "number": 22,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/commons-167299602": {
+  "hash": "15f3ccd484ce462a50d28908e5acc2245f386d5ee196ae89a2f01ae381e09841",
+  "number": 2,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-69176867": {
+  "hash": "1be518cd67a463c00d3d2de33a1142b4f53c1c128ca71a77b34ecc0646512420",
+  "number": 46,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/dar-jamai/commons-92883432": {
+  "hash": "05ca55515821902b02a25344f9734518ec2503c2e958573b5e48ec0b2d88737f",
+  "number": 26,
+  "status": "duplicate",
+  "label": "dar-jamai",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/heri-es-souani/commons-92860604": {
+  "hash": "70e0c628c806fbbaa5da4c1caddc548174bb605e3b4488d29bbb41ab782edb30",
+  "number": 13,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-162637174": {
+  "hash": "36aea527ce42b1ab8a167b9e64916cd6a5c14f4f900ddffd897317e6b93e0dff",
+  "number": 31,
+  "status": "quarantine",
+  "label": null,
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/commons-12155723": {
+  "hash": "278c2319266f8f1f1f1e4041b44ec25fa942b363c190a24283a72c1b7c9e83de",
+  "number": 1,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-167263632": {
+  "hash": "b6ca5bf10d6494e0491d3da9ce49eee482831fc323efd9a25a99800afcb05e17",
+  "number": 34,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/dar-jamai/commons-92883427": {
+  "hash": "f3a84242f21fdba43d3e972616d69372dfdc8f2be5a2cc5f4c528ca51a4a58c2",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/commons-58713915": {
+  "hash": "7f9da4c27e1fdab3737f3dcd69da2f46468d6e42b12d949ed9fd909aa332e6ce",
+  "number": 9,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-1367477": {
+  "hash": "17de94f9734d14118ede5a35af5e2756741d7c8f25adccff222ab9ad1dec0133",
+  "number": 18,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-77354628": {
+  "hash": "d2e6e24ad6106cbb56c744c4859938b9fe8eac3ea34913eed796c4fdc0a75459",
+  "number": 11,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/unknown/commons-144128673": {
+  "hash": "e334fedfbea6aacdb3bfd81ee118d5664d9abf70772e12057c42428a1a6a1be5",
+  "number": 22,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-92860609": {
+  "hash": "2033ff0f70884efa1fd2c41ec68b8cd79863b3cf6460aa35831ce224debbb593",
+  "number": 14,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/unknown/commons-40392040": {
+  "hash": "316deedffe120daead7d6c8e4f9124078462dd2b5063f6c3ceaf3966d22a1241",
+  "number": 39,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-92860723": {
+  "hash": "e921d620dd2bf8825c9c453faa89d5b5a4f1c92e7301cc8d78240e77ed979d24",
+  "number": 18,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-193352077": {
+  "hash": "a4e58b2ef1104dfacec876c78898d0aebc06147054bc019d7c9f2e1224c8207b",
+  "number": 35,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-92860672": {
+  "hash": "fb396e326beb090e0e138560645a1fd88cd758fa24511973a451ad94701c5e37",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-32677465": {
+  "hash": "7ec39edd6a8feadc6234f3160f23e15bbd477ef5d5ee3cd92fad5723f41b10aa",
+  "number": 38,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-72839433": {
+  "hash": "946a832427f4c4fd3c0fb80533c0f8a6efc8bbeb60a42738b59ad61cd7348911",
+  "number": 10,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-96816060": {
+  "hash": "ee27c2e8069e5e68e3ff199a93d42521b7d34bef15ac76be180d080b18bdf3f6",
+  "number": 58,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-92860727": {
+  "hash": "4ba128a3be9e474b635df47bdc869036baee7612855c5e5b2ea0c925e0e256c7",
+  "number": 19,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-125954863": {
+  "hash": "246592343640344bbbf6b7b027fe4c4b0f4a42c853a2ec0a0541401d5702307f",
+  "number": 17,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-55033123": {
+  "hash": "0795c939dcbe5eaeba2e0bc18c565fbab105c11c041389ef51437c4eaceb4558",
+  "number": 7,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-54241321": {
+  "hash": "0777d06fd2ed259b7f54edb84e8123d44b5f8c879f66ad631fd84cb64c454b36",
+  "number": 43,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-92861180": {
+  "hash": "f37c861c0aaf986959385452ecf5b8bdd314f15b66ba0cedfbbe5c812635901b",
+  "number": 21,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-143620734": {
+  "hash": "0810ede9c3d28cd7a3aec7f5e4b1a01ab4737dcac01dc19640918563249b1385",
+  "number": 20,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-9428113": {
+  "hash": "bfb1ad5decd08b5cdec87812180d32820b11af733018d703ee562d480a9a9234",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-112454097": {
+  "hash": "583dada24ff82b00c76c661016417260ea541d3a552b5cb2858f9645a6d64a97",
+  "number": 16,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-92860614": {
+  "hash": "fd2ce976dec7a7196782402a9193f7537904f70cad49de81c7d9e5a4df6524af",
+  "number": 15,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-40528714": {
+  "hash": "f9038f1042e2c89bb44c1d2dbe8fb40d5e5418c854405def3958b81266b00c8f",
+  "number": 40,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/heri-es-souani/commons-92860246": {
+  "hash": "a1f18d9898763b94285f3cb68d977a551f425710165395aa3db470a3257af80a",
+  "number": 12,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/unknown/commons-152922697": {
+  "hash": "b31c01cc3bc9cd102f46f41afd3da0c2a60f4ab866892711f5b7adab276bfed3",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-153950467": {
+  "hash": "90aa698585adbffeb840bf2dbcd4bb4743be45706384f1a17be01930b25467b0",
+  "number": 26,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-89191404": {
+  "hash": "fb2e65ad173c7504509479f6fe7945e97856979b387e8f1f21f966d2b2e8e76b",
+  "number": 53,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-161958400": {
+  "hash": "9f6bb2839ccf9696f089292eb03838ca5ae58809aba7573b25463d39c971d355",
+  "number": 28,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-74403157": {
+  "hash": "7e71dd644c2218641e8c7b5d73660a58a7eb1222234043fdfe0a8d88e5624164",
+  "number": 51,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-93908450": {
+  "hash": "5ee8a115f59770d18c46a9e2284a9bd1b2b02d0eb5009c1de6e79b43b7c6e6e0",
+  "number": 57,
+  "status": "quarantine",
+  "label": null,
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/unknown/commons-66910726": {
+  "hash": "c8ff37d4d623b42685ca52947c61fedf14d9f9162aad3967fbf71865b1fbb612",
+  "number": 44,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-69176870": {
+  "hash": "bb6839953e2532e27e33ed85f3b452301971464eb6c29d36d4e2fddf34f33674",
+  "number": 47,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-162637169": {
+  "hash": "60b3ea25afac29626f99824e90b78970a27ffacf6d4a3769d1bf6ac51247a77a",
+  "number": 30,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-167263554": {
+  "hash": "cf5bb52a7efef95c8261588d260da60b4bbb57f48016778f936fb21c809881d2",
+  "number": 33,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-146180563": {
+  "hash": "e529f509ce5077e87e1e49a7f163dd068bbad1e29fc8db533e69c54920c0b911",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-73052735": {
+  "hash": "e751e40d8fb8d256d667bc03679fdbacd2888df7590b98ca295cb590abcab468",
+  "number": 50,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-141773082": {
+  "hash": "2d5dec0343e888b8f6c51d35314a2e9983e9abd68b9da1a9db2f4ed13dfd923b",
+  "number": 19,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-54241295": {
+  "hash": "f802f108f2c506bdfc28022738e3850bf98486e972f7cd12d339b10ac7f99b90",
+  "number": 42,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-143620735": {
+  "hash": "833cd26c0b5e107ce5f214df7cf62d00b37b80df5926d0014557a5a7a09dbed4",
+  "number": 21,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-112454096": {
+  "hash": "b668f2b897e7c7c14810e561096ab523bae4feb3b045ad09814a660ac4119cce",
+  "number": 15,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-152922698": {
+  "hash": "d178f402d6aefcd244539a8eb0955e69fa2020dfbfec277e32c493ecad795f2f",
+  "number": 25,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-153971685": {
+  "hash": "4db624eed8424529df4a615543c664a31faf305c6100b3fd2ffdab2cd64b47d4",
+  "number": 27,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-161958401": {
+  "hash": "f7b918be5ee5cb63732a5fd505db0c2e7ca10d9fd42b2e9b2281dd8cb42de86e",
+  "number": 29,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/unknown/commons-91257122": {
+  "hash": "e34294daec210865cab4060c5f01403cb10e820a656ac5c78d9522e3be1d6c9d",
+  "number": 54,
+  "status": "quarantine",
+  "label": null,
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/unknown/commons-162637182": {
+  "hash": "294802ca27a60ce0237cd29225118b6c35825d81c457ebd34bc72e28d83efd16",
+  "number": 32,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Témoin hors catalogue contrôlé sur planche et fiche source"
+ },
+ "new/agdal/commons-55033063": {
+  "hash": "3f54d0f00ec25ed6be2cd97ab0d12d4463ac721ff8578f63a52913e8e281f142",
+  "number": 25,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/agdal/commons-58861393": {
+  "hash": "8cd00184eca055b600c8ac9d282d42be292fb9303ae94fa5802656a3ca76fefa",
+  "number": 26,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/agdal/commons-58861402": {
+  "hash": "1683be92fe647ae7d12e7c942afc2a23c364b1d53f648c6d7c4d16685054e18b",
+  "number": 27,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/agdal/commons-58861408": {
+  "hash": "8bc77c319a1b181af6f01410627f2b82e1503480a4313faab4128338c40ff466",
+  "number": 28,
+  "status": "duplicate",
+  "label": "agdal",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/agdal/commons-58861423": {
+  "hash": "fdbbc62c06f3998ef77f434144fadb5b732798844a809f665aa3a61a1101151b",
+  "number": 29,
+  "status": "duplicate",
+  "label": "agdal",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/agdal/commons-77354627": {
+  "hash": "2d8b8bbe427c70b937120a5e039991f88b2942dab8df2f6ed4d73fdb05f7ed23",
+  "number": 30,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-165068380": {
+  "hash": "97c2dabcda090a6b3a037406c29f4a8bebe7dab7c0d50ea5d56b75b9f828ba00",
+  "number": 20,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-165068578": {
+  "hash": "d48fdf22e7b9dca0cba3ea2b82ae07b88f7ea596a65c0a5c175a37ccd09a40de",
+  "number": 21,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-165068650": {
+  "hash": "38d8d080b7114eebe2e76908637eb3a468529e4acea6f5a5d68a603229fe90b3",
+  "number": 22,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/commons-104618352": {
+  "hash": "b2c5263ac63e250757709218ece997676adf5d0041adb2b01cd3bfd43f45290b",
+  "number": 33,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-82675904": {
+  "hash": "b4335f8c8471d3d52a7b778e33578355159a8bd34aa7e95468e3ec838f78958a",
+  "number": 31,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-40514787": {
+  "hash": "2a231618a7465fdbcc87cfa931f4109a0231251dfa7ccc5601b7e2381d3760a2",
+  "number": 59,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-116871952": {
+  "hash": "816e79dd41fdc998ac29a81fc4c78e1e523fea941aa5fe2924f065cf7d267212",
+  "number": 39,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/agdal/commons-166986171": {
+  "hash": "826804fe968b58a2bd8ecf782e818cda7c3898f120e7af40992a7dac210c2853",
+  "number": 41,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-166986624": {
+  "hash": "3d6613e1645656eef29ecb9e2b5235b782e8b3be631cd85642f7b9152fb33559",
+  "number": 42,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-167638814": {
+  "hash": "7fe5c079a37d6e2ac659f84674da49807c1280ad0f67ef1a2dc6c6ce7ba53712",
+  "number": 43,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-167638935": {
+  "hash": "3fd3a768df777cd048f0d2c1880f402d3be761edebf4f25bc55601cae20cac7c",
+  "number": 44,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-167639076": {
+  "hash": "baf15e102462401b6274f401f6f28c7be127872b0587dea1e7055a2e4f722f0e",
+  "number": 45,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-167639198": {
+  "hash": "4518bb3f166a1848113dde5d6fde244c20757e0875eeaec9ef3703404d1a3823",
+  "number": 46,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-174585558": {
+  "hash": "3266ac026eda97db2087b0db388cbade7613bcab30a0988f293d19b463965acc",
+  "number": 50,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-174585808": {
+  "hash": "55e43618e9e58a539d729c562de7b4b6eb9c554bbc22560b16bfce8a276af1e3",
+  "number": 51,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-174586027": {
+  "hash": "91c5beb4bdaf543b56913045efeae801615e579d8536834b0773ec480a4da49f",
+  "number": 52,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-191949542": {
+  "hash": "bbf99a96d61ba65f86edfe268a92e1055b55bb6f277547ba01a66fd121843f4e",
+  "number": 54,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-191949713": {
+  "hash": "5dd39b745f1f2dde3d0f5dd6fa7006891e080fc62c93147a0e0c044a21bca4a6",
+  "number": 55,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-204062918": {
+  "hash": "4244c2f5f3039f70c0aa3da793e88f8429df52c65361a489d5616370b3267ba0",
+  "number": 58,
+  "status": "duplicate",
+  "label": "agdal",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/agdal/commons-173791681": {
+  "hash": "d4f41afc51e4d5b35562597c20fbce9bab99456c459a80656fcc8951205e9eff",
+  "number": 47,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-173791682": {
+  "hash": "f2bc104d864b06eef1c11b82c906a5235dde9a09270f6714505510348b8ce4af",
+  "number": 48,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-173791688": {
+  "hash": "1cd60416c4f413a1fcce29c5b44484fb55b4839448419a62da53fc78d2f81d75",
+  "number": 49,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-177238980": {
+  "hash": "17f8196e20032aa2858b30b62b67e2da141db66dc396e318cfa6bb97cfea2b21",
+  "number": 53,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-201418315": {
+  "hash": "49abbeb71e083c7a20f7bce5491c4949aa6981845ee9f2cb8345461346f2e449",
+  "number": 56,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-201669392": {
+  "hash": "57309d383c27a647c0c2cd106d7d718d24202c75c8a047ce813c4db0ef8dd56f",
+  "number": 57,
+  "status": "approved_automatic",
+  "label": "agdal",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/agdal/commons-10166557": {
+  "hash": "b94a0d9f795fc13be87d932a4927c86b7ef6f578d2638c0c4ed25b37374832ff",
+  "number": 37,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-40533854": {
+  "hash": "aab9c2f4f2080e9c2ef3b96efe57e2913f720f76086ec72ba81bb863271c080b",
+  "number": 60,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/agdal/commons-101221980": {
+  "hash": "118ba913cd864701baa0e256669c32c6d0c3c1d2a8aed2e59d03a2e657e60963",
+  "number": 36,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-149381717": {
+  "hash": "1d41377b30f8237e7b462beec22fa561f8a9f1be5338c45883018b21cfd0231b",
+  "number": 40,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-97430466": {
+  "hash": "6217bb20a4a77952d1588a41dc0080d21a3f2469f670c3eaf9814855acfad7c4",
+  "number": 61,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-97433510": {
+  "hash": "411f07c7692d5ecb572a1549201d61ab9b9fa4f86ab4f25611a1da4fc6978ce1",
+  "number": 62,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-97436128": {
+  "hash": "0e48e0cbbc6516efbfc436d48952cb5fddba2d649b57e25236dd0d05c9c907e2",
+  "number": 63,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/commons-108465352": {
+  "hash": "e2434fb3aec1fb2b9cd6e663af3a345bdc4bc07889cb18eded4b47b03d346e75",
+  "number": 38,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-51416188": {
+  "hash": "38b1c364bd7d1cf0507e685409a5c8a7969b1e92daf3f60020ebc2e5090f9324",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/ov-cc348b33-52c8-413d-9a33-9a8e65f1827f": {
+  "hash": "459ceffadf7afc8e0a9ae423703116434247ffc1ab0bee21dfbee9baa887cc0a",
+  "number": 22,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-983effc0-c014-4f77-be53-2e93b7793367": {
+  "hash": "cc98d497d1451c1a89b0593f47003a8b9f92b64f080707311e0b4bea1896bb28",
+  "number": 21,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-357efed1-e49d-4f17-ab41-4280ba410f3e": {
+  "hash": "ab23fcdf332a2ebeb2b3088e750ed29f1450426b2055ae2951a66d9405180fd4",
+  "number": 20,
+  "status": "duplicate",
+  "label": "qara",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/bab-el-khemis/ov-bf876822-4c0d-4001-9372-dbcca59ac20f": {
+  "hash": "b07c67140affb4a5c0b2899be1d770203deb5c00ffc4ac416602e510bdcac6e7",
+  "number": 34,
+  "status": "duplicate",
+  "label": "bab-el-khemis",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/dar-jamai/ov-6e5937b2-4bed-41c8-b0b3-0c7deaaa173c": {
+  "hash": "62ab86f89d28db389d90a44bbfdad9cf9c780ff510008c0dee91e216875b3c4d",
+  "number": 37,
+  "status": "duplicate",
+  "label": "dar-jamai",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/bou-inania/ov-3d55ed82-3099-43a3-8566-f2764a834d09": {
+  "hash": "9cf22e21bafdae1669adafd5e71242a9d6685da930330e18040984fcb19a9b00",
+  "number": 47,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/ov-c9bc14fe-fbf2-4383-bb89-b57231256a87": {
+  "hash": "074467ba32c3b85a3113b86d605f82a71b7f69cecb53cd20af9444ed39ce6d0b",
+  "number": 51,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/ov-48cd624c-4fbf-469b-83fa-c75b189d8d67": {
+  "hash": "618be610d21ead133fa7782ca4446cb440ff9bc8a972bffa619f123af7f4518a",
+  "number": 48,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/ov-c3cbebb2-70e5-41b2-82e0-a3ea928a220e": {
+  "hash": "7039199f9549048bae44f61e2ee8cf8db8e1b6bc64f8564edba8142e257111cd",
+  "number": 49,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/ov-c6d92789-666a-419c-96a2-b6ddbbfe7b57": {
+  "hash": "7220cd00b25bdba55f83b3ea03dc8cec87d3315183d6460aae895a6aa8f15677",
+  "number": 50,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-3c126770-0c5a-4d44-8e38-3d6b05285011": {
+  "hash": "e541399e1a5741765f0f5fecbf91b20aeb9dfd86366092308b8b494ae19ea0a4",
+  "number": 30,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-eea2a529-6825-419d-bc3d-1e7fe4d280a8": {
+  "hash": "578cbc02ccdfff0f4942d187f31ae188dde846790aaabb6a68d5271ac989f8a4",
+  "number": 45,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-56436a43-c6f3-4897-86b0-c74eed1635fd": {
+  "hash": "70edf8dc13a92b431f0adf2e8dbb09fa86d2a9b4dae80fa7930a58b85877e6e9",
+  "number": 32,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/ov-37a63df5-1d10-4310-a794-f7aa76e281b0": {
+  "hash": "48628929b17679c4951c2c853cde2e9fbd3dbe5e761e8e31d19cd81b8ec425ce",
+  "number": 29,
+  "status": "duplicate",
+  "label": "heri-es-souani",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/heri-es-souani/ov-1dfbd3dc-39fe-4f03-8de4-f5f2e186eea5": {
+  "hash": "6cb659f80a3d9425589620e6d1185bd21ff5f99b7d6077dcfde16571c8ab4f0d",
+  "number": 27,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-c670ffe3-7953-4043-a885-8436ec6ec031": {
+  "hash": "704967563b54d33822203e03d4e72a3601766140688634d87ba7ec39b6479a3b",
+  "number": 42,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-f670a717-dda3-47ff-8ffc-0faf677003bd": {
+  "hash": "677561b8ccab10a64cf7808433e42da6d990dd5d9e28888054a490d00288d95c",
+  "number": 46,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/ov-a76330ba-ee0c-4432-b02e-dfb8111d61ed": {
+  "hash": "01f75e30e141e900f3b1652f5a3b36e6861c7a37f16801a5363709df818abc7e",
+  "number": 37,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/ov-9e556b37-d57f-4b45-94eb-ce3afe369a80": {
+  "hash": "4153d6feb6bdf824ba7288d14590189705b11d23d767f37d37ea6e3b0501df12",
+  "number": 35,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-da14b8c8-568a-4d79-8a31-899fd1d9eb4f": {
+  "hash": "09b30894493cce8667a205e6f93c5408b2ffdc680afb2931344ea4577c4ebe28",
+  "number": 44,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-009796dd-1ca8-46c2-968b-2c22fce53ac7": {
+  "hash": "c80478d2aec6830c1237f33a2d832a263769425e633f4b0a2b2c29acbbe95ab3",
+  "number": 25,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/ov-256f680f-950c-4a7d-8059-b90b3c33a5a6": {
+  "hash": "2b255ce2a5959470bc41de23291e7805c98524979cd2d57a9edfa30d4be511a7",
+  "number": 28,
+  "status": "duplicate",
+  "label": "heri-es-souani",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/heri-es-souani/ov-7daac5da-b40a-495f-9c44-02d70b5c74fc": {
+  "hash": "652306e4d30bef347fb3a725e30d0d04b7cb0be2a889b596b2605afa43eeec6a",
+  "number": 34,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-c544964a-9395-4a88-b05b-39600dfd168c": {
+  "hash": "2a457f3cade82f58fe65ce0b9522eb8fbe97020039d0b7beb7932ea0f8708b92",
+  "number": 41,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-9f171710-6317-416d-8ee2-89bf86e492a6": {
+  "hash": "83c959d06e1351e4ad163af9bb95a6ab348d66b8c7ad9dbabf99d663bdd9370e",
+  "number": 25,
+  "status": "duplicate",
+  "label": "bab-mansour",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/bab-mansour/ov-a0f88124-7a3e-432b-adee-617f807b75a2": {
+  "hash": "d8fae3ccf01db1a3bf934b0a999912554a6eb8ccc4c2f9af5b94d5c7c1dc0a64",
+  "number": 26,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-3a232029-b095-4f36-b7a8-88c93e88c03f": {
+  "hash": "66b87aa15e99d19ce703cf2ff740d90a018fdfce3b377a57dfb985cb2ca33193",
+  "number": 21,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-fe4311b7-ac51-4c54-85a7-d50555eb28c4": {
+  "hash": "9d4061c8ac77f7f67db9433c173b8623f5739c3fbe6a4987384d7d7fffa3e5a5",
+  "number": 29,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-b70e0553-e087-42f6-8fe6-8aacdaee7c32": {
+  "hash": "87d837061396bedccf47d90657b5d70a9f769c17ea43df0ba1a8e54ab4fdc6cc",
+  "number": 27,
+  "status": "quarantine",
+  "label": "bab-mansour",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-mansour/ov-0a042568-0fdd-4c6b-aa8e-0d4159cad672": {
+  "hash": "4b16da7a8c3bb9d63f4dcc97ec0b36bbd1d0589524a3d0e8a9f14d41dae02023",
+  "number": 20,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-4355e69b-cafe-434d-9286-4459f7f34720": {
+  "hash": "368670b750b89ec4cc61df3add31512aecdb6b91318a0ab90410ea0e917c6ee4",
+  "number": 22,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-c780c531-3efb-4a74-8b3b-eba943e896f4": {
+  "hash": "edcecbb9b5d018b54fa6c14434a7141f0d119dc7d1b90699d9b62175edc4422c",
+  "number": 28,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-8b4983e3-96bc-4747-b605-bf5f358750c0": {
+  "hash": "49d9034c4ac514c432410e34a43496a5cbd2ef13a813ffb1505c599e34973a11",
+  "number": 24,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-mansour/ov-8ae8b13a-1b79-4cf6-82e3-8cc8911e7505": {
+  "hash": "d8b9868698c7ceb01c11b917f7bbdd06891e3736e22aad788d1f05f319a6e205",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/ov-4107d8e1-6e1c-45f3-8f1e-d0440cddd46d": {
+  "hash": "1ddb9527a2f0903335a2e212045d96d58a9ae32961da01ef13fc562c853df100",
+  "number": 34,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/ov-a7406ae3-fb49-4857-a712-1c934d2091de": {
+  "hash": "23200206a48d2fbcd40bff470723dadd544ebba467d15e8cb3556a63aa66c6a2",
+  "number": 40,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/ov-585b4f8f-dc60-4768-a094-73d047395124": {
+  "hash": "c0cfb0249a362e2221dc8bceb5f1251f96d6db1bbab9da49d3f2258d40f762bd",
+  "number": 35,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-23f5a4f7-8b5b-4875-921d-9c917b66cfa4": {
+  "hash": "38f04cad3ab319d330a744a7e81296b01f080030bbd35282b68e69aa52168632",
+  "number": 33,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-8add098a-4205-4a22-84f5-f9028475687e": {
+  "hash": "ab776f64f71b488cb6fdb57633b75568e3dd439562be97c17f82a3c93f1b2886",
+  "number": 39,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/dar-jamai/ov-7e1d88c0-add5-4667-ad6d-62a978b17f5c": {
+  "hash": "c2d931e1e5a1a525dfd2249ac6c490f7354696557e6349494cbf4fd3a84dd5fc",
+  "number": 38,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-d8e77c33-3233-4da8-a7f7-fa1c310218b1": {
+  "hash": "4bf8e1c05e2283aa564c0c97fc9ed632e914a6a1d587a70f2d53728c860562b4",
+  "number": 44,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-c5984f6d-3adc-4403-b679-94ed6543986e": {
+  "hash": "d8ad8aabe027b589520659397760eedb81187b29a5f7cc3a47e115e69bd3d9f8",
+  "number": 42,
+  "status": "duplicate",
+  "label": "dar-jamai",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/dar-jamai/ov-b050a2b8-6624-48ff-a20a-24fa9636b8fb": {
+  "hash": "41f35e054e0eba5da7ccecbea9de4ece1a6cd8f057f8fc7cafb0060de7d0e048",
+  "number": 41,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-dcd9a51e-7017-4194-a8fc-5f1ea2adbd33": {
+  "hash": "08e3eca05e5821efa6fcf9932fdceaae308fb6ca0d2d64c5c18b250caf439694",
+  "number": 45,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-f4b79e7d-d589-475e-98e2-4dbfcd6bb07f": {
+  "hash": "46eee225e48e54f3a6383c95a79913c0bf68139d2b1f22b935e3e62420a9d2b3",
+  "number": 49,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-ecd75c67-0949-4856-8bb8-d05894858585": {
+  "hash": "fcd50861dca471b24238c702e9cdaf03662b4a08e407e0196764a1935e5e58cf",
+  "number": 47,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/ov-32dc25ce-7e49-48f8-8b54-2d83eb5a74c1": {
+  "hash": "0071bd341f46b7c33eb609b14e721d04a8acfed3d8afac8f457e5b9f76630562",
+  "number": 33,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/agdal/ov-e5f4a99a-d7e1-4e66-a6d0-82d446070fb4": {
+  "hash": "c139c6c21df7718ca2266df43310151ad6c1bde0a313b850679013727d53bc35",
+  "number": 35,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/ov-1ba177e5-cd31-4425-8642-832a14612308": {
+  "hash": "1dc94eb363082187bf19de7ff462ecc80b0d7f6c2387f74cc41711a8f074819e",
+  "number": 32,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/agdal/ov-96cb6f21-f4d6-4b39-8fbd-a27446971424": {
+  "hash": "2bba4b48c3d063547e2a203842727914432ee884322059d49a36524310a31100",
+  "number": 34,
+  "status": "quarantine",
+  "label": "agdal",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-f0e43d84-ebab-4fac-b639-9836905d8a3c": {
+  "hash": "38735370c16cb56b76358ec5bfd1ddda6a1429c8fceb4c0526527f6ba40d6b04",
+  "number": 48,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/ov-1dec19a5-5e1f-4f75-960c-7fcc02e2f992": {
+  "hash": "0e29334f45d111d6e5f6aca65f8a6d50fa3ecc68fb3c0d0cf2bb9c7e4b58352a",
+  "number": 32,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-02310800-7e6b-4a41-8484-169c0ff607b9": {
+  "hash": "fa70606a633d1d41b7e0500f0488c7cc265d59b738f413c720978e60863bdc49",
+  "number": 31,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-01b737b9-825f-4a82-bfe9-0b9fae50ce8a": {
+  "hash": "c2b984bb40b6bb24a8775b90f0d5193a289607e2e01f28eac5f17e9ac657a79c",
+  "number": 30,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/ov-72d097bb-6db0-42db-b12b-5a9a89f9c5ad": {
+  "hash": "a9543aebef742ee759b9f5e48d053e8858d06917078801956d78cd83940aa8b5",
+  "number": 33,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/ov-e6706fd8-1c3a-4d49-a3b2-b210b13ccd5e": {
+  "hash": "34921e9cf2ae997217cca0da7af8fa0b9060f6afb5adc0372568de8e5f4ddfc4",
+  "number": 23,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/ov-d57e7077-3771-4983-aaec-e88f55fb3286": {
+  "hash": "3fff55825b74d10ec510de85f96d8731234a66629e1b4b942f808a237ec4bd0e",
+  "number": 43,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/ov-e9139507-44d7-4115-b72d-1e65103d4b17": {
+  "hash": "8c780e5732d906fcd106a8ab4dd34c7ecc002fd4afb8ef5279f1dff648c5efa3",
+  "number": 46,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/ov-64cf5a99-13e5-491c-aa2a-58d72b4b501a": {
+  "hash": "dd3f596eac79a78d323c453800938b9fe7a13e65c42d6f56e63fb1a7498116d7",
+  "number": 36,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-a820185f-6ec9-4f8a-ba7a-ef45c2e7d408": {
+  "hash": "d08e66bfc4f7ad68d4e824b8f4d641c697474c1bafbc2a7941175bca5e9b4ee2",
+  "number": 38,
+  "status": "duplicate",
+  "label": "heri-es-souani",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/heri-es-souani/ov-9f8bacdd-a201-4049-a383-58812d49cf0c": {
+  "hash": "748cf0a8e7e462cc3f677ab7a438229b6e156e54629026c6c87d743f151266aa",
+  "number": 36,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/ov-d5952362-cc35-4884-9717-04d8222c7395": {
+  "hash": "764f0e23607d14839a829503366680694481fdf5ee7e2129e07dbdbdf9c84d19",
+  "number": 43,
+  "status": "duplicate",
+  "label": "heri-es-souani",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/heri-es-souani/ov-b68ea7a2-dd1d-4c32-aaad-d23009eba056": {
+  "hash": "18782ffc80afa5432917ce3588b624de1888cf975d48bcaa2c694994c903c8a3",
+  "number": 39,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-126d4ca1-7c58-4e52-b495-54e36e3df774": {
+  "hash": "06d31d999a8efb14f1e2b5849c572988329b0847e09661970c6c6082422b2c65",
+  "number": 26,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/heri-es-souani/ov-55dbaf98-e5c1-4571-a4a7-a7aaa123ed5d": {
+  "hash": "7077579c7044ce532e03eef4c6497270673e3db0b6f16f5cd797295823b8abac",
+  "number": 31,
+  "status": "approved_automatic",
+  "label": "heri-es-souani",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/heri-es-souani/ov-c47db16a-2689-4d04-a714-67cad93ece51": {
+  "hash": "0ef9cd733ae5a888db7488fee733e7ce9f77d9fcf2a9aa0c24011428a7010cdc",
+  "number": 40,
+  "status": "duplicate",
+  "label": "heri-es-souani",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/heri-es-souani/ov-bb980f66-b2bd-4e75-838f-db7008da0754": {
+  "hash": "c84b5d44715a6f34427918c0d66e26862856e7fdd950474c28de30da67a4c36f",
+  "number": 47,
+  "status": "quarantine",
+  "label": "heri-es-souani",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-6acffc10-f43f-4849-b330-8ba26d96fe6f": {
+  "hash": "c3351afa9dbf8bed5b15b9c109b3a54ace506ad3b2d015fa74d73c0b12505391",
+  "number": 55,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-3b6111e2-25a4-431f-824b-99f71a93d219": {
+  "hash": "a9361bd6c6075ca1cfbbc5899727d7d98a05a174ce36ad0ec394c1834933cb0e",
+  "number": 54,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/ov-39b8c23e-fd40-40ba-965f-562572c3d4d9": {
+  "hash": "4212dfef3b36e84dd7672c16bcff86c89e93cda62f1b3ee9ae013a495e0d2590",
+  "number": 53,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-bbed807c-facb-4eca-9b6f-163a90f8f332": {
+  "hash": "70291e8b30e8fae4aefb8f233275f9ee6fc30080f7659f5844c0808e2b15902a",
+  "number": 31,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-9203edaf-4820-47a6-ad7a-ea6a8fa272f5": {
+  "hash": "b10bb1bc09c70ce741655e4e278032545cdbea54203a81f0c7c88f69327d0889",
+  "number": 30,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-bd4b73f0-c0cd-46a5-b721-55e320ce8705": {
+  "hash": "19bc7bdc0321778c0afc22d3d46f52c9ee828a6a002c3e6b4fce54f385fb2a9c",
+  "number": 32,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-8326d6c1-a209-47fc-9850-d2093ac816a3": {
+  "hash": "e4cb61e945559acfc2ce2d9d819cb0ced1dd5563f7992c90a93b7d2c6d2179a3",
+  "number": 29,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/qara/ov-057b5ef0-a89f-44a9-a9c4-60e1adfddd23": {
+  "hash": "fa10f864dda48a40c29b0e23881a9b87af4b5bf9e43c82d12f351e1a4113ff04",
+  "number": 25,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-80b4e83c-b6ed-44b0-80ed-ca937fe1a186": {
+  "hash": "d3afde93276e79c57478c48101669efb4fc75f5356addf29bd97597e1de79e97",
+  "number": 28,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-54dc1613-a2f6-4614-842f-22c70789d1b2": {
+  "hash": "29ac848d2bc8ef340a637f979f7fbf2af0710bf57a7c03ac2c6df5f1a9783502",
+  "number": 27,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-2756c899-4542-46c6-beac-f9bf79bebb8e": {
+  "hash": "821045ac24842efeb5c5568a2100da71492506cfb3faad128344159dd727df47",
+  "number": 26,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/ov-eba40ced-b3f6-4dc2-88bf-3f11869c1129": {
+  "hash": "2fa5b6028c2b83be13e54d6bc23f6aebd0c43b25a684c781bc67ef0cda4e5c76",
+  "number": 33,
+  "status": "approved_automatic",
+  "label": null,
+  "reason": "Hors catalogue confirmé par la scène et les métadonnées"
+ },
+ "new/bab-el-khemis/ov-44ee34c1-20c8-423e-8c54-0dc7943d89cb": {
+  "hash": "e2131ab7e8e7fecddd4d66f6a482009b2280fa0ba8bcae53fb83984737874b67",
+  "number": 37,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-a6138fb4-8cf1-447c-9243-a44fa924ed8b": {
+  "hash": "39cdfa8b14cd8c85dec492d264610dbf87250e01085021e5e0044b0f4fc333e5",
+  "number": 45,
+  "status": "approved_automatic",
+  "label": "bab-el-khemis",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bab-el-khemis/ov-4ed944aa-37ec-4098-aaa2-9c2984a16958": {
+  "hash": "65ba965fb9718a8b98bfb74a2dbe18edd0954d59ebe3e64409fdce4d1cf3a7e1",
+  "number": 39,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-b530b317-cf40-498f-818e-0c3e76135548": {
+  "hash": "5db9050bfc81dafaafb3155e1559b9c4e455d13b93db8a4f055073a9444f7c08",
+  "number": 46,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-4ae6b32e-1446-4775-a52a-1ca9d921a0f7": {
+  "hash": "924ee654ec21e13c027ca6b4fa7a78e9dd80bfe8889debf606150c78e72e41b5",
+  "number": 38,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-ebd972e6-3545-4ed7-9f94-a0844a55f84f": {
+  "hash": "61824988e4d59233b6e769b7c647ea6b15ab04bb9b8276f2f2aabf3f62a62bf8",
+  "number": 48,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/bab-el-khemis/ov-812fed1c-797d-44ba-beca-131bb2fb3207": {
+  "hash": "fd20a2d7d21d1dd91b1f6e69fc41154a8c67e56887fbdc3f007a6174924bbe53",
+  "number": 42,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-f199141c-b229-432e-b312-da9476768394": {
+  "hash": "c3849d75ae3a70767fe38be22aa3ac79f7556bfbdaccd3f4cf04d9507c7bace5",
+  "number": 49,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-82b9b8d1-d32a-41f9-946a-076a967c1dac": {
+  "hash": "81627c54914fc565351f213509d6e1f3304b9153d31c751373960c7b05161001",
+  "number": 43,
+  "status": "approved_automatic",
+  "label": "bab-mansour",
+  "reason": "Correction visuelle de la classe de recherche à Meknès"
+ },
+ "new/bab-el-khemis/ov-431258e6-cb92-4854-b9eb-c3776760e5f0": {
+  "hash": "582ed7659678da728104c66707197e7899e4477d3752b5923a209c91fb57038d",
+  "number": 36,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-55ee6b40-6a57-4218-9377-67b3203a461f": {
+  "hash": "f4a4672e44ff39c44644d4994c96696ae7dfc9bdb4bf7888beb6d07633d4c3fc",
+  "number": 40,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-305c74a9-4c73-48a4-af08-e12524004f67": {
+  "hash": "fa862df5e290b22680ce48f04d8c1b1a1ba5e162419b37adede1bad843a48054",
+  "number": 35,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-738219c4-246f-4d6d-93e9-6a7a79f67998": {
+  "hash": "b8a2e1249aa330fd361c9ec0a125c46cda80880505fa080c776ce3c199df42d4",
+  "number": 41,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-916a2b1d-97db-4e82-ac47-ea35e1e687c6": {
+  "hash": "6edc27c60318cbd2f769175b7b76a891248e509ce2a1bb7404c7f8699ca03dff",
+  "number": 44,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bab-el-khemis/ov-d3fe95ce-5fe6-46d1-a8a2-a76c597e86c6": {
+  "hash": "c783a5bab0496282bcc57b935c3b49177646260a034f97399d3c4f975f66d1c0",
+  "number": 47,
+  "status": "quarantine",
+  "label": "bab-el-khemis",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/commons-89357472": {
+  "hash": "9e02f0eca331f2aeec764d74d25e0a578a732a6d288a38607560a0088f830bf5",
+  "number": 50,
+  "status": "quarantine",
+  "label": "dar-jamai",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/dar-jamai/commons-92883449": {
+  "hash": "bcfdfe446670d12ee1b19629bddd28429a40fe7a0c8d41934300a55f7643cf55",
+  "number": 51,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/dar-jamai/commons-92883450": {
+  "hash": "8e8e70b0bc24fc75b18551b15b10ae3863627d3dff116daeb55b505c2bf2e814",
+  "number": 52,
+  "status": "approved_automatic",
+  "label": "dar-jamai",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-55033161": {
+  "hash": "19b3d72d73f3b7b983a480146ea71344901c5a97b288cec3d1a9a951d6acb7d5",
+  "number": 52,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-58861455": {
+  "hash": "af64de7816b16453743a523767cef4e161308dd032b622ec170477c90558161a",
+  "number": 53,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-58861468": {
+  "hash": "4f856ff3e3861ac90e8f39ce5ecff5ffe3f3805ea7f1e716d3a1bc5cbef98443",
+  "number": 54,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-58861469": {
+  "hash": "370f83d4e5d5ebeebe4c6da9a54b8b0ba323b7dfc175dcebbf4aa68ddf2a2664",
+  "number": 55,
+  "status": "duplicate",
+  "label": "bou-inania",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/bou-inania/commons-58861472": {
+  "hash": "4ac6437ccd4f71dbee62e1ce7293dfdd52a15a44b1c51e73fdb7e75ca4b84412",
+  "number": 56,
+  "status": "duplicate",
+  "label": "bou-inania",
+  "reason": "Vue répétée ou recadrée, contrôle visuel et perceptuel"
+ },
+ "new/bou-inania/commons-58861491": {
+  "hash": "cb9259e79ca14a14aef80c7329ba2fe93dc55202b317609c019319d597682b89",
+  "number": 57,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-58861514": {
+  "hash": "0cb89a711533d9f2e8d08007f0d4b6ed6de7064cf3dafd7c54f0002ff39b7a7c",
+  "number": 58,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-58861575": {
+  "hash": "497713a21ca04eb784507e5028656dd1037f6e40af9d6dd644de961047e7aabe",
+  "number": 59,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-95681881": {
+  "hash": "b5526ecd43fc7997741c628ca10794eef5cafd3afed587bbe72506a3e539d760",
+  "number": 60,
+  "status": "quarantine",
+  "label": "bou-inania",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/bou-inania/commons-95681889": {
+  "hash": "29a9684e46638ec04be141182c746572d51e71655cad8686e20ae9931352c5c6",
+  "number": 61,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/bou-inania/commons-95681893": {
+  "hash": "14383cbe8616fd6ba604dfbc2d773c5056cda4b35930c024dd759658ba971e47",
+  "number": 62,
+  "status": "approved_automatic",
+  "label": "bou-inania",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-92850395": {
+  "hash": "aa47e77a3c63c00655dfa1d7ad2d5fc2319158c235c7cba2b36c2a7ce5f901aa",
+  "number": 40,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-92850396": {
+  "hash": "8c9c19ed049dff3a0f38b3209cdd1bd9500a38147e6d1b108830f230abaec15e",
+  "number": 41,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-92850397": {
+  "hash": "fd73f1355b58150f70a33cdb44d0de8361af7d773d0dc100bd43c623e4595a93",
+  "number": 42,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-92850406": {
+  "hash": "4d3ddc425ca0a124a3fc18fb37e97a94022c99897758f2312261bcbeaa12a13b",
+  "number": 43,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-92860544": {
+  "hash": "4cda43eea8acb2bdf8527e11a17c0c54c4c7af8d4a677942c1fe434c5239805a",
+  "number": 44,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-92860586": {
+  "hash": "0d936d1add9e31576d71443bfeee04db176801396525c10cab32ba133d64e3c3",
+  "number": 45,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-82675914": {
+  "hash": "389ac6f49029dcb5cdde40c7b9cb95c5fc49ee9e56d5bcfecec6af9b0cc39654",
+  "number": 35,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-97124580": {
+  "hash": "664f3e25786e2c447fe5d4ad3d58fb38148c42da12da9b7525f9e6f0974738b5",
+  "number": 49,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-202110797": {
+  "hash": "46a85fc54c3862b7aa9f6781dc3628717d86e4b0c610491105ca06e3a642c4da",
+  "number": 34,
+  "status": "approved_automatic",
+  "label": "qara",
+  "reason": "Concordance visuelle de la planche et des métadonnées du site"
+ },
+ "new/qara/commons-92861190": {
+  "hash": "c7e37e50b36935e3b749d43073d4c76a95500bad8c82f2192db3f47a0a0813da",
+  "number": 46,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-97128508": {
+  "hash": "1ef8dea7bb45d9d32e753f81021ab77289127849ca4e35b5fa2ea5b4a1d17cb4",
+  "number": 52,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-89357470": {
+  "hash": "be6fe37e9f816bd1854ecafecb3080ca4c8aadbc47f821f550a5867636acc2b9",
+  "number": 36,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-89357471": {
+  "hash": "4f4e85c7c62083667ca77aafbc318fe18648bb349502fe0076600b52e5c142b8",
+  "number": 37,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-89357479": {
+  "hash": "c18876e8a26fd4c0a66162803a47f5e2254f39eed187770328f8a7a8622f7ec3",
+  "number": 38,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-89357483": {
+  "hash": "307245f0b10ef7e61551ddaebfc93e714b24c7d9ed252f6fb128368a24072e8f",
+  "number": 39,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-93696144": {
+  "hash": "858560230315fb923d0f60a36ab5130629061ff98ada5a2e026ea114f826dbd0",
+  "number": 47,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-93696156": {
+  "hash": "d2365451813878e80714b2b6eedf65af13574d1358b74398637791d3dd770ca9",
+  "number": 48,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-97124585": {
+  "hash": "e94c009e3b4c38324a9fcd48b4dbcbd11aa31e9472027a68a275eb9b07561fd3",
+  "number": 50,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-97124606": {
+  "hash": "0f9428c59f559196cb8eb329fccceda601046e1f9dbfb8a07e333106cdee29af",
+  "number": 51,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ },
+ "new/qara/commons-99493092": {
+  "hash": "78673d07bb8cc20ee2886cc033024e39fb18074958dca6c4f1420f2778f92f69",
+  "number": 53,
+  "status": "quarantine",
+  "label": "qara",
+  "reason": "Sujet différent, détail insuffisant ou lieu non confirmé"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "records": 895,
+ "status": {
+  "quarantine": 294,
+  "experimental-manifest": 18,
+  "manifest": 236,
+  "metadata_verified": 145,
+  "duplicate": 21,
+  "reserve": 93,
+  "discovered": 54,
+  "excluded": 32,
+  "historical": 2
+ },
+ "new_review": {
+  "approved_automatic": 305,
+  "quarantine": 137,
+  "duplicate": 20
+ },
+ "licenses": {
+  "https://creativecommons.org/licenses/by-sa/4.0": 167,
+  "https://creativecommons.org/licenses/by-sa/2.0": 23,
+  "https://creativecommons.org/licenses/by-sa/3.0": 49,
+  "https://creativecommons.org/licenses/by/3.0": 24,
+  "https://creativecommons.org/licenses/by/2.0": 24,
+  "https://creativecommons.org/publicdomain/zero/1.0/deed.en": 14,
+  "https://creativecommons.org/licenses/by-sa/3.0/": 1,
+  "https://creativecommons.org/licenses/by/3.0/pl/deed.en": 1,
+  "https://creativecommons.org/licenses/by/4.0": 5,
+  "https://creativecommons.org/licenses/by-sa/2.5": 1,
+  "https://creativecommons.org/licenses/by-sa/2.0/": 15,
+  "https://creativecommons.org/licenses/by/2.0/": 20,
+  "https://creativecommons.org/publicdomain/zero/1.0/": 1,
+  "https://creativecommons.org/licenses/by/3.0/pl/": 1,
+  "https://creativecommons.org/licenses/by-sa/4.0/": 1
+ }
+}
