@@ -34,3 +34,7 @@ data/vision-final/*
 **/.env
 **/*.pem
 **/*.key
+**/*.har.gz
+**/storage-state*.json
+**/storageState*.json
+**/playwright/.auth

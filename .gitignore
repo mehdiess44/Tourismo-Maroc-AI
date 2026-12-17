@@ -36,5 +36,5 @@ trace.zip
 *.har.gz
 storage-state*.json
 storageState*.json
-playwright/.auth/
+**/playwright/.auth/
 .playwright-cli/
