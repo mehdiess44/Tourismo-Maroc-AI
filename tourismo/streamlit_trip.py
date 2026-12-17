@@ -38,6 +38,7 @@ def render_trip(api, departure_id, revision):
         state.trip_result = None
         state.trip_error = None
         state.trip_selected_departure = departure_id
+        state.trip_selected_arrival = departure_id
 
     try:
         places = api.get("/places")
@@ -55,7 +56,7 @@ def render_trip(api, departure_id, revision):
     if state.get("trip_selected_departure") not in places:
         state.trip_selected_departure = ids[0]
     if state.get("trip_selected_arrival") not in places:
-        state.trip_selected_arrival = ids[-1]
+        state.trip_selected_arrival = state.trip_selected_departure
     label = lambda identifier: places[identifier]["name"]
 
     with st.form("lot7_trip_form"):

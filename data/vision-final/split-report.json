@@ -1,0 +1,110 @@
+[
+  {
+    "label": "bab-mansour",
+    "images": 43,
+    "groups": 32,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 30,
+    "train": 18,
+    "validation": 6,
+    "test": 6
+  },
+  {
+    "label": "bou-inania",
+    "images": 34,
+    "groups": 15,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 30,
+    "train": 18,
+    "validation": 6,
+    "test": 6
+  },
+  {
+    "label": "moulay-ismail",
+    "images": 35,
+    "groups": 19,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 30,
+    "train": 18,
+    "validation": 6,
+    "test": 6
+  },
+  {
+    "label": "heri-es-souani",
+    "images": 57,
+    "groups": 29,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 30,
+    "train": 18,
+    "validation": 6,
+    "test": 6
+  },
+  {
+    "label": "dar-jamai",
+    "images": 26,
+    "groups": 6,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 26,
+    "train": 10,
+    "validation": 11,
+    "test": 5
+  },
+  {
+    "label": "bab-el-khemis",
+    "images": 20,
+    "groups": 17,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 20,
+    "train": 12,
+    "validation": 4,
+    "test": 4
+  },
+  {
+    "label": "agdal",
+    "images": 36,
+    "groups": 18,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 30,
+    "train": 18,
+    "validation": 6,
+    "test": 6
+  },
+  {
+    "label": "qara",
+    "images": 20,
+    "groups": 12,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 20,
+    "train": 11,
+    "validation": 5,
+    "test": 4
+  },
+  {
+    "label": "unknown",
+    "images": 78,
+    "groups": 45,
+    "missing_images": 0,
+    "missing_groups": 0,
+    "missing_test_groups": 0,
+    "strict": 40,
+    "train": 0,
+    "validation": 20,
+    "test": 20
+  }
+]

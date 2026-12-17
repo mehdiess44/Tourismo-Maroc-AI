@@ -11,6 +11,7 @@ COPY requirements-runtime.lock ./
 RUN pip install --no-cache-dir -r requirements-runtime.lock
 COPY tourismo ./tourismo
 COPY data ./data
+COPY configs ./configs
 COPY artifacts/vision.onnx artifacts/vision.json ./artifacts/
 COPY scripts/__init__.py scripts/verify_delivery.py scripts/load_postgis.py ./scripts/
 RUN python -m scripts.verify_delivery

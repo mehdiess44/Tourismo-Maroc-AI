@@ -1,0 +1,54 @@
+{
+  "labels": [
+    "bab-mansour",
+    "heri-es-souani",
+    null
+  ],
+  "confusion": [
+    [
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "classes": {
+    "bab-mansour": {
+      "n": 5,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "response": 0.0
+    },
+    "heri-es-souani": {
+      "n": 4,
+      "predicted": 2,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "response": 0.5
+    }
+  },
+  "n": 10,
+  "abstention": 0.8,
+  "response": 0.19999999999999996,
+  "unknown_fp": 0.0,
+  "groups": 6,
+  "median_ms": 44.10865006502718,
+  "p95_ms": 60.54620002396405,
+  "hashes": {
+    "manifest": "470e3c824518a65c380a46f8dba4d75ae39058af8ecdeba62ebf498c89a7fa87",
+    "model": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+    "gallery": "c8ee0a6dd01d3d7c9692b66ff6cebdc9adbbe01f279bdb4321a1654c7821e3db"
+  }
+}

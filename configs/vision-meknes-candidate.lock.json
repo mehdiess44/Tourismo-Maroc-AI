@@ -1,0 +1,13 @@
+{
+  "purpose": "validation-only candidate; historical test result remains exploratory",
+  "code_commit": "1f65b4affcc2d824ff08c10fc9e0963020a58a83",
+  "manifest_sha256": "6fbbe2bd0b951110b090d1147c8d9d6a1fee417942bb19312d5f7b93a0559edc",
+  "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+  "candidate_gallery_sha256": "66ff2f1ef22b1a41d93542567e77f2f3d3fe28dcec964b88655921ba62d7499d",
+  "preprocess_sha256": "d1e42f56f3d31750ba0189c31be0f4200e4fdef45be49364dc46c0b96bbf7dd1",
+  "runtime_sha256": "f1ce0012101eb84f96433fc78d9e634b21fd5febfa49b2e0c90c1aaacfca038e",
+  "diagnostic_code_sha256": "638deaee29490ac9dc1801d9a92eeaff77009f2b489f1d430014956de4e40357",
+  "validation_results_sha256": "a1cbff5fe12324bcb278e510b90e9222731b08800cf6f6950dfbd3b4ba17e2f3",
+  "per_image_export_sha256": "f99b0d8c63a65af2dcca5d771bbc89e64966f05c40d3469610ece0afd1ad3b43",
+  "test_partition_scored": false
+}

@@ -13,3 +13,19 @@ tmp/
 output/
 *.pem
 *.key
+
+# Local test, build and delivery output
+.coverage
+.pytest_tmp/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+playwright-report/
+test-results/
+outputs/
+screenshots/
+
+# Local credentials
+*.pfx
+*.p12
+secrets/

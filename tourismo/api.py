@@ -1,3 +1,5 @@
+from contextlib import asynccontextmanager
+import os
 from typing import Literal
 
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
@@ -7,14 +9,21 @@ from psycopg import Error as DatabaseError
 
 from tourismo.planning import Trip, plan
 from tourismo.store import ARTIFACTS, DATA, ROOT, catalog, normalize, read_json
-from tourismo.vision import MAX_BYTES, decode, recognize
+from tourismo.vision import MAX_BYTES, active_candidate, decode, load_model, recognize
 
-app = FastAPI(title="Tourismo AI")
+@asynccontextmanager
+async def lifespan(app):
+    if os.getenv("TOURISMO_VISION_CANDIDATE"):
+        model, _ = load_model()
+        active_candidate(model["model_version"])
+    yield
+
+
+app = FastAPI(title="Tourismo AI", lifespan=lifespan)
 
 
 @app.exception_handler(DatabaseError)
 async def database_unavailable(request: Request, error: DatabaseError):
-    # Ne pas exposer les détails de connexion ni les secrets dans la réponse.
     return JSONResponse({"detail": "Catalogue temporairement indisponible. Réessayez."}, status_code=503)
 
 
@@ -32,9 +41,17 @@ async def limit_photo_form(request: Request, call_next):
 @app.get("/health")
 def health():
     catalog()
-    return {"status": "ok", "vision_configured": all(
+    response = {"status": "ok", "vision_configured": all(
         (ARTIFACTS / name).is_file() for name in ("vision.json", "vision.onnx")
     ), "network_ready": (DATA / "network.json").is_file()}
+    if os.getenv("TOURISMO_VISION_CANDIDATE"):
+        try:
+            model, _ = load_model()
+            _, identity = active_candidate(model["model_version"])
+        except (OSError, ValueError, KeyError, RuntimeError, TypeError) as error:
+            raise HTTPException(503, "Configuration de vision indisponible.") from error
+        response["vision"] = dict(identity, model_version=model["model_version"])
+    return response
 
 
 @app.get("/catalog")
@@ -55,7 +72,10 @@ def entity(identifier: str):
 @app.post("/recognitions")
 def recognition(kind: Literal["monument", "artisanat"] = Form(), photo: UploadFile = File()):
     try:
-        image = decode(photo.file.read(MAX_BYTES + 1))
+        content = photo.file.read(MAX_BYTES + 1)
+        if len(content) > MAX_BYTES:
+            raise HTTPException(413, "La photo dépasse 5 Mio.")
+        image = decode(content)
     except ValueError as error:
         raise HTTPException(422, str(error)) from error
     finally:

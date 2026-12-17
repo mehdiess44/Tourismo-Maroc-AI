@@ -1,0 +1,168 @@
+{
+  "dhash_max": 5,
+  "phash_max": 6,
+  "pairs": [
+    {
+      "ids": [
+        "bab-mansour-2007",
+        "commons-104483431"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "bab-mansour-2018",
+        "commons-72839415"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-22910495",
+        "ov-9f171710-6317-416d-8ee2-89bf86e492a6"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-92861291",
+        "ov-256f680f-950c-4a7d-8059-b90b3c33a5a6"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-117864323",
+        "ov-37a63df5-1d10-4310-a794-f7aa76e281b0"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 5,
+      "phash_distance": 26
+    },
+    {
+      "ids": [
+        "commons-24200452",
+        "ov-6e5937b2-4bed-41c8-b0b3-0c7deaaa173c"
+      ],
+      "sha256_match": true,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-55033063",
+        "commons-58861408"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-55033123",
+        "commons-58861423"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 2,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-55033161",
+        "commons-58861469"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 1,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-55033170",
+        "commons-58861472"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 2
+    },
+    {
+      "ids": [
+        "commons-77170418",
+        "commons-89357479"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 4,
+      "phash_distance": 20
+    },
+    {
+      "ids": [
+        "commons-89400671",
+        "ov-357efed1-e49d-4f17-ab41-4280ba410f3e"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-92860246",
+        "ov-d5952362-cc35-4884-9717-04d8222c7395"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-92860538",
+        "ov-c5984f6d-3adc-4403-b679-94ed6543986e"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 1,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-92860609",
+        "ov-c47db16a-2689-4d04-a714-67cad93ece51"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-92860727",
+        "ov-a820185f-6ec9-4f8a-ba7a-ef45c2e7d408"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 0,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "commons-97730237",
+        "ov-bf876822-4c0d-4001-9372-dbcca59ac20f"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 1,
+      "phash_distance": 0
+    },
+    {
+      "ids": [
+        "ov-1dfbd3dc-39fe-4f03-8de4-f5f2e186eea5",
+        "ov-37a63df5-1d10-4310-a794-f7aa76e281b0"
+      ],
+      "sha256_match": false,
+      "dhash_distance": 5,
+      "phash_distance": 10
+    }
+  ]
+}

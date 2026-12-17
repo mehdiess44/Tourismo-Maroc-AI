@@ -1,0 +1,648 @@
+@font-face {
+  font-family: Manrope;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url('@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'DM Serif';
+  font-style: italic;
+  font-display: swap;
+  src: url('@fontsource/dm-serif-display/files/dm-serif-display-latin-400-italic.woff2')
+    format('woff2');
+}
+:root {
+  --ink: #173b29;
+  --paper: #faf7ea;
+  --green: #244d32;
+  --cream: #fffdf5;
+  --sage: #e2eccd;
+  --clay: #b66a43;
+  --pad: clamp(1rem, 5vw, 6rem);
+  --space: clamp(3.8rem, 8vw, 8rem);
+  --radius: 22px;
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+body {
+  padding: 0;
+}
+main,
+header,
+footer {
+  max-width: none;
+}
+main:not(.home) {
+  max-width: 1380px;
+  padding: 0 var(--pad) var(--space);
+  min-height: 75svh;
+}
+main:not(.home) > nav {
+  padding: 12px 0 24px;
+}
+button,
+button.primary {
+  border-radius: 99px;
+  padding: 13px 23px;
+  font-weight: 650;
+  line-height: 1.32;
+}
+button svg,
+.craftLinks svg {
+  transition: transform 0.24s;
+}
+button:hover svg:last-child:not(:first-child) {
+  transform: translateX(3px);
+}
+h1,
+.home h2,
+.farewell h2,
+.brand,
+h3,
+.heritageCard strong {
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1.04;
+}
+h1,
+.home h2,
+.farewell h2 {
+  font-size: clamp(2.5rem, 4.6vw, 4.7rem);
+  margin: 18px 0;
+  text-wrap: balance;
+}
+em {
+  font:
+    italic 400 1.025em/1 'DM Serif',
+    Georgia,
+    serif;
+  letter-spacing: -0.045em;
+}
+.topbar,
+.footline,
+.row,
+.photoNote,
+.cta,
+.photoNote span,
+.filters,
+.steps,
+.craftLinks,
+.round,
+.kicker {
+  display: flex;
+  align-items: center;
+}
+.topbar,
+.footline,
+.row,
+.photoNote {
+  justify-content: space-between;
+}
+.topbar {
+  margin: 0;
+  padding: clamp(14px, 2vw, 30px) var(--pad);
+  gap: 14px;
+  position: relative;
+  z-index: 5;
+}
+.floating {
+  position: absolute;
+  inset: 0 0 auto;
+  color: var(--cream);
+  border: 0;
+}
+.brand,
+.brand:hover,
+.brand:active {
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: clamp(1.1rem, 1.6vw, 1.55rem);
+  gap: 6px;
+}
+.brand sup {
+  align-self: center;
+  margin-top: -0.7em;
+  font: 800 0.54em Manrope;
+  letter-spacing: 0;
+}
+.floating nav,
+.glass,
+.photoNote button,
+.menu {
+  border: none;
+  background: rgb(16 44 33/0.52);
+  backdrop-filter: blur(15px);
+  color: var(--cream);
+}
+.floating nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 40px;
+  padding: 0 10px;
+  gap: 0;
+}
+.floating a {
+  font-size: 0.88rem;
+  color: inherit;
+  min-height: 46px;
+  text-decoration: none;
+  padding: 0 15px;
+}
+.floating a:hover {
+  color: var(--sage);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.menu {
+  display: none;
+}
+.scan,
+.home button:not(.heritageCard, .filters button, .motion, .link),
+.farewell button {
+  font-size: 0.925rem;
+  min-height: 50px;
+  gap: 14px;
+}
+.scan,
+.cta button:first-child,
+.farewell button {
+  border-color: transparent;
+  background: var(--cream);
+  color: var(--ink);
+}
+.scan:hover,
+.cta button:first-child:hover,
+.farewell button:hover {
+  background: var(--sage);
+}
+.wrap {
+  width: min(100% - 2 * var(--pad), 1400px);
+  margin-inline: auto;
+}
+.home section:focus {
+  outline: none;
+}
+.landscape {
+  position: relative;
+  background: var(--green);
+  color: var(--cream);
+  isolation: isolate;
+}
+.panorama {
+  position: absolute;
+  inset: 0 0 auto;
+  height: calc(100% - 15rem);
+  overflow: hidden;
+  z-index: -1;
+}
+.panorama img,
+.cover img,
+.editorialPhoto img,
+.polaroid img,
+.originPhoto img,
+.banner img,
+.tileFallback {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.panorama picture {
+  display: block;
+  height: 100%;
+}
+.panorama img {
+  object-position: 50% 58%;
+  animation: drift 32s ease-in-out infinite alternate;
+}
+.paused .panorama img {
+  animation-play-state: paused;
+}
+.panorama:after,
+.banner:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      #102e34a8,
+      transparent 27%,
+      transparent 53%,
+      #14331da6 74%,
+      var(--green) 100%
+    ),
+    radial-gradient(ellipse at 50% 39%, #171f1c9e 14%, #181e193d 67%);
+}
+.hero {
+  position: relative;
+  text-align: center;
+  min-height: clamp(660px, 85svh, 1050px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 8rem var(--pad) 6rem;
+}
+.hero h1 {
+  font-size: clamp(3rem, 8.6vw, 8rem);
+  letter-spacing: -0.077em;
+  line-height: 0.98;
+  margin: 24px 0 26px;
+  text-shadow: 0 2px 16px #0b1f242b;
+  animation: headline 0.6s ease-out both;
+}
+.kicker {
+  text-transform: uppercase;
+  font-weight: 750;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  line-height: 1.6;
+}
+.hero p,
+.discover p:not([role]) {
+  color: inherit;
+}
+.hero p {
+  max-width: 25em;
+  font-size: clamp(1rem, 1.32vw, 1.24rem);
+  text-wrap: balance;
+  margin: 0 0 26px;
+  text-shadow: 0 1px 7px #17251a;
+}
+.cta,
+.craftLinks {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.cta {
+  justify-content: center;
+  animation: arrive 0.85s 0.1s both;
+}
+.cta svg,
+.farewell button svg,
+.seeAll svg,
+.primary svg {
+  width: 19px;
+}
+.cta button:first-child svg,
+.round svg,
+.farewell button svg {
+  rotate: -42deg;
+}
+.glass:hover,
+.motion:hover,
+.menu:hover {
+  background: var(--ink);
+}
+.photoNote {
+  position: absolute;
+  bottom: 1.4rem;
+  right: var(--pad);
+  gap: 10px;
+  font-size: 0.84rem;
+}
+.photoNote span {
+  gap: 6px;
+  text-shadow: 0 1px 3px #000;
+}
+.photoNote svg {
+  width: 16px;
+}
+button.motion {
+  padding: 0;
+  width: 44px;
+  height: 44px;
+}
+.discover {
+  padding: 1rem 0 clamp(3rem, 5vw, 5rem);
+}
+.row {
+  gap: 18px;
+  align-items: end;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.row h2 {
+  font-size: clamp(1.9rem, 3.15vw, 3.4rem);
+  margin: 9px 0 0;
+}
+.filters {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.filters button {
+  font-size: 0.91rem;
+  padding: 10px 18px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+}
+.filters button:hover {
+  border-color: currentColor;
+}
+.filters [aria-pressed='true'] {
+  background: var(--green);
+  color: var(--cream);
+}
+.discover .filters [aria-pressed='true'] {
+  background: var(--cream);
+  color: var(--ink);
+}
+.collection {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px clamp(14px, 2vw, 32px);
+}
+.heritageCard,
+.heritageCard:hover {
+  display: block;
+  background: none;
+  border: 0;
+  text-align: left;
+  padding: 0;
+  color: inherit;
+  border-radius: 16px;
+}
+.cover {
+  position: relative;
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 1.55;
+  background: var(--sage);
+}
+.cover img[src*='zellige'] {
+  object-position: 50% 93%;
+}
+.cover img[src*='bou-inania'] {
+  object-position: 50% 74%;
+}
+.cover img {
+  transition: transform 0.45s;
+}
+.heritageCard:hover img {
+  transform: scale(1.04);
+}
+.round {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  background: var(--cream);
+  color: var(--green);
+  border-radius: 50%;
+}
+.heritageCard small {
+  color: inherit;
+  font-size: 0.71rem;
+  margin: 16px 0 6px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.heritageCard strong {
+  display: block;
+  font-size: clamp(1.35rem, 2vw, 2.2rem);
+  letter-spacing: -0.045em;
+}
+.seeAll {
+  margin: 36px auto 0;
+  display: flex;
+  background: none;
+  color: inherit;
+  border-color: #ffffff88;
+}
+.seeAll:hover {
+  background: var(--ink);
+}
+.intro,
+.farewell {
+  text-align: center;
+  padding-block: var(--space);
+}
+.intro .kicker,
+.farewell .kicker {
+  justify-content: center;
+}
+.intro > p {
+  max-width: 32rem;
+  margin: 24px auto;
+}
+.steps {
+  justify-content: space-around;
+  margin-top: clamp(36px, 5vw, 80px);
+  gap: 24px;
+  align-items: start;
+}
+.steps svg {
+  width: 36px;
+  height: 36px;
+  color: var(--bronze);
+  stroke-width: 1.4;
+}
+.steps h3 {
+  font-size: 1.45rem;
+  margin: 14px 0 8px;
+  letter-spacing: -0.04em;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6vw;
+}
+.vision {
+  background: #e8eedc;
+  border-radius: var(--radius);
+  overflow: hidden;
+  gap: 0;
+}
+.editorialPhoto {
+  position: relative;
+  align-self: stretch;
+  min-height: 420px;
+}
+.editorialPhoto img {
+  position: absolute;
+  inset: 0;
+}
+.editorialPhoto span {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  background: var(--paper);
+  border-radius: 22px;
+  padding: 7px 16px;
+  font-size: 0.85rem;
+}
+.story {
+  padding: clamp(22px, 4.6vw, 76px);
+}
+.story p {
+  max-width: 28rem;
+  font-size: 1.08rem;
+  margin: 22px 0;
+}
+.home .story button.primary,
+.planPreview button.primary {
+  width: auto;
+}
+.craft,
+.faq,
+.sage {
+  padding-block: var(--space);
+}
+.craft .story,
+.sage .story {
+  padding-block: 0;
+  padding-left: 2vw;
+  padding-right: 0;
+}
+.polaroid {
+  width: 91%;
+  justify-self: center;
+  padding: 14px 14px 24px;
+  background: var(--cream);
+  transform: rotate(3deg);
+  box-shadow: 0 14px 35px #46311014;
+}
+.polaroid img {
+  aspect-ratio: 1.4;
+  height: auto;
+}
+.polaroid em {
+  display: block;
+  font-size: 1.65rem;
+  margin: 16px 0 7px;
+}
+.craftLinks {
+  gap: 7px;
+  margin-bottom: 12px;
+}
+.home .craftLinks button {
+  font-size: 0.92rem;
+  padding: 8px 14px;
+  min-height: 44px;
+}
+.craftLinks svg {
+  width: 16px;
+}
+.sage {
+  background: var(--sage);
+}
+.story .rosette {
+  width: 76px;
+  margin-top: 18px;
+}
+.planPreview,
+.planner > div:last-child,
+.columns > div:last-child,
+.entry .copy {
+  padding: clamp(20px, 3vw, 44px);
+  border-radius: var(--radius);
+  background: var(--cream);
+  box-shadow: 0 12px 40px #11281809;
+}
+.originPhoto {
+  height: clamp(160px, 17vw, 250px);
+  overflow: hidden;
+  border-radius: 14px;
+  margin: 20px 0;
+}
+.faq {
+  align-items: start;
+}
+.faq details {
+  margin: 0;
+  border-top: 0;
+}
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 20px 0;
+}
+.faq summary:after {
+  content: '+';
+  font-size: 1.4rem;
+}
+.faq details[open] summary:after {
+  content: '−';
+}
+.faq p {
+  margin: 0 0 24px;
+}
+footer {
+  background: var(--green);
+  color: var(--cream);
+  padding: 0 var(--pad);
+}
+footer a,
+footer p,
+footer summary {
+  color: inherit;
+}
+.footline {
+  border-top: 1px solid #ffffff40;
+  flex-wrap: wrap;
+  padding-block: 20px;
+  gap: 12px;
+}
+.farewell h2 {
+  font-size: clamp(3rem, 7vw, 7rem);
+  margin: 26px 0 34px;
+}
+.credits[open] {
+  width: 100%;
+}
+.credits div {
+  border-top: 1px solid #ffffff35;
+}
+.credits summary {
+  min-height: 44px;
+}
+.tileFallback {
+  background: var(--sage) center / 50px no-repeat url('./assets/porte.svg');
+}
+@keyframes drift {
+  to {
+    transform: scale(1.065);
+  }
+}
+@keyframes headline {
+  from {
+    opacity: 0.8;
+    transform: translateY(8px);
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.arrived {
+  animation: arrive 0.65s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion {
+    display: none;
+  }
+}
