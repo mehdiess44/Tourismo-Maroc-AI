@@ -23,7 +23,7 @@ def augment(im,kind):
 def main():
     root=ROOT/'workspace-data/phase2/v2'; manifest=DATA/'vision-final/manifest.json'; images=ROOT/'workspace-data/vision-final/images'; model=ARTIFACTS/'vision.onnx'
     rows=json.loads(manifest.read_text(encoding='utf-8')); train=[r for r in rows if r['partition']=='train']; val=[r for r in rows if r['partition']=='validation']; labels=sorted({r['label'] for r in train}); y=np.array([labels.index(r['label']) for r in train]); yv=np.array([labels.index(r['label']) if r['label'] else -1 for r in val])
-    key,_=cache_key(manifest,model); original,validation=read_vectors(ROOT/f'workspace-data/phase2/diagnostics/embeddings-{key}.npz',train,val); cfg={'size':224,'mean':[.48145466,.4578275,.40821073],'std':[.26862954,.26130258,.27577711]}; rt=session(model)
+    key,_=cache_key(manifest,model); original_vectors,validation=read_vectors(ROOT/f'workspace-data/phase2/diagnostics/embeddings-{key}.npz',train,val); cfg={'size':224,'mean':[.48145466,.4578275,.40821073],'std':[.26862954,.26130258,.27577711]}; rt=session(model)
     aug_key=hashlib.sha256(json.dumps({'parent':key,'variants':VARIANTS,'code':digest(Path(__file__))},sort_keys=True).encode()).hexdigest(); cache=root/f'augment-{aug_key}.npz'
     if cache.exists(): data=np.load(cache,allow_pickle=False); augment_vecs=data['train']; xval=data['validation']; aug_groups=data['groups']; aug_y=data['y']
     else:
@@ -37,7 +37,7 @@ def main():
         augment_vecs=np.stack(vectors).astype('float32'); aug_groups=np.array(groups); aug_y=np.array(labels_aug)
         xval=validation; np.savez_compressed(cache,train=augment_vecs,groups=aug_groups,y=aug_y,validation=xval)
     # Keep original examples and all four deterministic views in training.
-    xa=np.concatenate([original,augment_vecs]).astype('float32')
+    xa=np.concatenate([original_vectors,augment_vecs]).astype('float32')
     groups=np.concatenate([[row['group'] for row in train],aug_groups])
     y_aug=np.concatenate([y,aug_y])
     fake_rows=[{'group':str(g),'label':labels[int(t)]} for g,t in zip(groups,y_aug)]; folds=grouped_folds(fake_rows); cv=[]

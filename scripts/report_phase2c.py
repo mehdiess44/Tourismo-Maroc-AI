@@ -1,8 +1,8 @@
 """Render compact experiment tables, graphics and the V2 diagnostic board."""
 import csv
-import json
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from scripts.audit_phase2c_reserve import DATA, IMAGES, ROOT, read, save
@@ -18,6 +18,13 @@ EXPERIMENTS = {"v2": "V2", "reserve": "V3 · Réserve", "group": "V3 · Groupes"
 
 
 def diagnostic(input_csv, dest):
+    import matplotlib
+    from scripts.diagnose_clip_validation import baseline_vectors
+    from tourismo.store import ARTIFACTS, ROOT as REPO
+    from tourismo.vision_fusion import fuse
+
+    face = Path(matplotlib.get_data_path()) / "fonts/ttf/DejaVuSans.ttf"
+    font = lambda size: ImageFont.truetype(str(face), size)
     with input_csv.open(encoding="utf-8-sig", newline="") as stream:
         rows = [r for r in csv.DictReader(stream, delimiter=";")
                 if r["Réel"] != "inconnu" and r["Décision V2"] == "-"]
@@ -25,17 +32,48 @@ def diagnostic(input_csv, dest):
     canvas = Image.new("RGB", (1140, 75 + 179 * ((len(rows) + 3) // 4)), "#f2f3ee")
     draw = ImageDraw.Draw(canvas)
     draw.text((16, 14), "Meknès  /  19 abstentions de V2 en validation", fill="#18372f",
-              font=ImageFont.load_default(size=27))
+              font=font(27))
     for i, row in enumerate(rows):
         left, top = 16 + i % 4 * 282, 67 + i // 4 * 179
         photo = Image.open(IMAGES / (row["Photo"] + ".jpg")).convert("RGB")
         photo.thumbnail((267, 118))
         canvas.paste(photo, (left, top))
         draw.text((left, top+120), LABELS[row["Réel"]] + " → " + LABELS[row["Top1 V2"]],
-                  font=ImageFont.load_default(size=12), fill="#18372f")
-        draw.text((left, top+137), row["Seuils non atteints"], font=ImageFont.load_default(size=11), fill="#563f32")
-        draw.text((left, top+152), row["Photo"], font=ImageFont.load_default(size=9), fill="#563f32")
+                  font=font(12), fill="#18372f")
+        draw.text((left, top+137), row["Seuils non atteints"], font=font(11), fill="#563f32")
+        draw.text((left, top+152), row["Photo"], font=font(9), fill="#563f32")
     canvas.save(dest, quality=90)
+    manifest = DATA / "manifest.json"
+    records = read(manifest)
+    train = [r for r in records if r["partition"] == "train"]
+    val = [r for r in records if r["partition"] == "validation"]
+    _, xv = baseline_vectors(manifest, ARTIFACTS / "vision.onnx", train, val)
+    positions = {r["id"]: (i, r) for i, r in enumerate(val)}
+    cfg = read(REPO / "configs/vision-meknes-ridge-v2.json")
+    ridge = cfg["ridge"]
+    labels = cfg["class_labels"]
+    references = np.array(cfg["clip_reference_labels"])
+    gallery = np.array(cfg["clip_gallery"])
+    diagnostic_rows = []
+    for row in rows:
+        at, record = positions[row["Photo"]]
+        vector = xv[at].astype(np.float64)
+        values = gallery @ vector
+        best_refs = {label: max(np.flatnonzero(references == label), key=lambda j: values[j]) for label in labels}
+        clip = np.array([values[best_refs[label]] for label in labels])
+        ridge_scores = (vector - ridge["mean"]) @ ridge["coef"] + ridge["target_mean"]
+        combined = fuse(ridge_scores, clip, cfg["fusion_weight"])
+        order = np.argsort(-combined, kind="stable")
+        if labels[order[0]] != row["Top1 V2"]:
+            raise ValueError(f"V2 diagnostic mismatch {record['id']}")
+        diagnostic_rows.append(dict(
+            photo=record["id"], actual=record["label"], source=record["source"],
+            author=record["author"], license=record["license"], thresholds_failed=row["Seuils non atteints"],
+            best_two=[dict(label=labels[i], score=float(combined[i]), clip=float(clip[i]),
+                           nearest_photo=train[best_refs[labels[i]]]["id"]) for i in order[:2]],
+            nearest_correct_photo=train[best_refs[record["label"]]]["id"],
+        ))
+    save(dest.with_suffix(".json"), diagnostic_rows)
 
 
 def plots(experiments, winner, output):

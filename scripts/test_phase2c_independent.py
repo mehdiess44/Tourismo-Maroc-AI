@@ -1,5 +1,6 @@
 """Evaluate a sealed, separately sourced test set in one pass."""
 import argparse
+import json
 import re
 from collections import Counter
 from math import ceil, comb
@@ -16,6 +17,22 @@ from scripts.vision_calibration import summarize
 from tourismo.store import ARTIFACTS, ROOT
 from tourismo.vision import rank, scores
 from tourismo.vision_candidate import code_digest, load_candidate
+
+
+RUNTIME_FILES = ("tourismo/vision.py", "tourismo/vision_candidate.py", "tourismo/vision_fusion.py",
+                 "scripts/test_phase2c_independent.py", "scripts/vision_calibration.py")
+
+
+def seal(config, manifest, target):
+    model_sha = digest(ARTIFACTS / "vision.onnx")
+    load_candidate(config.resolve(), model_sha)
+    lock = dict(test_manifest_sha256=digest(manifest), config_sha256=digest(config),
+                config_lock_sha256=digest(config.with_suffix(".lock.json")), model_sha256=model_sha,
+                code_sha256={path: code_digest(ROOT / path) for path in RUNTIME_FILES})
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with target.open("x", encoding="utf8") as f:
+        json.dump(lock, f, indent=2)
+        f.write("\n")
 
 
 def upper_95(successes, n):
@@ -39,10 +56,8 @@ def evaluate(config_path, freeze_path, manifest, directory, output):
     paths = {str(manifest): freeze["test_manifest_sha256"], str(config_path): freeze["config_sha256"],
              str(config_path.with_suffix(".lock.json")): freeze["config_lock_sha256"],
              str(model): freeze["model_sha256"]}
-    required_code = ("tourismo/vision.py", "tourismo/vision_candidate.py", "tourismo/vision_fusion.py",
-                     "scripts/test_phase2c_independent.py", "scripts/vision_calibration.py")
     code = freeze["code_sha256"]
-    if set(code) != set(required_code):
+    if set(code) != set(RUNTIME_FILES):
         raise ValueError("Le verrou du test doit inclure l’inférence et l’évaluateur.")
     if (any(digest(Path(path)) != want for path, want in paths.items()) or
             any(code_digest(ROOT / path) != want for path, want in code.items())):
@@ -126,7 +141,15 @@ def evaluate(config_path, freeze_path, manifest, directory, output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    for name in ("config", "freeze", "manifest", "images", "output"):
+    parser.add_argument("--seal", action="store_true")
+    for name in ("config", "freeze", "manifest"):
         parser.add_argument("--" + name, required=True, type=Path)
+    parser.add_argument("--images", type=Path)
+    parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    evaluate(args.config, args.freeze, args.manifest, args.images, args.output)
+    if args.seal:
+        seal(args.config, args.manifest, args.freeze)
+    else:
+        if args.images is None or args.output is None:
+            parser.error("--images and --output are required for evaluation")
+        evaluate(args.config, args.freeze, args.manifest, args.images, args.output)
