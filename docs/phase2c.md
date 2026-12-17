@@ -36,18 +36,9 @@ Le diagnostic V2 attribue dix refus à de bonnes premières prédictions. Sept b
 
 Trois sous-agents Antigravity ont examiné le protocole de réserve, les variantes Ridge/prototypes et les contrôles Docker/API. Codex a vérifié leurs recommandations sur le code et les données locales.
 
-## Démarrer sur le PC A
+## Démarrer la démonstration
 
-Ouvrir [le conteneur de démonstration local](http://127.0.0.1:18883/) s’il est actif. La route de santé indique l’empreinte de la configuration et celle de l’encodeur.
-
-Démarrage autonome sans base de données externe. Le catalogue embarqué prend le relais. Dans PowerShell, depuis la racine du clone avec Git LFS restauré.
-
-```powershell
-docker build -t tourismo-phase2c:final .
-docker run --rm -p 127.0.0.1:18885:8000 -e TOURISMO_VISION_CANDIDATE=/app/configs/vision-meknes-final.json tourismo-phase2c:final
-```
-
-Ouvrir [le guide sur le port 18885](http://127.0.0.1:18885/). Pour la recette avec PostGIS, utiliser une base dédiée initialisée par `python -m scripts.load_postgis`. Pour un retour V2, choisir `/app/configs/vision-meknes-ridge-v2.json` et relancer le conteneur. Le démarrage sans variable active le mode historique. Un chemin erroné arrête le serveur avec un diagnostic dans les journaux. Les scores fusionnés ne sont pas des probabilités.
+Le [guide de démarrage](../README.md) décrit V3 avec PostGIS, le contrôle de l’identité du candidat et le retour V2. Les scores fusionnés ne sont pas des probabilités.
 
 ## Reproduire les expériences
 
