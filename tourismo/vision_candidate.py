@@ -24,7 +24,7 @@ def load_candidate(path, model_sha256):
     model = lock.get("onnx_model_sha256") or lock.get("model_sha256")
     manifest = ROOT / lock.get("manifest_path", "data/vision-final/manifest.json")
     if expected != actual or model_sha256 != model or digest(manifest) != lock.get("manifest_sha256"):
-        raise ValueError("Empreinte du candidat, de CLIP ou du manifeste AV incorrecte.")
+        raise ValueError("Empreinte du candidat, de CLIP ou du manifeste incorrecte.")
     catalog_labels = {row["id"] for row in read_json(DATA / "catalog.json") if row["kind"] == "monument"}
     method = config.get("method")
     if method == "ridge_clip_v2":
@@ -53,6 +53,8 @@ def load_candidate(path, model_sha256):
         classifier, score_type = "clip_top2", "cosine_top2_mean"
     else:
         raise ValueError("Classificateur de monument non pris en charge.")
+    if config.get("embedding_mode", "single") not in ("single", "multi_view"):
+        raise ValueError("Mode de prétraitement inconnu.")
     if (set(references) != catalog_labels or vectors.shape != (len(references), 512) or
             not np.isfinite(vectors).all() or not np.allclose(np.linalg.norm(vectors, axis=1), 1, atol=1e-4) or
             config["size"] != 224 or np.shape(config["mean"]) != (3,) or np.shape(config["std"]) != (3,) or

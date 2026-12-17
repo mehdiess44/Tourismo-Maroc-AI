@@ -4,8 +4,6 @@ from collections import Counter
 from hashlib import sha256
 import importlib.metadata
 import json
-import math
-from pathlib import Path
 
 import numpy as np
 
@@ -144,7 +142,7 @@ def selection_key(metrics):
             metrics["min_class_coverage"], metrics["macro_f1"], metrics["known_coverage"])
 
 
-def experiment(mode, reference, train, val, runtime, vectors, val_vectors):
+def experiment(mode, reference, train, val, vectors, val_vectors):
     labels = reference["class_labels"]
     y = np.array([labels.index(r["label"]) for r in train])
     truth = np.array([labels.index(r["label"]) if r["label"] else -1 for r in val])
@@ -210,7 +208,7 @@ def main(modes):
             params = dict(reference, embedding_mode="multi_view")
             xt = embeddings(train, 5, params, runtime)
             xv = embeddings(val, 1, params, runtime)[:, 0]
-        result = experiment(mode, reference, train, val, runtime, xt, xv)
+        result = experiment(mode, reference, train, val, xt, xv)
         save(out / (mode + ".json"), result)
         print(mode, selection_key(result["validation"]), result["validation"]["top1"], flush=True)
 
