@@ -9,6 +9,8 @@ from threading import Lock
 from PIL import Image, ImageOps
 
 from tourismo.store import ARTIFACTS, read_json
+from tourismo.vision_candidate import load_candidate
+from tourismo.vision_fusion import fuse, normalize_embedding
 
 MAX_BYTES = 5 * 1024 * 1024
 MAX_PIXELS = 16_000_000
@@ -63,19 +65,27 @@ def preprocess(image, config):
     return values.transpose(2, 0, 1)[None]
 
 
+def clip_embedding(image, config, session):
+    inputs = session.get_inputs()[0].name
+    first = normalize_embedding(session.run(["image_embeds"], {inputs: preprocess(image, config)})[0].ravel())
+    if config.get("embedding_mode") != "multi_view":
+        return first
+    second = normalize_embedding(session.run(["image_embeds"], {inputs: preprocess(
+        image, dict(config, preprocess_mode="contain"))})[0].ravel())
+    return normalize_embedding(first + second)
+
+
 def scores(image, config, session):
     import numpy as np
 
-    output = session.run(None, {session.get_inputs()[0].name: preprocess(image, config)})[0].ravel()
     if config.get("method") == "ridge_clip_v2":
-        vector = output / max(np.linalg.norm(output), 1e-12)
+        vector64 = clip_embedding(image, config, session).astype("float64")
         model = config["ridge"]
-        vector64 = vector.astype("float64")
         return {"ridge": (vector64 - np.asarray(model["mean"], dtype="float64")) @ np.asarray(model["coef"], dtype="float64") + np.asarray(model["target_mean"], dtype="float64"),
                 "clip": np.asarray(config["clip_gallery"], dtype="float64") @ vector64}
+    output = session.run(None, {session.get_inputs()[0].name: preprocess(image, config)})[0].ravel()
     if config["method"] == "clip":
-        vector = output / max(np.linalg.norm(output), 1e-12)
-        return np.asarray(config["gallery"], dtype="float32") @ vector
+        return np.asarray(config["gallery"], dtype="float32") @ normalize_embedding(output)
     return output
 
 
@@ -117,9 +127,7 @@ def rank(values, config, kind, eligible, threshold=None):
             ordered_ridge = np.asarray([ridge_by_class[label] for label in active], dtype="float64")
             if not np.isfinite(ordered_clip).all():
                 raise ValueError("Similarité CLIP manquante.")
-            rz = (ordered_ridge - ordered_ridge.mean()) / max(ordered_ridge.std(), 1e-12)
-            cz = (ordered_clip - ordered_clip.mean()) / max(ordered_clip.std(), 1e-12)
-            fused = config["fusion_weight"] * rz + (1 - config["fusion_weight"]) * cz
+            fused = fuse(ordered_ridge, ordered_clip, config["fusion_weight"])
             fused_order = sorted(zip(active, fused), key=lambda pair: (-pair[1], pair[0]))
             label, score = fused_order[0]
             gap = score - fused_order[1][1] if len(fused_order) > 1 else float("inf")
@@ -156,26 +164,26 @@ def rank(values, config, kind, eligible, threshold=None):
     return {"status": "uncertain", "candidates": []}
 
 
+def active_candidate(model_version):
+    configured = os.getenv("TOURISMO_VISION_CANDIDATE")
+    if not configured:
+        return None, {}
+    return load_candidate(Path(configured).resolve(), model_version.removeprefix("sha256:"))
+
+
 def recognize(image, kind, eligible):
     with inference_lock:
         try:
-            config, session = load_model()
-            model_version = config.get("model_version")
-            configured = os.getenv("TOURISMO_VISION_CANDIDATE")
-            candidate_gallery = Path(configured) if configured else None
-            if candidate_gallery is not None and candidate_gallery.is_file():
-                candidate = read_json(candidate_gallery)
-                # A monument-only candidate must leave other catalog kinds on
-                # the historical recognizer until they have their own data.
-                supports_kind = (kind in candidate.get("supported_kinds", ["monument"])
-                                 if candidate.get("method") == "ridge_clip_v2" else True)
-                if supports_kind:
-                    candidate["model_version"] = model_version or candidate.get("model_version")
-                    config = candidate
+            base, session = load_model()
+            model_version = base.get("model_version")
+            candidate, identity = active_candidate(model_version) if kind == "monument" else (None, {})
+            config = candidate if candidate is not None else base
             result = rank(scores(image, config, session), config, kind, eligible)
-            result["model_version"] = config.get("model_version")
-            return result
+            return dict(result, model_version=model_version, **identity)
         except Exception:
             if hasattr(load_model, "cache_clear"):
                 load_model.cache_clear()
-            return {"status": "unavailable", "model_version": None, "candidates": []}
+            result = {"status": "unavailable", "model_version": None, "candidates": []}
+            if kind == "monument" and os.getenv("TOURISMO_VISION_CANDIDATE"):
+                result["detail"] = "Candidat de reconnaissance indisponible. Vérifiez la configuration et son verrou."
+            return result

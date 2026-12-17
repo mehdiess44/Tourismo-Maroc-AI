@@ -107,13 +107,13 @@ export function App(){
           {selected.related.map(id=><button key={id} onClick={()=>open(id)}>{items.find(i=>i.id===id)?.name??id}</button>)}</>:<><h2>Fiche patrimoniale</h2><p>Sélectionnez un lieu ou une famille artisanale pour consulter sa fiche et ses sources.</p></>}</section>
       </div>}
       {tab==='photo' && <div className="split"><form className="panel" onSubmit={submitPhoto}><h2>Identifier une photo</h2>
-        <p>Le modèle pilote couvre Bab Mansour et Héri es-Souani. Le catalogue donne accès aux douze fiches.</p>
+        <p>Cadrez le monument en laissant visibles ses éléments distinctifs.</p>
         <label>Type de sujet<select name="kind" onChange={clearPhoto}><option value="monument">Monument</option><option value="artisanat">Artisanat</option></select></label>
         <label>Photo <small>JPEG, PNG ou WebP · 5 Mio maximum</small><input type="file" name="photo" accept="image/jpeg,image/png,image/webp" onChange={clearPhoto} required/></label>
         <button className="primary" disabled={pending}>{pending?'Analyse en cours…':'Analyser la photo'}</button></form>
         <section className="panel" aria-live="polite" aria-busy={pending}><h2>Résultat de la recherche</h2>
           {pending && <p role="status">Analyse en cours…</p>}
-          {result && <p>{result.status==='unavailable'?'Le modèle visuel est indisponible. Choisissez une fiche manuellement.':result.status==='uncertain'?'Identification incertaine. Vérifiez les candidats ou corrigez le choix.':'Vérifiez et confirmez le candidat proposé.'}</p>}
+          {result && <p>{result.status==='unavailable'?'Le modèle visuel est indisponible. Choisissez une fiche manuellement.':result.status==='uncertain'?'Identification incertaine. Essayez une nouvelle photo du monument.':'Vérifiez et confirmez le candidat proposé.'}</p>}
           {result?.candidates.map(candidate=><button key={candidate.id} className="candidate" onClick={()=>open(candidate.id)}>Confirmer {items.find(i=>i.id===candidate.id)?.name??candidate.id}</button>)}
           <label>Corriger ou rechercher une fiche<input value={manualQuery} onChange={e=>setManualQuery(e.target.value)} placeholder="Nom ou alias"/></label>
           {manualQuery.trim() && <div className="manual-results">{manualVisible.map(item=><button key={item.id} onClick={()=>open(item.id)}>{item.name}</button>)}{catalogPending ? <p role="status">Chargement du catalogue…</p> : catalogError ? <p role="alert">{catalogError} <button onClick={loadCatalog}>Réessayer</button></p> : !manualVisible.length && <p>Aucune fiche trouvée.</p>}</div>}

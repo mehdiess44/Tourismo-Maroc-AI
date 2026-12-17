@@ -13,3 +13,5 @@ output
 .git
 data/finalisation-20261206
 .env.*
+
+delivery/vision8/*.zip

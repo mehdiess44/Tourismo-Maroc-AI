@@ -28,7 +28,7 @@ Les trois décisions métier utilisent HTTP 200. Voici une réponse de validatio
 }
 ```
 
-- **candidate** contient exactement un élément. Ouvrir sa fiche. Le score est une similarité cosinus CLIP, sans interprétation en pourcentage de confiance.
+- **candidate** contient exactement un élément. Ouvrir sa fiche. Le score dépend du classificateur. Le mode historique fournit une similarité cosinus CLIP. Les candidats ajoutent `score_type` et `candidate_version`. Le type `standardized_fusion` combine les scores Ridge et CLIP et peut dépasser 1. Ces scores ne sont pas des probabilités.
 - **uncertain** conserve la version ONNX et renvoie un tableau vide. Demander une autre photo sans afficher de suggestion.
 - **unavailable** renvoie une version nulle et un tableau vide. Proposer le catalogue manuel.
 
@@ -59,3 +59,5 @@ Omettre arrival pour revenir au départ. L’heure locale Africa/Casablanca est 
 **ok** fournit minutes, meters, geometry, departure_position, warnings et steps. Chaque étape donne id, name, position, walk, wait, visit, start, end et reason. Les durées sont en minutes. start suit l’attente et end termine la visite. La dernière étape peut représenter le seul déplacement final avec visit égal à zéro. Le tracé et les positions suivent l’ordre latitude, longitude. Afficher les réserves d’accès et d’ouverture.
 
 Les échecs métier utilisent HTTP 200 avec status, reason, steps et warnings, les deux tableaux étant vides. Les statuts sont infeasible (contraintes impossibles), no_solution (interruption), unavailable (réseau absent ou illisible), invalid (lieu ou heure incompatible) et invalid_solution (échec de vérification). Une requête hors schéma, par exemple sept heures, retourne HTTP 422.
+
+Dans le mode candidat, `GET /health` fournit le classificateur et les empreintes de la configuration et de CLIP. Un chemin candidat invalide empêche le démarrage. En mode historique, les champs du candidat sont absents.

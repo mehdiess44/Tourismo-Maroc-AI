@@ -20,6 +20,7 @@ services:
     image: ${TOURISMO_IMAGE:?Image immuable requise}
     environment:
       TOURISMO_DATABASE_URL_FILE: /run/secrets/api_database_url
+      TOURISMO_VISION_CANDIDATE: ${TOURISMO_VISION_CANDIDATE:-}
       TOURISMO_REQUIRE_DATABASE: "1"
     secrets:
       - api_database_url

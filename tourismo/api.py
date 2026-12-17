@@ -1,3 +1,5 @@
+from contextlib import asynccontextmanager
+import os
 from typing import Literal
 
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
@@ -7,9 +9,17 @@ from psycopg import Error as DatabaseError
 
 from tourismo.planning import Trip, plan
 from tourismo.store import ARTIFACTS, DATA, ROOT, catalog, normalize, read_json
-from tourismo.vision import MAX_BYTES, decode, recognize
+from tourismo.vision import MAX_BYTES, active_candidate, decode, load_model, recognize
 
-app = FastAPI(title="Tourismo AI")
+@asynccontextmanager
+async def lifespan(app):
+    if os.getenv("TOURISMO_VISION_CANDIDATE"):
+        model, _ = load_model()
+        active_candidate(model["model_version"])
+    yield
+
+
+app = FastAPI(title="Tourismo AI", lifespan=lifespan)
 
 
 @app.exception_handler(DatabaseError)
@@ -31,9 +41,17 @@ async def limit_photo_form(request: Request, call_next):
 @app.get("/health")
 def health():
     catalog()
-    return {"status": "ok", "vision_configured": all(
+    response = {"status": "ok", "vision_configured": all(
         (ARTIFACTS / name).is_file() for name in ("vision.json", "vision.onnx")
     ), "network_ready": (DATA / "network.json").is_file()}
+    if os.getenv("TOURISMO_VISION_CANDIDATE"):
+        try:
+            model, _ = load_model()
+            _, identity = active_candidate(model["model_version"])
+        except (OSError, ValueError, KeyError, RuntimeError, TypeError) as error:
+            raise HTTPException(503, "Configuration de vision indisponible.") from error
+        response["vision"] = dict(identity, model_version=model["model_version"])
+    return response
 
 
 @app.get("/catalog")
