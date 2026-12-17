@@ -22,6 +22,7 @@ COPY --from=web /source/frontend/dist ./frontend/dist
 # vision.json et vision.onnx doivent être présents dans artifacts/ à la racine
 COPY artifacts/vision.json ./artifacts/vision.json
 COPY artifacts/vision.onnx ./artifacts/vision.onnx
+COPY docs/licences/clip-mit.txt ./artifacts/NOTICE-CLIP.txt
 
 # Vérification d'empreinte à la construction (sha256sum disponible dans slim)
 RUN sha256sum artifacts/vision.onnx artifacts/vision.json
