@@ -76,6 +76,10 @@ def main():
     for a,b in zip(ridge['cv'],aug['cv']):lines.append(f"| {a['alpha']} | {a['macro_f1']:.3f} | {a['accuracy']:.3f} | {b['macro_f1']:.3f} | {b['accuracy']:.3f} |")
     lines += ['', f"Alpha retenu: {ridge['selected_alpha']} pour Ridge strict et {aug['alpha']} pour Ridge augmenté (macro-F1 moyen CV maximal). La fusion n’a pas d’hyperparamètre appris; poids {w} sélectionné dans la petite grille fixe 0,25/0,50/0,75 sur validation. Seuils fusion: score {s['ridge_threshold']:.6f}, marge {s['margin_threshold']:.6f}, cosinus CLIP {s['clip_similarity_threshold']:.6f}. Balayage des seuils par chaque valeur observée score/marge/similarité : {f['grid_size']:,} combinaisons par poids; front de Pareto retenu: {f['frontier_count']} configurations.", '',
       '## Métriques par monument — V2 fusion après abstention', '', '| Monument | n | Groupes val. | Réponses | Erreurs | Abstentions | Précision | Rappel | F1 | Couverture |', '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|']
+    train_rows=[r for r in json.loads((ROOT/'data/vision-final/manifest.json').read_text(encoding='utf-8')) if r['partition']=='train']
+    fold_sizes=[sum(r['group'] in ridge['cv_group_folds'][str(k)] for r in train_rows) for k in range(5)]
+    fold_groups=[len(ridge['cv_group_folds'][str(k)]) for k in range(5)]
+    lines.insert(lines.index('## Métriques par monument — V2 fusion après abstention'),f"Plis rééquilibrés et disjoints par auteur/groupe : {', '.join(f'{fold_groups[k]} groupes / {fold_sizes[k]} images' for k in range(5))}. Les images dérivées gardent le pli de leur source.")
     base=json.loads((ROOT/'workspace-data/phase2/diagnostics/diagnostics.json').read_text(encoding='utf-8'))
     for label,c in s['classes'].items():
         groups=base['training_references'][label]['validation_groups'];fmt=lambda x:'—' if x is None else f'{x:.1%}'

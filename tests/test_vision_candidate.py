@@ -1,4 +1,5 @@
 import numpy as np
+from collections import Counter
 
 from tourismo.vision import rank
 from scripts.ridge_clip_v2 import grouped_folds, fit_ridge, predict
@@ -63,6 +64,8 @@ def test_ridge_clip_fusion_runtime_and_grouped_cv_are_deterministic():
     folds = grouped_folds(rows)
     assert set(folds) == set(range(5))
     assert len(folds) == len(rows)
+    assert sorted(Counter(folds).values()) == [4, 4, 4, 4, 4]
+    assert all(len({rows[i]['group'] for i in np.flatnonzero(folds == fold)}) == 4 for fold in range(5))
     labels = ["a", "b"]
     model = fit_ridge(np.array([[1., 0.], [.9, .1], [0., 1.], [.1, .9]]),
                       np.array([0, 0, 1, 1]), .1, labels)

@@ -6,11 +6,11 @@ Les expériences utilisent les embeddings CLIP V1 compatibles (512 dimensions), 
 
 | Candidat | Top-1 brut validation | Couverture après abstention | Couverture min. classe | Précision réponses | FA inconnues | Erreurs connues acceptées | Macro-F1 | Latence HTTP médiane / p95 (ms) | Taille config |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| V1 Top-2 | 80.0% | 34.0% | 16.7% | 100.0% | 0/20 | 0 | 0.496 | 133.4 / 157.3 | 1.34 MB |
-| V2 Ridge strict | 82.0% | 44.0% | 16.7% | 100.0% | 0/20 | 0 | 0.605 | — | — |
+| V1 Top-2 | 80.0% | 34.0% | 16.7% | 100.0% | 0/20 | 0 | 0.496 | 107.4 / 122.9 | 1.34 MB |
+| V2 Ridge strict | 86.0% | 38.0% | 0.0% | 100.0% | 0/20 | 0 | 0.529 | — | — |
 | V2 Ridge + augmentations | 82.0% | 56.0% | 16.7% | 100.0% | 0/20 | 0 | 0.713 | — | — |
 | V2 Ridge + prétraitement contain | 82.0% | 42.0% | 16.7% | 100.0% | 0/20 | 0 | 0.584 | — | — |
-| **V2 fusion Ridge/CLIP (w=0.75)** | 82.0% | **62.0%** | **33.3%** | 100.0% | 0/20 | 0 | 0.768 | 134.9 / 165.7 | 1.43 MB |
+| **V2 fusion Ridge/CLIP (w=0.75)** | 82.0% | **62.0%** | **33.3%** | 100.0% | 0/20 | 0 | 0.768 | 111.1 / 127.6 | 1.43 MB |
 
 ### Courbe précision-couverture (validation)
 
@@ -26,14 +26,15 @@ Ridge multiclasse NumPy sur embeddings L2-normalisés, cibles one-hot, pondérat
 
 | alpha | Strict CV macro-F1 | Strict CV exactitude | Augmenté CV macro-F1 | Augmenté CV exactitude |
 |---:|---:|---:|---:|---:|
-| 0.01 | 0.794 | 0.829 | 0.786 | 0.829 |
-| 0.1 | 0.777 | 0.813 | 0.785 | 0.826 |
-| 1.0 | 0.729 | 0.764 | 0.772 | 0.811 |
-| 10.0 | 0.583 | 0.634 | 0.666 | 0.709 |
-| 100.0 | 0.587 | 0.634 | 0.578 | 0.634 |
+| 0.01 | 0.765 | 0.797 | 0.789 | 0.826 |
+| 0.1 | 0.771 | 0.805 | 0.780 | 0.816 |
+| 1.0 | 0.748 | 0.780 | 0.762 | 0.797 |
+| 10.0 | 0.665 | 0.699 | 0.679 | 0.711 |
+| 100.0 | 0.614 | 0.659 | 0.594 | 0.650 |
 
-Alpha retenu: 0.01 pour Ridge strict et 0.01 pour Ridge augmenté (macro-F1 moyen CV maximal). La fusion n’a pas d’hyperparamètre appris; poids 0.75 sélectionné dans la petite grille fixe 0,25/0,50/0,75 sur validation. Seuils fusion: score 2.007654, marge 0.117121, cosinus CLIP 0.797975. Balayage des seuils par chaque valeur observée score/marge/similarité : 357,911 combinaisons par poids; front de Pareto retenu: 39 configurations.
+Alpha retenu: 0.1 pour Ridge strict et 0.01 pour Ridge augmenté (macro-F1 moyen CV maximal). La fusion n’a pas d’hyperparamètre appris; poids 0.75 sélectionné dans la petite grille fixe 0,25/0,50/0,75 sur validation. Seuils fusion: score 2.007654, marge 0.117121, cosinus CLIP 0.797975. Balayage des seuils par chaque valeur observée score/marge/similarité : 357,911 combinaisons par poids; front de Pareto retenu: 39 configurations.
 
+Plis rééquilibrés et disjoints par auteur/groupe : 12 groupes / 25 images, 10 groupes / 24 images, 10 groupes / 26 images, 12 groupes / 24 images, 12 groupes / 24 images. Les images dérivées gardent le pli de leur source.
 ## Métriques par monument — V2 fusion après abstention
 
 | Monument | n | Groupes val. | Réponses | Erreurs | Abstentions | Précision | Rappel | F1 | Couverture |
@@ -98,7 +99,7 @@ L’audit confirme 93 entrées et catégories conformes au manifeste (Bab Mansou
 
 ## Latence, intégration et reproduction
 
-Mesure HTTP après échauffement, 70 requêtes locales, une requête d’échauffement exclue, même PC et même endpoint : V1 médiane/p95 133.35/157.28 ms; V2 fusion 134.94/165.67 ms. V2 reste proche en médiane, avec p95 plus élevée; CPU ONNX Runtime, 2 threads intra-op et 1 inter-op.
+Mesure HTTP après échauffement, 70 requêtes locales, une requête d’échauffement exclue, même PC et même endpoint : V1 médiane/p95 107.44/122.90 ms; V2 fusion 111.11/127.58 ms. V2 reste proche en médiane, avec p95 plus élevée; CPU ONNX Runtime, 2 threads intra-op et 1 inter-op.
 
 Artefact V2 sérialisé JSON (pas de pickle) : `configs/vision-meknes-ridge-v2.json`; empreintes dans `configs/vision-meknes-ridge-v2.lock.json`. Activation : `$env:TOURISMO_VISION_CANDIDATE=configs/vision-meknes-ridge-v2.json; .\.venv\Scripts\python.exe -m uvicorn tourismo.api:app`. Retour V1 : `Remove-Item Env:TOURISMO_VISION_CANDIDATE` et redémarrer.
 

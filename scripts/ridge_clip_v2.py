@@ -22,12 +22,19 @@ def grouped_folds(rows,k=5):
     fold_counts=[defaultdict(int) for _ in range(k)]; fold_sizes=[0]*k
     groups=sorted(grouped,key=lambda g:(-len(grouped[g]),hashlib.sha256(f'{SEED}:{g}'.encode()).hexdigest()))
     result={}
-    for group_index, group in enumerate(groups):
+    target_size=len(rows)/k
+    for group in groups:
         counts=defaultdict(int)
         for idx in grouped[group]: counts[rows[idx]['label']]+=1
         def cost(f):
-            return (sum(((fold_counts[f][l]+counts[l]-target[l])/max(target[l],1))**2 for l in labels),fold_sizes[f])
-        f=group_index if group_index<k else min(range(k),key=cost); result[group]=f; fold_sizes[f]+=len(grouped[group])
+            class_cost=0.0
+            for fold in range(k):
+                for label in labels:
+                    value=fold_counts[fold][label]+(counts[label] if fold==f else 0)
+                    class_cost+=((value-target[label])/max(target[label],1))**2
+            size_cost=sum(((fold_sizes[fold]+(len(grouped[group]) if fold==f else 0)-target_size)/max(target_size,1))**2 for fold in range(k))
+            return (class_cost+0.2*size_cost,fold_sizes[f],f)
+        f=min(range(k),key=cost); result[group]=f; fold_sizes[f]+=len(grouped[group])
         for label,n in counts.items(): fold_counts[f][label]+=n
     return np.array([result[r['group']] for r in rows])
 
