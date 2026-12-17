@@ -1,6 +1,6 @@
 {
   "purpose": "V2 validation candidate; historic test intentionally not scored",
-  "code_commit": "7789d73862851153a0f2692fc1c2bccfdc637737",
+  "code_commit": "5a21ba1d526c1ab8f4352b207f9505d63b908429",
   "test_partition_scored": false,
   "reserve_used": false,
   "manifest_sha256": "6fbbe2bd0b951110b090d1147c8d9d6a1fee417942bb19312d5f7b93a0559edc",
@@ -17,30 +17,30 @@
   "ridge_alpha": 0.01,
   "cv_folds": {
     "0": {
-      "groups": 24,
-      "groups_sha256": "2d14ceb9ea7438c9d9c6005bdebbbb1dba1a7837e2769b18684159cc68d8a652"
+      "groups": 12,
+      "groups_sha256": "44672398bd1a10ed0989a3e05ae5e1e0fdc8eb9057de7f68abed5f23a86888b4"
     },
     "1": {
-      "groups": 15,
-      "groups_sha256": "9ae41ec36f5827595ecc72dbb5fdc9df8e19e5d9051a487b3ba354cb6f45740d"
+      "groups": 10,
+      "groups_sha256": "08ae7d18438a7cadf534fd9f6fac4edc8b2cdf4af9cfb6e3fc9f1c49597fc778"
     },
     "2": {
-      "groups": 15,
-      "groups_sha256": "5abe08395ac497aaaecb031dbc3ae5a12069b82c3df76d37943c9e55d7a1ec3c"
+      "groups": 10,
+      "groups_sha256": "1af42aafd532739124a61996e3fc97f0b7482931d7e1b48dc68e1020c6f7ed49"
     },
     "3": {
-      "groups": 1,
-      "groups_sha256": "c359a4861447c5e1743617cd0263236c07840b98cd5c70ceee50f6dcf0269daf"
+      "groups": 12,
+      "groups_sha256": "faa500d0e17f907674e11207902aeb76668f116ba7bf82e30c77289f28294c04"
     },
     "4": {
-      "groups": 1,
-      "groups_sha256": "44b9e99b4a7b69ba57bd70edbdbdd61c551afb3d2edf65f40885d612be6916d3"
+      "groups": 12,
+      "groups_sha256": "bc04d7f5d88517446cdc67d0033a0c873b18a3462ff026747508dc786586c434"
     }
   },
   "train_validation_cache_sha256": "c2f22cb95e04694263523379f2058f1e8d957f4751288e3f2f6369217cba0a29",
   "augmentation_cache_sha256": "560eac137ec65217bd78dbd6dffe450454df6f36b3a3822868d231fa7825d634",
   "evaluation_result_sha256": "cc4bdf243c622ade3eda6b990b60570fea9a5931e51018e0c27ee5baebd6a74b",
-  "http_parity_summary_sha256": "0fe9b5b5436b67d9316ed564b050c0d69d887ed3feeb142287844399019b7eeb",
+  "http_parity_summary_sha256": "cdaf9e62686f8359f034230992c2f8c2fb18260df3c07002df6214f2362b4144",
   "tracked_input_sha256": {
     "data/vision-final/manifest.json": "6fbbe2bd0b951110b090d1147c8d9d6a1fee417942bb19312d5f7b93a0559edc",
     "artifacts/vision.onnx": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
@@ -48,28 +48,28 @@
     "configs/vision-meknes-ridge-v2.json": "b2b690188fce03101d46944687af094d6c28786abf48ce65976659072a9db395",
     "configs/vision-meknes-candidate.lock.json": "824aac5a7ae896b41bbfd859ed7620128bc636eb10cda1fcbe710b09759319fe",
     "tourismo/vision.py": "bbfc80f3fe898d062756d6087a99db93b75c1a1bb05259cd95ac2451a1dd067d",
-    "scripts/ridge_clip_v2.py": "59a867d58e9a70c3c6950c28e635bb148f383b5f77b3df17aed30d3115044f43",
+    "scripts/ridge_clip_v2.py": "e65c96b8624680e96aa37d7ef51b7e02bad91babdadad89ba9c35905b182b1f5",
     "scripts/ridge_clip_v2_augment.py": "a87369720335a70e28b690ca754146a3df83221f90f31e9a7173cccf46b0850d",
     "scripts/ridge_clip_v2_contain.py": "4ef00cc5f7f917f12a9996ddb929e98744a891c60c7f315229e18f7617e9c458",
     "scripts/ridge_clip_v2_fusion.py": "882de9a4e1f96937828f755b936ad037e99d3f077c74ec39d02b191511fd97af",
     "scripts/build_ridge_v2_config.py": "83823aca10f50a141619e2143cd3026c888828cf1383673f61174b74a05dd29b",
     "scripts/diagnose_clip_validation.py": "638deaee29490ac9dc1801d9a92eeaff77009f2b489f1d430014956de4e40357",
     "scripts/verify_candidate_parity.py": "bf38d70904078b9c4bd22ddda3d44c54b6499159ece1c83f92fdd0925953c36f",
-    "scripts/render_phase2_v2_report.py": "effb846b64a9eb8377ef6bb1060a1da3519c4870a318b7cdff02e860ebafa95d",
+    "scripts/render_phase2_v2_report.py": "846e686a3c06d0167786a33f4d81ad91adb242c956d9b2ee81ca2cef6414a5ab",
     "scripts/freeze_ridge_v2.py": "b02e5344867ea28b777a0379ecf49fdb39dd546236bd7752800871ae07dec7f8",
-    "tests/test_vision_candidate.py": "5dc81ddcf40fba443861f81462c794fac1e701d08c1b3b158030c57ece08f759",
-    "docs/phase2-vision-v2.md": "16afa5259ed4c9dc52df13e50dc7f1497c051e98f594d91e08c77e5c867ff504",
-    "docs/phase2-soutenance-v2.md": "d599651e4d5b13b3f46be9ab2b5547f03761d484fda2cf498194c43cf5be5ddc",
+    "tests/test_vision_candidate.py": "3e3598fc9a395cea34222d01f1aaed34518484ca4c98fb5abee706a834a8962a",
+    "docs/phase2-vision-v2.md": "e0cf799d0e8e0644ee8ec08ce771d2ddc775895b29424550751a43189a4d42f2",
+    "docs/phase2-soutenance-v2.md": "c7a6814da31d69e0173db9c4dad3a7df25e22cf5c075926e2f22d4eab0202928",
     "docs/phase2-v2-precision-couverture.svg": "ba26f852e734081ff2965971637a09a25825661b9c0fb025cbeeca1272120cc1"
   },
   "local_result_sha256": {
     "workspace-data/phase2/diagnostics/diagnostics.json": "a1cbff5fe12324bcb278e510b90e9222731b08800cf6f6950dfbd3b4ba17e2f3",
     "workspace-data/phase2/diagnostics/per-image.csv": "f99b0d8c63a65af2dcca5d771bbc89e64966f05c40d3469610ece0afd1ad3b43",
-    "workspace-data/phase2/v2/ridge-results.json": "7192542eaa179bbae6324d79f0e13bf36828e55c7c3e961b42fcd1b7e674bfb4",
-    "workspace-data/phase2/v2/ridge-augment-results.json": "e52b313a1f1aec6248eec2e024d18cd4a7e2ee6da608dc0a487a42a52c3becf0",
-    "workspace-data/phase2/v2/ridge-contain-results.json": "edd615ddca1b89d804ca80c56b0624d87b39673e7e5bfb603a958a80f7fc849c",
+    "workspace-data/phase2/v2/ridge-results.json": "0f9eff9354a28508290a4ae5dedafa949762fbe74a76d9883665cd9215f1def9",
+    "workspace-data/phase2/v2/ridge-augment-results.json": "7d7da873e75044438b9291e1ece2d091cc67bf1a1e54e87a558b604b10419172",
+    "workspace-data/phase2/v2/ridge-contain-results.json": "71349725e519f940f9a21002d420a2dd83bde5de0f2d4f99b649064bfa533b6d",
     "workspace-data/phase2/v2/ridge-fusion-results.json": "cc4bdf243c622ade3eda6b990b60570fea9a5931e51018e0c27ee5baebd6a74b",
-    "workspace-data/phase2/v2/http-top2.json": "94b23714925a35caf284d8ce1b2a77736684e734a9281a24d06bc81c0e97521d",
-    "workspace-data/phase2/v2/http-fusion.json": "0fe9b5b5436b67d9316ed564b050c0d69d887ed3feeb142287844399019b7eeb"
+    "workspace-data/phase2/v2/http-top2.json": "665cb265c4835c34d78593944afbf870f864b68a02f88da38972446107729b43",
+    "workspace-data/phase2/v2/http-fusion.json": "cdaf9e62686f8359f034230992c2f8c2fb18260df3c07002df6214f2362b4144"
   }
 }
