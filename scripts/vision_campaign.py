@@ -49,8 +49,19 @@ def metrics(rows, labels, threshold, margin):
         choice=pred if score>=threshold and gap>=margin else None; cm[keys.index(truth)][keys.index(choice)]+=1
     cls={}
     for i,k in enumerate(keys[:-1]):
-        tp=cm[i][i]; n=sum(cm[i]); p=sum(r[i] for r in cm); cls[k]={"n":n,"precision":tp/p if p else None,"recall":tp/n if n else None,"f1":2*tp/(p+n) if p+n else 0,"coverage":1-cm[i][-1]/n if n else None}
-    unknown=sum(cm[-1]); return {"labels":keys,"confusion":cm,"classes":cls,"unknown_fp":(unknown-cm[-1][-1])/unknown if unknown else 0,"answered":sum(sum(r[:-1]) for r in cm)}
+        tp=cm[i][i]; n=sum(cm[i]); p=sum(r[i] for r in cm); cls[k]={"n":n,"predicted":p,"response":1-cm[i][-1]/n if n else None,"precision":tp/p if p else None,"recall":tp/n if n else None,"f1":2*tp/(p+n) if p+n else 0,"coverage":1-cm[i][-1]/n if n else None}
+    unknown=sum(cm[-1]); return {"labels":keys,"confusion":cm,"classes":cls,"n":len(rows),"abstention":sum(r[-1] for r in cm)/len(rows) if rows else 0,"response":sum(sum(r[:-1]) for r in cm)/len(rows) if rows else 0,"unknown_fp":(unknown-cm[-1][-1])/unknown if unknown else 0,"answered":sum(sum(r[:-1]) for r in cm)}
+
+
+def calibrate(rows, labels):
+    def quality(pair):
+        m = metrics(rows, labels, *pair)
+        classes = list(m["classes"].values())
+        return (-m["unknown_fp"], -sum(c["predicted"] - round((c["recall"] or 0) * c["n"]) for c in classes),
+                min(c["recall"] or 0 for c in classes), sum(c["f1"] for c in classes), *pair)
+    thresholds = {round(row[2] - 0.000005, 5) for row in rows} | {1.01}
+    margins = [n / 100 for n in range(1, 21)]
+    return max(product(thresholds, margins), key=quality)
 
 
 def choose(rows, labels):
@@ -78,7 +89,7 @@ def main():
     frozen=read_json(lock)
     if (out/'test.json').exists(): raise ValueError('Résultat test déjà présent; aucune seconde passe autorisée.')
     if frozen.get('test_started'): raise ValueError('Passe test déjà consommée.')
-    if frozen.get('gallery')!=digest(gal) or frozen.get('model')!=digest(model): raise ValueError('Gel invalide.')
+    if frozen.get('gallery')!=digest(gal) or any(frozen.get(key) != value for key, value in hashes.items()): raise ValueError('Gel invalide.')
     frozen['test_started']=True; save(lock,frozen)
     config=read_json(gal); test=[r for r in rows if r['partition']=='test']; obs=observe(test,a.images,config,rt,config['ranking'])
     t=config['thresholds']['monument']; m=config['margins']['monument']; report=metrics(obs,labels,t,m)
