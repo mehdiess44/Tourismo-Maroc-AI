@@ -9,7 +9,8 @@ def main():
     work=ROOT/'workspace-data/phase2/v2';ridge=json.loads((work/'ridge-results.json').read_text(encoding='utf-8'));aug=json.loads((work/'ridge-augment-results.json').read_text(encoding='utf-8'));fusion=json.loads((work/'ridge-fusion-results.json').read_text(encoding='utf-8'));candidate=json.loads((ROOT/'configs/vision-meknes-ridge-v2.json').read_text(encoding='utf-8'))
     parity=json.loads((work/'http-fusion.json').read_text(encoding='utf-8'))
     if parity.get('candidate')!='fusion' or parity.get('validation_images')!=70 or parity.get('mismatches')!=0: raise ValueError('HTTP parity must pass on all 70 validation rows')
-    if fusion['selected']['goal_pass']: raise ValueError('Candidate reporting must preserve the unmet goal status')
+    selected=fusion['weights'][str(fusion['selected_weight'])]['selected']
+    if selected['goal_pass']: raise ValueError('Candidate reporting must preserve the unmet goal status')
     if candidate['method']!='ridge_clip_v2' or candidate['calibration']['validation_unknown_false_accepts']!=0: raise ValueError('Unexpected candidate or validation calibration')
     folds=ridge['cv_group_folds'];
     if set(folds)!={str(i) for i in range(5)} or any(not folds[str(i)] for i in range(5)): raise ValueError('Expected five non-empty group folds')
