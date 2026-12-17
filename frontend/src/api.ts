@@ -29,7 +29,7 @@ export const interests = {
 };
 export type Trip = {
   departure: string;
-  arrival: string;
+  arrival?: string;
   hours: number;
   speed: number;
   day: string;
@@ -93,6 +93,7 @@ export async function api<P extends keyof Responses>(
   try {
     const response = await fetch(path, { ...request, signal: timeout.signal });
     if (!response.ok) {
+      if (response.status === 411) throw Error('La taille de la photo est requise. Réessayez avec un autre fichier.');
       if (response.status === 413) throw Error('La photo dépasse 5 Mio.');
       if (response.status === 422 && path === '/recognitions') {
         const value: { detail?: unknown } = await response.json().catch(() => ({}));

@@ -76,7 +76,7 @@ export default function TripPlanner({
     const form = new FormData(event.currentTarget);
     const trip: Trip = {
       departure,
-      arrival: arrival || departure,
+      ...(arrival ? { arrival } : {}),
       hours: Number(form.get('hours')),
       speed: Number(form.get('speed')),
       interests: form.getAll('interests') as Trip['interests'],

@@ -163,6 +163,7 @@ it('ne sélectionne aucun des anciens candidats', async () => {
   expect(screen.queryByText('Dar Jamaï')).toBeNull();
 });
 it.each([
+  [411, /taille de la photo est requise/],
   [413, /dépasse 5 Mio/],
   [503, /momentanément indisponible/],
 ] as const)('traite HTTP %s', async (status, message) => {
@@ -194,6 +195,13 @@ it('filtre le type, les octets et les pixels avant tout envoi', async () => {
   upload();
   await screen.findByText(/dépasse 16 mégapixels/);
   expect(recognize).not.toHaveBeenCalled();
+});
+it('accepte un JPEG avec MIME vide après décodage', async () => {
+  render(<App />);
+  await click('Identifier un monument');
+  upload('');
+  await click('Analyser la photo');
+  expect(await screen.findByRole('heading', { name: 'Bab Mansour' })).toBeTruthy();
 });
 it('demande la caméra après action et propose le fichier après refus', async () => {
   const getUserMedia = vi.fn().mockRejectedValue(new DOMException('', 'NotAllowedError'));
@@ -248,7 +256,6 @@ it('envoie deux budgets, garde les choix et affiche les étapes sans fond de car
     [1, 2].map((hours) => ({
       hours,
       departure: 'bab-mansour',
-      arrival: 'bab-mansour',
       day: '2026-12-23',
       start: '10:00',
       interests: ['artisanat'],

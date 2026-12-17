@@ -82,7 +82,9 @@ export function Photo({ shot, change, open, explore }: Props) {
   async function select(file: File) {
     clear();
     change();
-    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type) || !file.size)
+    const allowedMime = ['image/jpeg', 'image/png', 'image/webp'].includes(file.type);
+    const allowedEmptyMime = !file.type && /\.(jpe?g|png|webp)$/i.test(file.name);
+    if ((!allowedMime && !allowedEmptyMime) || !file.size)
       return setError('Choisissez une image JPEG, PNG ou WebP valide.');
     if (file.size > 5 * 1024 * 1024) return setError('La photo dépasse 5 Mio.');
     const signal = task.start();

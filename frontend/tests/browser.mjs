@@ -33,7 +33,7 @@ try {
   });
   page.on('pageerror', (e) => issues.push(e.message));
   const click = (name) => page.getByRole('button', { name, exact: true }).click();
-  const photo = fileURLToPath(new URL('../src/assets/bab-mansour.jpg', import.meta.url));
+  const photo = process.env.POSITIVE_PHOTO || fileURLToPath(new URL('../src/assets/bab-mansour.jpg', import.meta.url));
   let count = 0;
   async function check(view) {
     const tree = await page.locator('main').ariaSnapshot();
@@ -110,7 +110,10 @@ try {
   const base = process.env.BASE_URL || 'http://127.0.0.1:8317';
   await page.goto(base);
   await click('Identifier un monument');
-  console.log('health', await (await page.request.get(base + '/health')).json());
+  const health = await (await page.request.get(base + '/health')).json();
+  assert.equal(health.vision?.classifier, 'ridge_clip_fusion');
+  assert.equal(health.vision?.candidate_version, 'sha256:e089d4abcc7108e3e88278dbbed7ebef0797ff8b28c93ac5ea6e1d18a8e689bb');
+  console.log('health', health.vision.classifier, health.vision.candidate_version);
   await page.locator('figure img').evaluate((img) => img.decode());
   await check('photo');
   await page.keyboard.press('Tab');
@@ -120,11 +123,8 @@ try {
   await click('Analyser la photo');
   const result = await (await response).json();
   console.log('recognition', result.status, result.candidates?.length);
-  if (result.status !== 'candidate' || result.candidates.length !== 1) {
-    await page.getByText(/suffisamment de confiance|modèle visuel/).waitFor();
-    await click('Explorer les monuments');
-    await page.getByRole('button', { name: /monument Bab Mansour/i }).click();
-  }
+  assert.equal(result.status, 'candidate');
+  assert.deepEqual(result.candidates.map(({ id }) => id), ['bab-mansour']);
   await page.getByRole('heading', { name: 'Bab Mansour' }).waitFor();
   const title = await page.locator('.detail h1').boundingBox();
   assert(title && title.y < 400, 'Le titre de la fiche doit suivre la navigation');
@@ -161,6 +161,25 @@ try {
   await click('Préparer ma promenade');
   assert(await page.getByLabel('2 h', { exact: true }).isChecked());
   assert.equal(await page.locator('input[type=time]').inputValue(), '10:00');
+  if (process.env.UNKNOWN_PHOTO) {
+    await page.goto(base);
+    await click('Identifier un monument');
+    await page.locator('input[type=file]').setInputFiles(process.env.UNKNOWN_PHOTO);
+    const unknownResponse = page.waitForResponse('**/recognitions');
+    await click('Analyser la photo');
+    const unknownResult = await (await unknownResponse).json();
+    assert.equal(unknownResult.status, 'uncertain');
+    assert.deepEqual(unknownResult.candidates, []);
+    await page.getByText(/suffisamment de confiance/).waitFor();
+    assert.equal(await page.locator('.detail h1').count(), 0);
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'invalide.jpg',
+      mimeType: 'image/jpeg',
+      buffer: Buffer.from('JPEG invalide'),
+    });
+    await page.getByText(/Image illisible/).waitFor();
+    console.log('unknown abstained; unreadable JPEG rejected');
+  }
   // Separate simulation. Never mix the test response with the live run above.
   await page.goto(base);
   await click('Identifier un monument');
