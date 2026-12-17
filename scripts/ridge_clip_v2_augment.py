@@ -7,7 +7,7 @@ import onnxruntime
 
 from scripts.compare_vision import digest,image,session
 from scripts.ridge_clip_v2 import ALPHAS,SEED,calibration,fit_ridge,grouped_folds,macro_f1,predict
-from scripts.diagnose_clip_validation import PREPROCESS,cache_key
+from scripts.diagnose_clip_validation import cache_key, read_vectors
 from tourismo.store import ARTIFACTS,DATA,ROOT
 from tourismo.vision import preprocess
 
@@ -23,7 +23,7 @@ def augment(im,kind):
 def main():
     root=ROOT/'workspace-data/phase2/v2'; manifest=DATA/'vision-final/manifest.json'; images=ROOT/'workspace-data/vision-final/images'; model=ARTIFACTS/'vision.onnx'
     rows=json.loads(manifest.read_text(encoding='utf-8')); train=[r for r in rows if r['partition']=='train']; val=[r for r in rows if r['partition']=='validation']; labels=sorted({r['label'] for r in train}); y=np.array([labels.index(r['label']) for r in train]); yv=np.array([labels.index(r['label']) if r['label'] else -1 for r in val])
-    key,_=cache_key(manifest,model); base=np.load(ROOT/f'workspace-data/phase2/diagnostics/embeddings-{key}.npz',allow_pickle=False); cfg={'size':224,'mean':[.48145466,.4578275,.40821073],'std':[.26862954,.26130258,.27577711]}; rt=session(model)
+    key,_=cache_key(manifest,model); original,validation=read_vectors(ROOT/f'workspace-data/phase2/diagnostics/embeddings-{key}.npz',train,val); cfg={'size':224,'mean':[.48145466,.4578275,.40821073],'std':[.26862954,.26130258,.27577711]}; rt=session(model)
     aug_key=hashlib.sha256(json.dumps({'parent':key,'variants':VARIANTS,'code':digest(Path(__file__))},sort_keys=True).encode()).hexdigest(); cache=root/f'augment-{aug_key}.npz'
     if cache.exists(): data=np.load(cache,allow_pickle=False); augment_vecs=data['train']; xval=data['validation']; aug_groups=data['groups']; aug_y=data['y']
     else:
@@ -35,9 +35,9 @@ def main():
                 if not np.isfinite(norm) or norm<=0: raise ValueError(f'Invalid augmented embedding {row["id"]} {kind}')
                 vectors.append(vec/norm); groups.append(row['group']); labels_aug.append(labels.index(row['label']))
         augment_vecs=np.stack(vectors).astype('float32'); aug_groups=np.array(groups); aug_y=np.array(labels_aug)
-        xval=base['validation']; np.savez_compressed(cache,train=augment_vecs,groups=aug_groups,y=aug_y,validation=xval)
+        xval=validation; np.savez_compressed(cache,train=augment_vecs,groups=aug_groups,y=aug_y,validation=xval)
     # Keep original examples and all four deterministic views in training.
-    xa=np.concatenate([base['train'],augment_vecs]).astype('float32')
+    xa=np.concatenate([original,augment_vecs]).astype('float32')
     groups=np.concatenate([[row['group'] for row in train],aug_groups])
     y_aug=np.concatenate([y,aug_y])
     fake_rows=[{'group':str(g),'label':labels[int(t)]} for g,t in zip(groups,y_aug)]; folds=grouped_folds(fake_rows); cv=[]

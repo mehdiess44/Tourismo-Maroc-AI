@@ -27,7 +27,7 @@ METHODS = ("max", "top2", "top3", "centroid")
 
 def cache_key(manifest, model):
     payload = {"manifest": digest(manifest), "model": digest(model), "preprocess": PREPROCESS,
-               "embedding_output": "image_embeds", "version": 1}
+               "embedding_output": "image_embeds", "version": 2}
     return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest(), payload
 
 
@@ -145,6 +145,25 @@ def exhaustive(rows, labels):
     return winner, pareto, len(candidates)
 
 
+def read_vectors(cache, train, validation):
+    """Read the exact frozen rows in manifest order."""
+    vectors = []
+    with np.load(cache, allow_pickle=False) as data:
+        for key, rows in (("train", train), ("validation", validation)):
+            vector = data[key]
+            if (data[key + "_ids"].tolist() != [r["id"] for r in rows]
+                    or vector.shape != (len(rows), 512) or not np.isfinite(vector).all()):
+                raise ValueError(f"Embedding cache does not match {key}: {cache}")
+            vectors.append(vector)
+    return tuple(vectors)
+
+
+def baseline_vectors(manifest, model, train, validation):
+    key, _ = cache_key(manifest, model)
+    cache = ROOT / "workspace-data/phase2/diagnostics" / f"embeddings-{key}.npz"
+    return read_vectors(cache, train, validation)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=DATA / "vision-final/manifest.json")
@@ -164,20 +183,13 @@ def main():
     cache = args.output / f"embeddings-{key}.npz"
     runtime = session(model)
     if cache.exists():
-        loaded = np.load(cache, allow_pickle=False)
-        train_vecs = loaded["train"]
-        val_vecs = loaded["validation"]
-        val_latencies = loaded["validation_latency_ms"] if "validation_latency_ms" in loaded.files else None
+        train_vecs, val_vecs = read_vectors(cache, train, validation)
     else:
-        train_result = embeddings(train, args.images, runtime, PREPROCESS)
-        val_result = embeddings(validation, args.images, runtime, PREPROCESS)
-        train_vecs = np.stack([v for v, _ in train_result]); val_vecs = np.stack([v for v, _ in val_result])
-        val_latencies = np.array([ms for _, ms in val_result])
-        np.savez_compressed(cache, train=train_vecs, validation=val_vecs, validation_latency_ms=val_latencies)
-    if val_latencies is None:
-        val_latencies = np.array([ms for _, ms in embeddings(validation, args.images, runtime, PREPROCESS)])
-        existing = np.load(cache, allow_pickle=False)
-        np.savez_compressed(cache, train=existing["train"], validation=existing["validation"], validation_latency_ms=val_latencies)
+        train_vecs = np.stack([v for v, _ in embeddings(train, args.images, runtime, PREPROCESS)])
+        val_vecs = np.stack([v for v, _ in embeddings(validation, args.images, runtime, PREPROCESS)])
+        np.savez_compressed(cache, train=train_vecs, validation=val_vecs,
+                            train_ids=[r["id"] for r in train], validation_ids=[r["id"] for r in validation])
+    val_latencies = np.array([ms for _, ms in embeddings(validation, args.images, runtime, PREPROCESS)])
     labels, scored = score_rows(train, validation, train_vecs, val_vecs, val_latencies)
     results = {"schema": 1, "method": {}, "cache_fingerprint": fingerprint,
                "partitions": {"train": len(train), "validation": len(validation), "validation_unknown": sum(r["label"] is None for r in validation), "test_scored": False},

@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-from scripts.diagnose_clip_validation import METHODS, cache_key, exhaustive, score_rows, summarize
+from scripts.diagnose_clip_validation import cache_key, read_vectors
 from scripts.vision_calibration import calibrate as bounded_calibration
 from scripts.compare_vision import digest, inspect
 from tourismo.store import ARTIFACTS, DATA, ROOT
@@ -79,7 +79,7 @@ def main():
     rows,_=inspect(manifest); train=[r for r in rows if r['partition']=='train']; val=[r for r in rows if r['partition']=='validation']; labels=sorted({r['label'] for r in train})
     key,fingerprint=cache_key(manifest,modelpath); cache=ROOT/f'workspace-data/phase2/diagnostics/embeddings-{key}.npz'
     if not cache.exists(): raise FileNotFoundError(f'Compatible V1 embedding cache not found: {cache}')
-    loaded=np.load(cache,allow_pickle=False); x=loaded['train'].astype(np.float64); xv=loaded['validation'].astype(np.float64)
+    x, xv = (values.astype(np.float64) for values in read_vectors(cache, train, val))
     if x.shape!=(len(train),512) or xv.shape!=(len(val),512): raise ValueError('Unexpected embedding shape')
     y=np.array([labels.index(r['label']) for r in train]); yv=np.array([labels.index(r['label']) if r['label'] else -1 for r in val]); folds=grouped_folds(train)
     cv=[]
