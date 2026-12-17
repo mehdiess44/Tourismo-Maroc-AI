@@ -180,6 +180,16 @@ try {
     await page.getByText(/Image illisible/).waitFor();
     console.log('unknown abstained; unreadable JPEG rejected');
   }
+  const monuments = await (await page.request.get(base + '/catalog?kind=monument')).json();
+  assert.equal(monuments.length, 8);
+  for (const monument of monuments) {
+    await page.goto(base);
+    await click('Identifier un monument');
+    await click('Explorer les monuments');
+    await page.locator('.heritageCard').filter({ hasText: monument.name }).first().click();
+    await page.getByRole('heading', { name: monument.name, exact: true }).waitFor();
+  }
+  console.log('eight monument sheets opened from catalog');
   // Separate simulation. Never mix the test response with the live run above.
   await page.goto(base);
   await click('Identifier un monument');
