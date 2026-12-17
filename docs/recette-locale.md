@@ -2,7 +2,7 @@
 
 ## Tests depuis un clone neuf
 
-Utiliser Git avec historique complet, Python 3.13 AMD64, Node 22 et le moteur Docker Linux. Depuis la racine du clone, suivre la récupération LFS du [README](../README.md). Les objets LFS des modèles de recherche sont à télécharger pour les expériences qui les demandent. Préparer un environnement Python dédié à la recette.
+Utiliser Git avec historique complet, Python 3.13 AMD64, Node 22 et le moteur Docker Linux. Depuis la racine du clone, suivre la récupération LFS du [README](../README.md). Préparer un environnement Python dédié à la recette.
 
 ```powershell
 py -3.13 -m venv .venv
@@ -35,7 +35,7 @@ try {
 
 Les verrous [V3](../configs/vision-meknes-final.lock.json) et [V2](../configs/vision-meknes-ridge-v2.lock.json) permettent de comparer les empreintes SHA-256 des configurations et de l’encodeur. Conserver le checkout CRLF de V2 imposé par [les attributs Git](../.gitattributes).
 
-Rejouer le parcours et l’abstention avec [les photos créditées](demo-photos.md). Relancer ensuite en V2 comme indiqué dans le [README](../README.md) et contrôler l’identité sur la route de santé. Pour le rejeu des 70 décisions V3, utiliser le fichier figé `References/validation-attendue.json` du dossier de phase 3 ou sa copie dans la livraison de phase 6.
+Rejouer le parcours et l’abstention avec [les photos créditées](demo-photos.md). Relancer ensuite en V2 comme indiqué dans le [README](../README.md) et contrôler l’identité sur la route de santé. Si vous disposez du fichier de référence `validation-attendue.json`, vous pouvez vérifier les 70 décisions V3.
 
 ```powershell
 New-Item -ItemType Directory -Force output | Out-Null
@@ -43,7 +43,3 @@ New-Item -ItemType Directory -Force output | Out-Null
 ```
 
 Le résultat attendu est 70 décisions, zéro divergence et HTTP 422 pour un JPEG illisible.
-
-## Secours hors ligne
-
-Sur le PC de soutenance, conserver ensemble les deux archives Docker de phase 6, `SHA256-images.txt` et les fichiers accompagnant `Demarrer-Release.ps1`. Suivre le `DEMARRAGE.md` de cette livraison pour restaurer le commit de soutenance. Le script charge les archives, vérifie les empreintes et démarre PostGIS et l’application. Exécuter `pwsh -NoProfile -File .\Demarrer-Release.ps1` pour V3 et ajouter `-RepliV2` pour V2.

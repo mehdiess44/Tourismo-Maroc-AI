@@ -7,4 +7,4 @@ Suivre la [restauration du README](../README.md). Les photos restaurées sont da
 | `commons-111476823.jpg` | Bab Mansour. Depuis la fiche, préparer une promenade de 2 h, choisir « Histoire » et le 23 décembre 2026 à 10 h. Modifier les préférences, puis recalculer. |
 | `commons-103327010.jpg` | Hors catalogue. L’application s’abstient et propose de reprendre une photo. |
 
-Les exemples font partie de la validation. La livraison de phase 6 regroupe aussi les exemples par monument avec `Photos/credits.csv` dans `Tourismo-Meknes-Soutenance.zip`.
+Les exemples font partie de la validation.

@@ -4,9 +4,7 @@ Identifiez un monument de Meknès à partir d’une photo. La démo CPU V3 couvr
 
 ## Démarrer la démo avec Docker et PostGIS
 
-Prévoir Git avec Git LFS, Docker avec Compose en mode Linux, PowerShell 7 et Python 3.13 pour vérifier et extraire les photos. Le premier lancement nécessite Internet pour les objets Git LFS, les images de base et les dépendances du build. La [release de soutenance](https://github.com/mehdiess44/Tourismo-Maroc-AI/tree/release/meknes-final) reste disponible pour reproduire la remise initiale.
-
-Pour installer depuis `main`, exécuter les commandes suivantes. Pour une revue de la branche de préparation, ouvrir le clone de cette branche et commencer à la ligne `git lfs install`.
+Prévoir Git avec Git LFS, Docker avec Compose en mode Linux, PowerShell 7 et Python 3.13 pour vérifier et extraire les photos. Le premier lancement nécessite Internet pour les objets Git LFS, les images de base et les dépendances du build.
 
 ```powershell
 $env:GIT_LFS_SKIP_SMUDGE = '1'
@@ -64,11 +62,10 @@ Pour arrêter la démo en conservant la base, exécuter `docker compose @compose
 
 ## Résultats et limites
 
-Sur le jeu de **validation** qui a servi au choix du candidat, V3 identifie correctement **35 des 50 photos connues** et rejette **20 des 20 photos hors catalogue**. La part de photos connues donnant une identification correcte atteint au minimum **50 % par monument**. Le test indépendant, la caméra sur smartphone via HTTPS et le contrôle avec un lecteur d’écran vocal restent ouverts. Les durées sont des estimations et certains horaires et accès restent à confirmer. [Rapport de validation](docs/phase2c.md) · [Réseau et limites](docs/lot-6-promenades.md)
+Sur le jeu de **validation**, V3 identifie correctement **35 des 50 photos connues** et rejette **20 des 20 photos hors catalogue**. La part de photos connues donnant une identification correcte atteint au minimum **50 % par monument**. Le test indépendant, la caméra sur smartphone via HTTPS et le contrôle avec un lecteur d’écran vocal restent ouverts. Les durées sont des estimations et certains horaires et accès restent à confirmer. [Réseau et sources](docs/dataset-sources.md)
 
 ## Développer et retrouver les données
 
 - [Contrat API v1](docs/api-v1.md) et [OpenAPI sur l’instance locale](http://127.0.0.1:18960/docs).
-- [Recette, tests et restauration](docs/recette-locale.md) · [Contribution](CONTRIBUTING.md).
+- [Tests et recette](docs/recette-locale.md) · [Contribution](CONTRIBUTING.md).
 - [Sources des données](docs/dataset-sources.md) · [Crédits et licences](docs/licences.md).
-- [Expériences et preuves historiques](docs/recherche.md). Le démarrage de la démo utilise les candidats gelés.
