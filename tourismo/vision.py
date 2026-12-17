@@ -92,7 +92,10 @@ def rank(values, config, kind, eligible, threshold=None):
                           for label, v in grouped.items()), key=lambda pair: (-pair[1], pair[0]))
     if ordered and cutoff is not None:
         key, score = ordered[0]
-        if score >= cutoff and (len(ordered) == 1 or score - ordered[1][1] >= max(margin, 1e-12)):
+        # Similarities are float32; tolerate representation noise at a frozen
+        # boundary while preserving the actual score and threshold semantics.
+        epsilon = 1e-7
+        if score + epsilon >= cutoff and (len(ordered) == 1 or score - ordered[1][1] + epsilon >= max(margin, 1e-12)):
             return {"status": "candidate", "candidates": [{"id": key, "score": score, "rank": 1}]}
     return {"status": "uncertain", "candidates": []}
 

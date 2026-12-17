@@ -27,3 +27,11 @@ def test_top2_handles_single_reference_class():
     result = rank(np.array([0.9, 0.6, 0.5]), config, "monument", {"qara", "agdal"})
     assert result["status"] == "candidate"
     assert result["candidates"][0]["id"] == "qara"
+
+
+def test_top2_accepts_exact_float32_threshold_and_margin_boundaries():
+    config = {"labels": ["qara", "agdal"], "ranking": "top2",
+              "thresholds": {"monument": 0.9}, "margins": {"monument": 0.1}}
+    result = rank(np.array([0.9, 0.8], dtype=np.float32), config, "monument", {"qara", "agdal"})
+    assert result["status"] == "candidate"
+    assert result["candidates"][0]["id"] == "qara"
