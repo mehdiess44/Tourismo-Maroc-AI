@@ -1,4 +1,4 @@
-﻿# Recette de la version Meknès
+# Recette de la version Meknès
 
 ## Tests depuis un clone neuf
 
@@ -13,7 +13,8 @@ $python = '.\.venv\Scripts\python.exe'
 & $python -m scripts.verify_delivery
 & $python -m scripts.validate_dataset
 Remove-Item Env:TOURISMO_DATABASE_URL -ErrorAction SilentlyContinue
-& $python -m pytest -q -rs
+New-Item -ItemType Directory -Force tmp | Out-Null
+& $python -m pytest -q -rs --basetemp=tmp/pytest-recette
 npm --prefix frontend ci
 npm --prefix frontend test
 npm --prefix frontend run build
@@ -37,6 +38,7 @@ Les verrous [V3](../configs/vision-meknes-final.lock.json) et [V2](../configs/vi
 Rejouer le parcours et l’abstention avec [les photos créditées](demo-photos.md). Relancer ensuite en V2 comme indiqué dans le [README](../README.md) et contrôler l’identité sur la route de santé. Pour le rejeu des 70 décisions V3, utiliser le fichier figé `References/validation-attendue.json` du dossier de phase 3 ou sa copie dans la livraison de phase 6.
 
 ```powershell
+New-Item -ItemType Directory -Force output | Out-Null
 & $python -m scripts.verify_phase2c_http --url http://127.0.0.1:18960 --config configs/vision-meknes-final.json --results (Read-Host 'Chemin vers validation-attendue.json') --report output/parite-v3.json
 ```
 

@@ -1,9 +1,9 @@
-﻿# Crédits et licences
+# Crédits et licences
 
 | Ressource | Provenance et obligations |
 | --- | --- |
 | Code et documentation d’origine de l’équipe | Backend, client React, scripts, tests et guides du projet. Conserver le copyright et le texte de la [licence MIT](../LICENSE) dans les redistributions. Les dépendances et ressources importées gardent leurs propres conditions. |
-| Encodeur CLIP ViT-B/32 | [Carte du modèle OpenAI](https://huggingface.co/openai/clip-vit-base-patch32), [licence amont](https://github.com/openai/CLIP/blob/main/LICENSE), [export ONNX Xenova](https://huggingface.co/Xenova/clip-vit-base-patch32). Le [relevé du lot 3](lot-3-assets.md) documente l’export et le lot 4 sa révision et ses empreintes. Joindre la notice OpenAI et vérifier la notice de l’export exact avant redistribution. Conserver la trace des images utilisées pour les candidats gelés. |
+| Encodeur CLIP ViT-B/32 | [Carte du modèle OpenAI](https://huggingface.co/openai/clip-vit-base-patch32), [licence amont](https://github.com/openai/CLIP/blob/main/LICENSE), [export ONNX Xenova](https://huggingface.co/Xenova/clip-vit-base-patch32). Le [relevé du lot 3](lot-3-assets.md) documente l’export et le lot 4 sa révision et ses empreintes. Xenova indique MIT pour cet export ONNX. Joindre la notice OpenAI et vérifier les notices de la révision exacte avant redistribution. Conserver la trace des images utilisées pour les candidats gelés. |
 | Photos et données de validation | [Attributions par photo](../data/vision-final/attribution.csv), [registre des sources](../data/vision-final/sources.csv), [mentions du lot 3](lot-3-assets.md) et [crédits du client](../frontend/src/media.tsx). Reprendre auteur, source, licence et modifications pour chaque copie, y compris dans les archives. Appliquer les conditions de partage des adaptations CC BY-SA. Les pistes en attente de licence demeurent des pistes. [Guide Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/en) |
 | Réseau piéton et fond cartographique | `data/streets.geojson` et `data/network.json` dérivent d’OpenStreetMap. Conserver l’attribution affichée « © OpenStreetMap contributors », la notice ODbL et les conditions applicables à la base dérivée distribuée. [Copyright OSM](https://www.openstreetmap.org/copyright) · [Guide d’attribution OSMF](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines) · [Origine du réseau](lot-6-promenades.md) |
 | Catalogue | Le [catalogue](../data/catalog.json) rattache les faits à leurs sources, dont la Fondation Nationale des Musées et Visit Meknès. Vérifier la provenance des textes repris, liens, illustrations et descriptions avant publication. |
@@ -11,6 +11,6 @@
 
 ## Points à résoudre avant publication
 
-- Vérifier la redistribution et les mentions de toutes les copies historiques, des archives LFS et des photos dérivées du client. Compléter les notices manquantes et exclure de la distribution les copies dont les droits restent inconnus, après décision de l’équipe sur le périmètre à publier.
+- Vérifier la redistribution et les mentions de toutes les copies historiques, des archives LFS et des photos dérivées du client. La licence de copyright ne règle pas les autres droits des personnes représentées. Examiner notamment les vues comportant des mineurs, dont `commons-108465317`, avant diffusion publique. Compléter les notices manquantes et exclure de la distribution les copies dont les droits restent inconnus, après décision de l’équipe sur le périmètre à publier.
 - Confirmer les notices pour les poids exacts CLIP et les modèles de recherche, dont ResNet50. Joindre les notices requises pour les archives et images Docker destinées à la redistribution.
 - Vérifier la notice ODbL de distribution du réseau et les modalités de mise à disposition de la base dérivée. Relire le catalogue et les preuves historiques pour les sources tierces et les données personnelles.

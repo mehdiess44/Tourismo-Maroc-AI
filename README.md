@@ -1,10 +1,10 @@
-﻿# Tourismo-Maroc AI · Meknès
+# Tourismo-Maroc AI · Meknès
 
 Identifiez un monument de Meknès à partir d’une photo. La démo CPU V3 couvre huit monuments et propose une seule fiche si la reconnaissance est suffisamment certaine. En cas de doute, elle s’abstient. Le catalogue permet de consulter les huit monuments et quatre familles artisanales, puis de composer une promenade à pied selon la durée, les intérêts et les lieux choisis.
 
 ## Démarrer la démo avec Docker et PostGIS
 
-Prévoir Git avec Git LFS, Docker avec Compose en mode Linux, PowerShell et Python 3.13 pour vérifier et extraire les photos. Le premier lancement nécessite Internet pour les objets Git LFS, les images de base et les dépendances du build.
+Prévoir Git avec Git LFS, Docker avec Compose en mode Linux, PowerShell 7 et Python 3.13 pour vérifier et extraire les photos. Le premier lancement nécessite Internet pour les objets Git LFS, les images de base et les dépendances du build.
 
 Pour partir de la version de soutenance publiée, exécuter les commandes suivantes. Pour une revue de la branche de préparation, ouvrir le clone de cette branche et commencer à la ligne `git lfs install`.
 
