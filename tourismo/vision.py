@@ -49,8 +49,15 @@ def load_model():
 
 def preprocess(image, config):
     import numpy as np
+    from PIL import Image
 
     shape = (config["size"], config["size"])
+    if config.get("preprocess_mode") == "contain":
+        resized = ImageOps.contain(image, shape, method=Image.Resampling.BICUBIC)
+        fill = tuple(round(255 * value) for value in config["mean"])
+        canvas = Image.new("RGB", shape, fill)
+        canvas.paste(resized, ((shape[0] - resized.width) // 2, (shape[1] - resized.height) // 2))
+        image = canvas
     pixels = np.asarray(ImageOps.fit(image, shape, method=Image.Resampling.BICUBIC), dtype="float32") / 255
     values = (pixels - np.asarray(config["mean"], dtype="float32")) / np.asarray(config["std"], dtype="float32")
     return values.transpose(2, 0, 1)[None]
@@ -60,6 +67,12 @@ def scores(image, config, session):
     import numpy as np
 
     output = session.run(None, {session.get_inputs()[0].name: preprocess(image, config)})[0].ravel()
+    if config.get("method") == "ridge_clip_v2":
+        vector = output / max(np.linalg.norm(output), 1e-12)
+        model = config["ridge"]
+        vector64 = vector.astype("float64")
+        return {"ridge": (vector64 - np.asarray(model["mean"], dtype="float64")) @ np.asarray(model["coef"], dtype="float64") + np.asarray(model["target_mean"], dtype="float64"),
+                "clip": np.asarray(config["clip_gallery"], dtype="float64") @ vector64}
     if config["method"] == "clip":
         vector = output / max(np.linalg.norm(output), 1e-12)
         return np.asarray(config["gallery"], dtype="float32") @ vector
@@ -77,6 +90,49 @@ def distinct_scores(values, config, eligible):
 
 
 def rank(values, config, kind, eligible, threshold=None):
+    if config.get("method") == "ridge_clip_v2":
+        import numpy as np
+        labels = config["class_labels"]
+        ridge = np.asarray(values["ridge"], dtype="float64").ravel()
+        clip_values = np.asarray(values["clip"], dtype="float64").ravel()
+        if len(ridge) != len(labels) or not np.isfinite(ridge).all() or not np.isfinite(clip_values).all():
+            raise ValueError("Scores Ridge/CLIP invalides.")
+        eligible_labels = [(label, float(ridge[i])) for i, label in enumerate(labels) if label in eligible]
+        ordered = sorted(eligible_labels, key=lambda pair: (-pair[1], pair[0]))
+        if not ordered:
+            return {"status": "uncertain", "candidates": []}
+        label, value = ordered[0]
+        gap = value - ordered[1][1] if len(ordered) > 1 else float("inf")
+        clip_labels = config["clip_reference_labels"]
+        clip_by_class = {}
+        for ref_label, sim in zip(clip_labels, clip_values, strict=True):
+            if ref_label in eligible:
+                clip_by_class[ref_label] = max(clip_by_class.get(ref_label, float("-inf")), float(sim))
+        score = value
+        if config.get("fusion_weight") is not None:
+            clip_by_class = {key: val for key, val in clip_by_class.items() if key in eligible}
+            active = [label for label in labels if label in eligible]
+            ridge_by_class = dict(ordered)
+            ordered_clip = np.asarray([clip_by_class.get(label, float("nan")) for label in active], dtype="float64")
+            ordered_ridge = np.asarray([ridge_by_class[label] for label in active], dtype="float64")
+            if not np.isfinite(ordered_clip).all():
+                raise ValueError("Similarité CLIP manquante.")
+            rz = (ordered_ridge - ordered_ridge.mean()) / max(ordered_ridge.std(), 1e-12)
+            cz = (ordered_clip - ordered_clip.mean()) / max(ordered_clip.std(), 1e-12)
+            fused = config["fusion_weight"] * rz + (1 - config["fusion_weight"]) * cz
+            fused_order = sorted(zip(active, fused), key=lambda pair: (-pair[1], pair[0]))
+            label, score = fused_order[0]
+            gap = score - fused_order[1][1] if len(fused_order) > 1 else float("inf")
+        cutoff = config["thresholds"][kind]["score"] if config.get("fusion_weight") is not None else config["thresholds"][kind]["ridge"]
+        if threshold is not None: cutoff = threshold
+        margin = config["thresholds"][kind]["margin"]
+        similarity = config["thresholds"][kind]["clip_similarity"]
+        epsilon = 1e-7
+        if len(ordered) > 1 and gap <= epsilon:
+            return {"status": "uncertain", "candidates": []}
+        if score + epsilon >= cutoff and gap + epsilon >= margin and clip_by_class.get(label, float("-inf")) + epsilon >= similarity:
+            return {"status": "candidate", "candidates": [{"id": label, "score": score, "rank": 1}]}
+        return {"status": "uncertain", "candidates": []}
     ordered = distinct_scores(values, config, eligible)
     cutoff = config["thresholds"].get(kind) if threshold is None else threshold
     margin = config.get("margins", {}).get(kind, 0.01)
@@ -109,8 +165,13 @@ def recognize(image, kind, eligible):
             candidate_gallery = Path(configured) if configured else None
             if candidate_gallery is not None and candidate_gallery.is_file():
                 candidate = read_json(candidate_gallery)
-                candidate["model_version"] = model_version or candidate.get("model_version")
-                config = candidate
+                # A monument-only candidate must leave other catalog kinds on
+                # the historical recognizer until they have their own data.
+                supports_kind = (kind in candidate.get("supported_kinds", ["monument"])
+                                 if candidate.get("method") == "ridge_clip_v2" else True)
+                if supports_kind:
+                    candidate["model_version"] = model_version or candidate.get("model_version")
+                    config = candidate
             result = rank(scores(image, config, session), config, kind, eligible)
             result["model_version"] = config.get("model_version")
             return result
