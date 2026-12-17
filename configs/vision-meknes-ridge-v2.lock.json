@@ -1,6 +1,6 @@
 {
   "purpose": "V2 validation candidate; historic test intentionally not scored",
-  "code_commit": "5a21ba1d526c1ab8f4352b207f9505d63b908429",
+  "code_commit": "5a4e5ac50a1187e328f4d9ed5dcf99a73384281d",
   "test_partition_scored": false,
   "reserve_used": false,
   "manifest_sha256": "6fbbe2bd0b951110b090d1147c8d9d6a1fee417942bb19312d5f7b93a0559edc",
@@ -55,11 +55,11 @@
     "scripts/build_ridge_v2_config.py": "83823aca10f50a141619e2143cd3026c888828cf1383673f61174b74a05dd29b",
     "scripts/diagnose_clip_validation.py": "638deaee29490ac9dc1801d9a92eeaff77009f2b489f1d430014956de4e40357",
     "scripts/verify_candidate_parity.py": "bf38d70904078b9c4bd22ddda3d44c54b6499159ece1c83f92fdd0925953c36f",
-    "scripts/render_phase2_v2_report.py": "846e686a3c06d0167786a33f4d81ad91adb242c956d9b2ee81ca2cef6414a5ab",
+    "scripts/render_phase2_v2_report.py": "75708518f9477c22c757a79883fca713d665516704aaf469ea82de9d1395b6bd",
     "scripts/freeze_ridge_v2.py": "b02e5344867ea28b777a0379ecf49fdb39dd546236bd7752800871ae07dec7f8",
     "tests/test_vision_candidate.py": "3e3598fc9a395cea34222d01f1aaed34518484ca4c98fb5abee706a834a8962a",
-    "docs/phase2-vision-v2.md": "e0cf799d0e8e0644ee8ec08ce771d2ddc775895b29424550751a43189a4d42f2",
-    "docs/phase2-soutenance-v2.md": "c7a6814da31d69e0173db9c4dad3a7df25e22cf5c075926e2f22d4eab0202928",
+    "docs/phase2-vision-v2.md": "76105600537dd7f92d167adee18aae13d532d8efcd0d5d714e072b38842b35e0",
+    "docs/phase2-soutenance-v2.md": "4d2fca52e15a3ffba861e7be20f29f11035033111cd410955c2579121ba75377",
     "docs/phase2-v2-precision-couverture.svg": "ba26f852e734081ff2965971637a09a25825661b9c0fb025cbeeca1272120cc1"
   },
   "local_result_sha256": {
