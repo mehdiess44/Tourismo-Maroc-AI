@@ -1,5 +1,7 @@
 # Recette de la version Meknès
 
+Cette page donne les commandes de recette applicative. Pour l'architecture des tests et leurs résultats effectivement rapportés, voir [Tests et résultats](resultats.md). Le [démarrage depuis un clone neuf](demarrage.md) reste la procédure de référence pour Docker et les secrets.
+
 ## Tests depuis un clone neuf
 
 Utiliser Git avec historique complet, Python 3.13 AMD64, Node 22 et le moteur Docker Linux. Depuis la racine du clone, suivre la récupération LFS du [README](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/README.md). Préparer un environnement Python dédié à la recette.

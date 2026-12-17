@@ -10,8 +10,9 @@ Après la fiche, le visiteur choisit une durée, une date, une heure, une vitess
 
 ## Parcours de lecture
 
-1. [Démarrer l'application depuis un clone neuf](demarrage.md).
-2. [Suivre la démonstration avec deux photos créditées](demo-photos.md).
-3. Consulter le [contrat API](api-v1.md), les [résultats et limites](resultats.md) et les [sources des données](dataset-sources.md).
+1. Comprendre l'[architecture](architecture.md) et le trajet d'une requête entre React, FastAPI et PostGIS.
+2. [Démarrer l'application depuis un clone neuf](demarrage.md), puis [suivre la démonstration](demo-photos.md) avec deux photos créditées.
+3. Étudier la [reconnaissance V3](reconnaissance.md), les [données et l'entraînement](donnees-entrainement.md), le [catalogue](catalogue.md) et la [planification](planification.md).
+4. Consulter le [frontend](frontend.md), le [contrat API](api-v1.md), l'[infrastructure](infrastructure.md) et les [résultats et limites](resultats.md).
 
 La construction de ce site documentaire requiert uniquement Python et les [dépendances de documentation](requirements.txt). Elle n'utilise ni Docker, ni PostGIS, ni modèle ONNX, ni objets Git LFS.

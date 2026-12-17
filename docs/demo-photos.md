@@ -1,5 +1,7 @@
 # Photos de démonstration
 
+Le [guide d'architecture](architecture.md) explique le trajet HTTP de ces photos et la [page de reconnaissance](reconnaissance.md) détaille les seuils V3. Le parcours ci-dessous montre l'interface réelle ; ses deux photos font partie de la validation et ne mesurent pas un test indépendant.
+
 Suivre la [restauration du README](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/README.md). Les photos restaurées sont dans `workspace-data/vision-final/images/`. Les auteurs, licences, sources et modifications sont répertoriés par identifiant dans le [fichier d’attribution](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/data/vision-final/attribution.csv).
 
 | Photo restaurée | Décision V3 attendue |

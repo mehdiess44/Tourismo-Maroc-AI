@@ -4,11 +4,22 @@ docs_dir: docs
 theme:
   name: readthedocs
   locale: fr
+plugins:
+  - search
+  - mermaid2:
+      javascript: assets/mermaid.min.js
 nav:
   - Accueil et périmètre: index.md
+  - Architecture: architecture.md
   - Démarrer depuis un clone neuf: demarrage.md
   - Démonstration guidée: demo-photos.md
+  - Reconnaissance photographique: reconnaissance.md
+  - Données et entraînement: donnees-entrainement.md
+  - Catalogue et artisanat: catalogue.md
+  - Planification des promenades: planification.md
+  - Frontend React: frontend.md
   - Contrat API: api-v1.md
+  - Docker et PostGIS: infrastructure.md
   - Données et sources: dataset-sources.md
   - Crédits et licences: licences.md
   - Tests et résultats: resultats.md
