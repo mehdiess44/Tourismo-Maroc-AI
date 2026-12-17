@@ -6,6 +6,8 @@ Le meilleur candidat mesuré est une fusion à poids fixe **75 % Ridge multiclas
 
 Sur les 70 validations, le Top-1 brut atteint **82 %** (41/50 connus). Après abstention, la couverture est **62 %** (31/50), avec **100 % de précision parmi les réponses** et **0 fausse acceptation sur 20 inconnues**. La couverture minimale par monument est **33,3 %**; la cible de 70 % par classe n’est donc pas atteinte. Le mécanisme abstient plutôt que d’émettre des erreurs connues sur cet échantillon.
 
+Le candidat a au moins une réponse correcte acceptée pour **8 monuments sur 8 dans la validation**. Le rapport technique donne un identifiant de photo de validation pour chacun, à utiliser pour la démonstration sans retouche.
+
 La validation HTTP réelle `POST /recognitions` a **0 divergence sur 70 photos**. Latence après échauffement, avec le même endpoint : V1 Top-2 107,4 ms médiane / 122,9 ms p95; V2 111,1 / 127,6 ms. La configuration V2 JSON fait environ 1,43 Mo.
 
 ## Limites et démonstration

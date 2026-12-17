@@ -84,6 +84,11 @@ def main():
     for label,c in s['classes'].items():
         groups=base['training_references'][label]['validation_groups'];fmt=lambda x:'—' if x is None else f'{x:.1%}'
         lines.append(f"| {label} | {c['support']} | {groups} | {c['answers']} | {c['errors']} | {c['abstentions']} | {fmt(c['precision'])} | {fmt(c['recall'])} | {c['f1']:.3f} | {fmt(c['coverage'])} |")
+    demo={}
+    for row in f['per_image']:
+        if row['truth'] is not None and row['decision']==row['truth'] and row['truth'] not in demo:demo[row['truth']]=row['id']
+    lines += ['', '### Exemples de démonstration (validation seulement)', '', 'Chaque identifiant ci-dessous est une photo de validation reconnue correctement par le candidat, sans substitution manuelle. Les exemples sont des illustrations du jeu de validation, pas des données de test indépendant.', '', '| Monument | Identifiant de photo |', '|---|---|']
+    for label in labels:lines.append(f"| {label} | {demo.get(label,'Aucune réponse correcte acceptée')} |")
     lines += ['', '## Matrices V2 fusion', '', '### Top-1 brut, sans abstention', '', matrix(labels+[None],rawcm), '', '### Après abstention', '', matrix(s['classes'] and labels+[None],s['confusion']), '',
        '## Données et besoins V2', '', '| Monument | Références train | Groupes train | Références validation | Groupes validation | Déficit vers 18 strictes |', '|---|---:|---:|---:|---:|---:|']
     for label,d in base['training_references'].items():lines.append(f"| {label} | {d['images']} | {d['groups']} | {d['validation_images']} | {d['validation_groups']} | {d['additional_references_to_18']} |")

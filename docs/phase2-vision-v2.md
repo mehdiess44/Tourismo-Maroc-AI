@@ -48,6 +48,21 @@ Plis rééquilibrés et disjoints par auteur/groupe : 12 groupes / 25 images, 10
 | moulay-ismail | 6 | 5 | 4 | 0 | 2 | 100.0% | 66.7% | 0.800 | 66.7% |
 | qara | 5 | 2 | 3 | 0 | 2 | 100.0% | 60.0% | 0.750 | 60.0% |
 
+### Exemples de démonstration (validation seulement)
+
+Chaque identifiant ci-dessous est une photo de validation reconnue correctement par le candidat, sans substitution manuelle. Les exemples sont des illustrations du jeu de validation, pas des données de test indépendant.
+
+| Monument | Identifiant de photo |
+|---|---|
+| agdal | commons-110086942 |
+| bab-el-khemis | commons-112454091 |
+| bab-mansour | commons-2995084 |
+| bou-inania | commons-167299833 |
+| dar-jamai | commons-92883431 |
+| heri-es-souani | commons-167299602 |
+| moulay-ismail | commons-27811562 |
+| qara | commons-82675919 |
+
 ## Matrices V2 fusion
 
 ### Top-1 brut, sans abstention
