@@ -15,7 +15,7 @@ from scripts.compare_vision import digest, image, session
 from scripts.vision_calibration import summarize
 from tourismo.store import ARTIFACTS, ROOT
 from tourismo.vision import rank, scores
-from tourismo.vision_candidate import load_candidate
+from tourismo.vision_candidate import code_digest, load_candidate
 
 
 def upper_95(successes, n):
@@ -44,8 +44,8 @@ def evaluate(config_path, freeze_path, manifest, directory, output):
     code = freeze["code_sha256"]
     if set(code) != set(required_code):
         raise ValueError("Le verrou du test doit inclure l’inférence et l’évaluateur.")
-    paths.update({str(ROOT / path): value for path, value in code.items()})
-    if any(digest(Path(path)) != want for path, want in paths.items()):
+    if (any(digest(Path(path)) != want for path, want in paths.items()) or
+            any(code_digest(ROOT / path) != want for path, want in code.items())):
         raise ValueError("Les empreintes du test indépendant sont invalides.")
     config, identity = load_candidate(config_path.resolve(), freeze["model_sha256"])
     labels = sorted(config["class_labels"])

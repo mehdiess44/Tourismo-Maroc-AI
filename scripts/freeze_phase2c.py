@@ -11,6 +11,7 @@ from scripts.audit_phase2c_reserve import DATA, IMAGES, ROOT, read, save
 from scripts.compare_vision import digest
 from scripts.phase2c import BASE, MODES, selection_key
 from tourismo.store import ARTIFACTS, ROOT as REPO
+from tourismo.vision_candidate import code_digest
 
 DEMO_FIELDS = ("id", "label", "title", "author", "license", "source", "transformations", "sha256")
 
@@ -56,7 +57,7 @@ def freeze(output, force_v2=False):
                 train_references={r["id"]: r["group"] for r in training},
                 configuration={key: config.get(key) for key in ("size", "mean", "std", "preprocess_mode", "embedding_mode",
                                                                  "fusion_weight", "thresholds", "calibration")},
-                code_sha256={p: digest(REPO / p) for p in paths})
+                code_sha256={p: code_digest(REPO / p) for p in paths})
     save(config_path.with_suffix(".lock.json"), lock)
     save(output / "winner.json", {k: v for k, v in item.items() if k not in ("config", "sweeps")})
     demo = output / "demo"

@@ -13,6 +13,10 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
+def code_digest(path):
+    return sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
 @lru_cache(maxsize=4)
 def load_candidate(path, model_sha256):
     path = Path(path)
@@ -25,6 +29,10 @@ def load_candidate(path, model_sha256):
     manifest = ROOT / lock.get("manifest_path", "data/vision-final/manifest.json")
     if expected != actual or model_sha256 != model or digest(manifest) != lock.get("manifest_sha256"):
         raise ValueError("Empreinte du candidat, de CLIP ou du manifeste incorrecte.")
+    if "code_sha256" in lock:
+        for part in ("tourismo/vision.py", "tourismo/vision_candidate.py", "tourismo/vision_fusion.py"):
+            if code_digest(ROOT / part) != lock["code_sha256"].get(part):
+                raise ValueError("Le runtime ne correspond pas au verrou du candidat.")
     catalog_labels = {row["id"] for row in read_json(DATA / "catalog.json") if row["kind"] == "monument"}
     method = config.get("method")
     if method == "ridge_clip_v2":
