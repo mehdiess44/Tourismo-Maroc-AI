@@ -4,13 +4,13 @@ Identifiez un monument de Meknès à partir d’une photo. La démo CPU V3 couvr
 
 ## Démarrer la démo avec Docker et PostGIS
 
-Prévoir Git avec Git LFS, Docker avec Compose en mode Linux, PowerShell 7 et Python 3.13 pour vérifier et extraire les photos. Le premier lancement nécessite Internet pour les objets Git LFS, les images de base et les dépendances du build.
+Prévoir Git avec Git LFS, Docker avec Compose en mode Linux, PowerShell 7 et Python 3.13 pour vérifier et extraire les photos. Le premier lancement nécessite Internet pour les objets Git LFS, les images de base et les dépendances du build. La [release de soutenance](https://github.com/mehdiess44/Tourismo-Maroc-AI/tree/release/meknes-final) reste disponible pour reproduire la remise initiale.
 
-Pour partir de la version de soutenance publiée, exécuter les commandes suivantes. Pour une revue de la branche de préparation, ouvrir le clone de cette branche et commencer à la ligne `git lfs install`.
+Pour installer depuis `main`, exécuter les commandes suivantes. Pour une revue de la branche de préparation, ouvrir le clone de cette branche et commencer à la ligne `git lfs install`.
 
 ```powershell
 $env:GIT_LFS_SKIP_SMUDGE = '1'
-git clone --branch release/meknes-final https://github.com/mehdiess44/Tourismo-Maroc-AI.git Tourismo-Meknes
+git clone --branch main https://github.com/mehdiess44/Tourismo-Maroc-AI.git Tourismo-Meknes
 Remove-Item Env:GIT_LFS_SKIP_SMUDGE
 Set-Location Tourismo-Meknes
 git lfs install --local

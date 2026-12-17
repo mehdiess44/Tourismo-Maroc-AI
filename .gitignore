@@ -29,3 +29,12 @@ screenshots/
 *.pfx
 *.p12
 secrets/
+
+# Traces et états de navigateur générés
+trace.zip
+*.har
+*.har.gz
+storage-state*.json
+storageState*.json
+playwright/.auth/
+.playwright-cli/

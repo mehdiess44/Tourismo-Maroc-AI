@@ -13,6 +13,7 @@ COPY tourismo ./tourismo
 COPY data ./data
 COPY configs ./configs
 COPY artifacts/vision.onnx artifacts/vision.json ./artifacts/
+COPY docs/licences/clip-mit.txt ./artifacts/NOTICE-CLIP.txt
 COPY scripts/__init__.py scripts/verify_delivery.py scripts/load_postgis.py ./scripts/
 RUN python -m scripts.verify_delivery
 COPY --from=web /source/frontend/dist ./frontend/dist
