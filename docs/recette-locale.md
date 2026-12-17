@@ -2,7 +2,7 @@
 
 ## Tests depuis un clone neuf
 
-Utiliser Git avec historique complet, Python 3.13 AMD64, Node 22 et le moteur Docker Linux. Depuis la racine du clone, suivre la récupération LFS du [README](../README.md). Préparer un environnement Python dédié à la recette.
+Utiliser Git avec historique complet, Python 3.13 AMD64, Node 22 et le moteur Docker Linux. Depuis la racine du clone, suivre la récupération LFS du [README](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/README.md). Préparer un environnement Python dédié à la recette.
 
 ```powershell
 py -3.13 -m venv .venv
@@ -33,9 +33,9 @@ try {
 
 ## Vérifier les candidats et le parcours
 
-Les verrous [V3](../configs/vision-meknes-final.lock.json) et [V2](../configs/vision-meknes-ridge-v2.lock.json) permettent de comparer les empreintes SHA-256 des configurations et de l’encodeur. Conserver le checkout CRLF de V2 imposé par [les attributs Git](../.gitattributes).
+Les verrous [V3](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/configs/vision-meknes-final.lock.json) et [V2](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/configs/vision-meknes-ridge-v2.lock.json) permettent de comparer les empreintes SHA-256 des configurations et de l’encodeur. Conserver le checkout CRLF de V2 imposé par [les attributs Git](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/.gitattributes).
 
-Rejouer le parcours et l’abstention avec [les photos créditées](demo-photos.md). Relancer ensuite en V2 comme indiqué dans le [README](../README.md) et contrôler l’identité sur la route de santé. Si vous disposez du fichier de référence `validation-attendue.json`, vous pouvez vérifier les 70 décisions V3.
+Rejouer le parcours et l’abstention avec [les photos créditées](demo-photos.md). Relancer ensuite en V2 comme indiqué dans le [README](https://github.com/mehdiess44/Tourismo-Maroc-AI/blob/main/README.md) et contrôler l’identité sur la route de santé. Si vous disposez du fichier de référence `validation-attendue.json`, vous pouvez vérifier les 70 décisions V3.
 
 ```powershell
 New-Item -ItemType Directory -Force output | Out-Null

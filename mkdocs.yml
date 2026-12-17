@@ -1,0 +1,18 @@
+site_name: Tourismo-Maroc AI — guide de Meknès
+site_description: Documentation de la démonstration universitaire de Meknès
+docs_dir: docs
+theme:
+  name: readthedocs
+  locale: fr
+nav:
+  - Accueil et périmètre: index.md
+  - Démarrer depuis un clone neuf: demarrage.md
+  - Démonstration guidée: demo-photos.md
+  - Contrat API: api-v1.md
+  - Données et sources: dataset-sources.md
+  - Crédits et licences: licences.md
+  - Tests et résultats: resultats.md
+  - Recette locale: recette-locale.md
+  - Contribution: contribution.md
+  - Historique et soutenance: historique.md
+strict: true
