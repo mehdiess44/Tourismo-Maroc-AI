@@ -1,12 +1,12 @@
 """Group-aware Ridge classifier on cached CLIP embeddings; validation only."""
-import hashlib, json, math
+import hashlib, json
 from collections import defaultdict
-from itertools import product
 from pathlib import Path
 
 import numpy as np
 
 from scripts.diagnose_clip_validation import METHODS, cache_key, exhaustive, score_rows, summarize
+from scripts.vision_calibration import calibrate as bounded_calibration
 from scripts.compare_vision import digest, inspect
 from tourismo.store import ARTIFACTS, DATA, ROOT
 from tourismo.vision import preprocess
@@ -39,9 +39,13 @@ def grouped_folds(rows,k=5):
     return np.array([result[r['group']] for r in rows])
 
 
-def fit_ridge(x,y,alpha,labels):
+def fit_ridge(x,y,alpha,labels,weights=None):
     # Class-balanced sample weights; center X/Y so the intercept is not penalized.
     n=len(y); counts=np.bincount(y,minlength=len(labels)); w=(1/counts[y]).astype(np.float64)
+    if weights is not None:
+        w = np.asarray(weights, dtype=np.float64).copy()
+        if w.shape != (n,) or not np.isfinite(w).all() or np.any(w <= 0):
+            raise ValueError('Invalid Ridge weights')
     w*=n/w.sum(); mu=np.average(x,axis=0,weights=w); ym=np.average(np.eye(len(labels))[y],axis=0,weights=w)
     xc=(x-mu).astype(np.float64); yc=(np.eye(len(labels))[y]-ym).astype(np.float64)
     gram=xc@xc.T + alpha*np.diag(1/w)
@@ -65,50 +69,8 @@ def class_similarity(train_y,train_x,x,labels):
     return np.column_stack([np.max(train_x[train_y==i]@x.T,axis=0) for i in range(len(labels))]).T
 
 
-def calibration(scores,sim,y,groups,labels):
-    order=np.argsort(-scores,axis=1,kind='stable'); top=scores[np.arange(len(y)),order[:,0]]
-    second=scores[np.arange(len(y)),order[:,1]]; margin=top-second
-    top_sim=sim[np.arange(len(y)),order[:,0]]
-    thresholds=sorted(set(top.tolist())|{math.nextafter(float(max(top)),math.inf)})
-    margins=sorted(set(margin.tolist())|{math.nextafter(float(max(margin)),math.inf)})
-    simcuts=sorted(set(top_sim.tolist())|{math.nextafter(float(max(top_sim)),math.inf)})
-    unknown=y<0; known=~unknown; truth=y.copy(); truth[unknown]=len(labels)
-    candidates=[]
-    for st,mg,ss in product(thresholds,margins,simcuts):
-        accepted=(top>=st)&(margin>=mg)&(top_sim>=ss)
-        pred=np.where(accepted,order[:,0],len(labels))
-        cm=np.zeros((len(labels)+1,len(labels)+1),int)
-        np.add.at(cm,(truth,pred),1)
-        per=[]
-        for c in range(len(labels)):
-            tp=cm[c,c]; support=cm[c].sum(); predicted=cm[:,c].sum()
-            per.append({'support':int(support),'answers':int(support-cm[c,-1]),'errors':int(support-cm[c,-1]-tp),'abstentions':int(cm[c,-1]),'precision':float(tp/predicted) if predicted else None,'recall':float(tp/support) if support else None,'coverage':float((support-cm[c,-1])/support) if support else 0,'f1':float(2*tp/(support+predicted)) if support+predicted else 0})
-        fa=int(np.sum(accepted&unknown)); coverage=float(np.sum(accepted&known)/max(np.sum(known),1)); precision=float(np.sum((pred==y)&accepted&known)/max(np.sum(accepted&known),1)); mincov=min(p['coverage'] for p in per); minprec=min(p['precision'] or 0 for p in per)
-        f1=sum(p['f1'] for p in per)/len(per); errors=sum(p['errors'] for p in per)
-        candidates.append({'ridge_threshold':float(st),'margin_threshold':float(mg),'clip_similarity_threshold':float(ss),'confusion':cm.tolist(),'classes':{label:per[i] for i,label in enumerate(labels)},'unknown_false_accepts':fa,'known_coverage':coverage,'answered_precision':precision,'min_class_coverage':mincov,'min_class_precision':minprec,'macro_f1':f1,'wrong_known_answers':errors,'answered':int(np.sum(accepted)),'goal_pass':mincov>=.70 and minprec>=.95 and fa<=0})
-    viable=[c for c in candidates if c['goal_pass']]
-    pool=viable or candidates
-    selected=max(pool,key=lambda c:(-c['unknown_false_accepts'],-c['wrong_known_answers'],c['min_class_coverage'],c['macro_f1'],c['known_coverage'],-c['ridge_threshold'],-c['margin_threshold'],-c['clip_similarity_threshold']))
-    # Non-dominated precision/coverage/FAR frontier (the grid itself is retained in JSON).
-    # Deduplicate configurations with identical objective values, then sweep
-    # coverage levels. Keep a single best-macro-F1 representative per point.
-    points={}
-    for c in candidates:
-        key=(c['known_coverage'],c['answered_precision'],c['unknown_false_accepts'])
-        if key not in points or c['macro_f1']>points[key]['macro_f1']: points[key]=c
-    frontier=[]; best_by_fp={}
-    coverages=sorted({k[0] for k in points},reverse=True)
-    for coverage in coverages:
-        band=sorted(((k,c) for k,c in points.items() if k[0]==coverage),key=lambda item:(item[0][2],-item[0][1]))
-        local={}
-        for key,c in band:
-            fp=c['unknown_false_accepts']; prec=c['answered_precision']
-            higher=max((v for f,v in best_by_fp.items() if f<=fp),default=-1)
-            same=max((v for f,v in local.items() if f<=fp),default=-1)
-            if higher<prec and same<prec: frontier.append(c)
-            local[fp]=max(local.get(fp,-1),prec)
-        for fp,prec in local.items(): best_by_fp[fp]=max(best_by_fp.get(fp,-1),prec)
-    return selected,frontier,len(candidates),order,top,second,margin,top_sim
+def calibration(scores, sim, y, groups, labels):
+    return bounded_calibration(scores, sim, y, labels)
 
 
 def main():
