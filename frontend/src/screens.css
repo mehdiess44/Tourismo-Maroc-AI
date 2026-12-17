@@ -1,0 +1,358 @@
+/* Catalogue et fiches */
+.catalog .sheet {
+  max-width: none;
+}
+.banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: var(--radius);
+  padding: clamp(32px, 6vw, 92px) 5%;
+  margin-bottom: 34px;
+}
+.banner img,
+.banner:after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.banner:after {
+  background: linear-gradient(90deg, #0c211bd9, #1a27204a);
+}
+.banner,
+.banner em,
+.banner .eyebrow {
+  color: var(--cream);
+}
+.banner h1 {
+  margin-bottom: 0;
+}
+.catalog .filters {
+  margin: 14px 0 26px;
+}
+.catalog input[type='search'] {
+  background: var(--cream);
+  border-radius: 36px;
+  padding: 14px 24px;
+}
+.detail .copy h2 {
+  font: 800 1.4rem/1.22 Manrope;
+  letter-spacing: -0.045em;
+}
+.detail .copy > p {
+  line-height: 1.75;
+}
+.detail .facts {
+  background: var(--sage);
+  padding: 22px 24px 14px 50px;
+  border-radius: 16px;
+}
+button.related {
+  width: 100%;
+  justify-content: start;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.related img {
+  height: 54px;
+  width: 70px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.related svg {
+  margin-left: auto;
+}
+.detail .actions {
+  padding: 12px 0;
+}
+.entry {
+  margin: 0;
+  background: var(--sage);
+  gap: 0;
+  border-radius: var(--radius);
+}
+.entry .copy {
+  margin: 0 auto;
+  background: transparent;
+  box-shadow: none;
+  max-width: 34rem;
+  width: 100%;
+}
+.entry h1 {
+  font-size: clamp(2.2rem, 3.7vw, 3.8rem);
+}
+.entry .frame {
+  display: block;
+  inset: 8% 18% 14%;
+  border: 2px solid #fff9;
+  border-radius: 50% 50% 8px 8px/37% 37% 8px 8px;
+}
+
+.busy:before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: rotate 0.7s linear infinite;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.trip .planner {
+  border-radius: var(--radius);
+  padding: clamp(16px, 3vw, 46px);
+  background: var(--sage);
+  gap: 3vw;
+}
+.planner > div:last-child,
+.columns > div:last-child {
+  padding: clamp(1rem, 2.25vw, 2.5rem);
+}
+.origin h1 {
+  font-size: clamp(2.25rem, 3.65vw, 3.65rem);
+  margin-bottom: 28px;
+}
+.origin h1 em {
+  display: block;
+}
+.originPhoto img {
+  object-position: 50% 48%;
+}
+.controls > fieldset + fieldset {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.controls legend {
+  font: 800 1.1rem/1.35 Manrope;
+  letter-spacing: -0.03em;
+  margin-bottom: 10px;
+}
+.choices label {
+  border-radius: 20px;
+  background: var(--paper);
+  min-height: 50px;
+}
+.choices label:has(:checked) {
+  background: var(--sage);
+}
+.metrics {
+  background: var(--sage);
+  border-radius: 18px;
+  padding: 20px;
+  border: none;
+}
+.map.leaflet-container {
+  background: #e7edda;
+  border: 1px solid var(--line);
+}
+.map .leaflet-bar {
+  overflow: hidden;
+  border-radius: 18px;
+}
+.columns .stops li.selected {
+  background: var(--sage);
+}
+.toggleSteps {
+  display: none;
+}
+@media (min-width: 64rem) {
+  .columns {
+    grid-template-columns: 60fr 40fr;
+  }
+  .columns .map {
+    height: 74svh;
+  }
+}
+@media (max-width: 65rem) {
+  .floating a {
+    padding: 0 10px;
+  }
+  .brand {
+    font-size: 1.05rem;
+  }
+  .hero {
+    min-height: clamp(630px, 78svh, 860px);
+  }
+  .choices.interests {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 58rem) {
+  .menu {
+    display: flex;
+    margin-left: auto;
+    padding: 10px 14px;
+  }
+  .floating nav {
+    display: none;
+  }
+  .floating nav.expanded {
+    display: grid;
+    top: 100%;
+    width: calc(100% - var(--pad) * 2);
+    padding: 12px;
+    border-radius: 20px;
+    background: var(--ink);
+  }
+  .floating nav a {
+    justify-content: start;
+    padding-inline: 20px;
+  }
+  .catalog .collection {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 46rem) {
+  .topbar {
+    gap: 6px;
+  }
+  .brand svg {
+    width: 32px;
+  }
+  .scan {
+    padding: 10px 14px;
+    gap: 6px;
+    min-height: 44px;
+  }
+  .hero {
+    min-height: clamp(580px, 80svh, 760px);
+    padding-top: 9rem;
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 11.35vw, 5.1rem);
+    letter-spacing: -0.068em;
+  }
+  .hero p {
+    max-width: 22rem;
+  }
+  .hero .cta {
+    gap: 10px;
+  }
+  .landscape .panorama {
+    height: clamp(720px, 108svh, 960px);
+  }
+  .panorama img {
+    object-position: 58% center;
+  }
+  .photoNote {
+    bottom: 12px;
+  }
+  .discover {
+    padding-top: 22px;
+  }
+  .discover .row {
+    gap: 12px;
+  }
+  .filters button {
+    padding: 10px 14px;
+  }
+  .split,
+  .collection {
+    grid-template-columns: 1fr;
+  }
+  .steps {
+    display: grid;
+    justify-content: center;
+  }
+  .editorialPhoto {
+    min-height: 280px;
+  }
+  .story,
+  .craft .story,
+  .sage .story {
+    padding: 22px;
+  }
+  .craft .story,
+  .sage .story {
+    padding: 0;
+  }
+  .polaroid {
+    margin-top: 12px;
+  }
+  .faq {
+    gap: 8px;
+  }
+  .faq summary {
+    padding: 14px 0;
+  }
+  .entry figure,
+  .entry video,
+  .detail figure {
+    height: clamp(230px, 39svh, 390px);
+  }
+  .trip .planner {
+    background: transparent;
+    padding: 0;
+    gap: 22px;
+  }
+  .planner .origin {
+    padding: 20px;
+    background: var(--sage);
+    border-radius: 18px;
+  }
+  .origin .originPhoto {
+    display: none;
+  }
+  .toggleSteps {
+    display: flex;
+    margin-top: 14px;
+    width: 100%;
+  }
+  .stops[data-folded='true'] {
+    display: none;
+  }
+}
+@media (max-width: 34rem) {
+  .catalog .collection {
+    grid-template-columns: 1fr;
+  }
+  .floating .scan {
+    display: none;
+  }
+  .brand {
+    font-size: 1rem;
+  }
+  .cta {
+    flex-direction: column;
+  }
+  .hero .cta button {
+    width: 100%;
+  }
+  .choices.interests {
+    grid-template-columns: 1fr 1fr;
+  }
+  .step b {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 24rem) {
+  .choices.interests,
+  .choices.hours {
+    grid-template-columns: 1fr;
+  }
+  button,
+  button.primary {
+    padding: 12px;
+  }
+  .choices label {
+    justify-content: start;
+    padding-left: 10px;
+  }
+}
+@media (prefers-contrast: more) {
+  .panorama:after {
+    background: #102319b8;
+  }
+  .glass,
+  .floating nav {
+    background: var(--ink);
+  }
+}
