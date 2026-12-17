@@ -1,85 +1,74 @@
-# Tourismo AI · Pilote de Meknès
+# Tourismo-Maroc AI · Meknès
 
-La [recette locale Docker et PostGIS](docs/recette-locale.md) explique comment construire l’image, vérifier les artefacts, importer le catalogue et tester la restauration. Le guide ci-dessous décrit aussi le lancement natif de React et Streamlit sous Windows.
+Identifiez un monument de Meknès à partir d’une photo. La démo CPU V3 couvre huit monuments et propose une seule fiche si la reconnaissance est suffisamment certaine. En cas de doute, elle s’abstient. Le catalogue permet de consulter les huit monuments et quatre familles artisanales, puis de composer une promenade à pied selon la durée, les intérêts et les lieux choisis.
 
-Explorez 8 monuments et 4 familles artisanales, ouvrez les sources des fiches et calculez une promenade à pied. La reconnaissance photo sur CPU propose des candidats pour Bab Mansour et Héri es-Souani. Le catalogue manuel donne accès aux 12 fiches.
+## Démarrer la démo avec Docker et PostGIS
 
-Ce guide décrit l’installation locale sous Windows avec PowerShell. La remise rassemble les versions testées, les preuves et l’état des deux clients. [Rapport de remise](docs/lot-8-remise.md) · [Contrat de l’API](docs/lot-8-api.md) · [Restauration PostGIS](docs/lot-8-restauration.md)
+Prévoir Git avec Git LFS, Docker avec Compose en mode Linux, PowerShell 7 et Python 3.13 pour vérifier et extraire les photos. Le premier lancement nécessite Internet pour les objets Git LFS, les images de base et les dépendances du build. La [release de soutenance](https://github.com/mehdiess44/Tourismo-Maroc-AI/tree/release/meknes-final) reste disponible pour reproduire la remise initiale.
 
-## 1. Prérequis et récupération
-
-Préparer Python 3.13 AMD64, Node 22 et npm, Git avec Git LFS, Docker avec Compose et un moteur Docker Linux démarré. Compter **au moins 5 Gio libres pour commencer sur un PC**. Le premier lancement récupère le dépôt Git, le modèle ONNX de 89 Mo, les dépendances Python et npm, ainsi que l’image PostGIS. Les tests de recherche ajoutent notamment PyTorch et torchvision CPU. Docker et les caches de paquets utilisent leur propre espace disque.
-
-Cloner une copie neuve. Pour une recette à deux, remplacer la révision de la branche par le SHA complet annoncé dans la remise avec git switch --detach suivi de ce SHA. Relever ensuite la sortie de git rev-parse HEAD.
+Pour installer depuis `main`, exécuter les commandes suivantes. Pour une revue de la branche de préparation, ouvrir le clone de cette branche et commencer à la ligne `git lfs install`.
 
 ```powershell
 $env:GIT_LFS_SKIP_SMUDGE = '1'
-git clone https://github.com/mehdiess44/Tourismo-Maroc-AI.git Tourismo-Maroc-AI
-Set-Location Tourismo-Maroc-AI
-git rev-parse HEAD
+git clone --branch main https://github.com/mehdiess44/Tourismo-Maroc-AI.git Tourismo-Meknes
 Remove-Item Env:GIT_LFS_SKIP_SMUDGE
+Set-Location Tourismo-Meknes
 git lfs install --local
-git lfs pull --include=artifacts/vision.onnx --exclude=
-Get-FileHash artifacts/vision.onnx,artifacts/vision.json -Algorithm SHA256
+git lfs pull --include='artifacts/vision.onnx,delivery/vision8/*.zip' --exclude=''
+python delivery/vision8/restore.py
+python -m scripts.verify_delivery
 ```
 
-| Fichier | SHA-256 de la configuration testée |
-| --- | --- |
-| artifacts/vision.onnx | 583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299 |
-| artifacts/vision.json | d7fa92bb991efed4f3f22325de02eabb7a49f65eb41531a2bf4438c6dacd1434 |
-
-Si un fichier ONNX pèse quelques centaines d’octets, Git LFS doit encore récupérer le binaire. Le téléchargement ciblé évite de récupérer les modèles expérimentaux du lot 4. Vérifier les empreintes avant de poursuivre. Les fichiers LFS de recherche sont nécessaires uniquement pour les essais qui les utilisent explicitement.
-
-## 2. Installer et compiler
+La restauration vérifie et extrait 349 JPEG dans `workspace-data/vision-final/images/`. Le Dockerfile vérifie l’encodeur lors de la construction. Utiliser un nom de projet et des ports libres. Garder les fichiers de secrets et le volume ensemble pour les prochains démarrages de ce projet.
 
 ```powershell
-py -3.13 -m venv .venv
-$python = '.\.venv\Scripts\python.exe'
-& $python -m pip install -r requirements-dev.txt -r requirements-streamlit.txt
-& $python -m pip check
-npm --prefix frontend ci
-npm --prefix frontend test
-npm --prefix frontend run build
+$project = 'tourismo-meknes-demo'
+$secretDir = Join-Path ([IO.Path]::GetTempPath()) "$project-secrets"
+New-Item -ItemType Directory -Force $secretDir | Out-Null
+$env:TOURISMO_DB_PASSWORD_FILE = Join-Path $secretDir 'db-password'
+$env:TOURISMO_API_DATABASE_URL_FILE = Join-Path $secretDir 'api-url'
+if (!(Test-Path -LiteralPath $env:TOURISMO_DB_PASSWORD_FILE)) {
+    [guid]::NewGuid().ToString('N') | Set-Content -LiteralPath $env:TOURISMO_DB_PASSWORD_FILE -Encoding ascii -NoNewline
+}
+$password = Get-Content -LiteralPath $env:TOURISMO_DB_PASSWORD_FILE -Raw
+$dsn = "postgresql://tourismo:${password}@db:5432/tourismo"
+Set-Content -LiteralPath $env:TOURISMO_API_DATABASE_URL_FILE -Value $dsn -Encoding ascii -NoNewline
+$env:TOURISMO_IMAGE = 'tourismo-meknes:local'
+$env:TOURISMO_APP_PORT = '18960'
+$env:TOURISMO_DB_PORT = '15496'
+$env:TOURISMO_VISION_CANDIDATE = '/app/configs/vision-meknes-final.json'
+$compose = @('-f', 'compose.delivery.yaml', '-p', $project)
+
+docker build -t $env:TOURISMO_IMAGE .
+docker compose @compose config --quiet
+docker compose @compose up -d --wait db
+$env:TOURISMO_DATABASE_URL = $dsn
+try {
+    docker compose @compose run -T --rm --no-deps -e TOURISMO_DATABASE_URL app python -m scripts.load_postgis
+} finally {
+    Remove-Item Env:TOURISMO_DATABASE_URL
+}
+docker compose @compose up -d app
 ```
 
-Pour **la suite Python complète**, préparer aussi les dépendances de recherche. Sur le PC A, l’environnement de test neuf a installé la paire CPU avant les autres fichiers de dépendances.
+Ouvrir [l’application](http://127.0.0.1:18960/) et [la route de santé](http://127.0.0.1:18960/health). Attendre quelques secondes si le service charge encore. Le classificateur doit être `ridge_clip_fusion` et l’empreinte candidate doit commencer par `sha256:e089d4ab`. Suivre les [exemples de démonstration crédités](docs/demo-photos.md).
+
+Pour revenir en V2, utiliser la même console et le même projet. L’empreinte attendue commence par `sha256:b2b69018`. Pour réactiver V3, reprendre son chemin ci-dessus et relancer la même commande Compose.
 
 ```powershell
-& $python -m pip install 'torch==2.9.1+cpu' 'torchvision==0.24.1+cpu' --index-url https://download.pytorch.org/whl/cpu
-& $python -m pip install -r requirements-dev.txt -r requirements-streamlit.txt -r requirements-research.txt
-& $python -m pip check
-Remove-Item Env:TOURISMO_DATABASE_URL -ErrorAction SilentlyContinue
-& $python -m pytest -q
+$env:TOURISMO_VISION_CANDIDATE = '/app/configs/vision-meknes-ridge-v2.json'
+docker compose @compose up -d app
 ```
 
-## 3. Créer la base locale et démarrer FastAPI
+Pour arrêter la démo en conservant la base, exécuter `docker compose @compose stop`.
 
-Dans la console PowerShell où l’API tournera, préparer un mot de passe propre à ce projet. Le modèle de configuration indique les mêmes variables. Garder les valeurs réelles dans la session ou un fichier local ignoré par Git. Conserver le même mot de passe tant que le volume Docker de ce projet est utilisé. L’image PostGIS applique ce mot de passe lors de la création initiale du volume.
+## Résultats et limites
 
-```powershell
-$env:TOURISMO_DB_PASSWORD = [guid]::NewGuid().ToString('N')
-$env:TOURISMO_DB_PORT = '15482'
-$env:TOURISMO_DATABASE_URL = "postgresql://tourismo:$($env:TOURISMO_DB_PASSWORD)@127.0.0.1:$($env:TOURISMO_DB_PORT)/tourismo"
-docker compose -p tourismo-lot8-a up -d db
-docker compose -p tourismo-lot8-a exec -T db pg_isready -U tourismo -d tourismo
-& $python -m scripts.load_postgis
-& $python -m uvicorn tourismo.api:app --host 127.0.0.1 --port 18880 --workers 1
-```
+Sur le jeu de **validation** qui a servi au choix du candidat, V3 identifie correctement **35 des 50 photos connues** et rejette **20 des 20 photos hors catalogue**. La part de photos connues donnant une identification correcte atteint au minimum **50 % par monument**. Le test indépendant, la caméra sur smartphone via HTTPS et le contrôle avec un lecteur d’écran vocal restent ouverts. Les durées sont des estimations et certains horaires et accès restent à confirmer. [Rapport de validation](docs/phase2c.md) · [Réseau et limites](docs/lot-6-promenades.md)
 
-Attendre que pg_isready annonce que les connexions sont acceptées avant l’import. L’import synchronise le catalogue et retire de la table les fiches absentes du fichier. Vérifier que l’URL cible bien la base dédiée. Si le port 15482 est occupé, choisir un port libre et reconstruire l’URL avant de démarrer Compose. Si le mot de passe est refusé avec un volume existant, utiliser les paramètres initiaux de ce volume ou créer un projet Docker de recette avec un nouveau nom.
+## Développer et retrouver les données
 
-## 4. Ouvrir les deux clients et vérifier le pilote
-
-Depuis une seconde console ouverte à la racine du dépôt, lancer Streamlit. Une compilation React réussie permet à FastAPI de servir le client sur le port 18880.
-
-```powershell
-$python = '.\.venv\Scripts\python.exe'
-$env:TOURISMO_API_URL = 'http://127.0.0.1:18880'
-& $python -m streamlit run streamlit_app.py --server.address=127.0.0.1 --server.port=18581 --server.headless=true --browser.gatherUsageStats=false
-```
-
-- [API et OpenAPI](http://127.0.0.1:18880/docs) · [État de l’API](http://127.0.0.1:18880/health) · [React](http://127.0.0.1:18880/) · [Streamlit](http://127.0.0.1:18581/)
-- Vérifier que /catalog affiche **12 fiches** et que /places compte **8 lieux**. Choisir une photo autorisée de Bab Mansour. La photo commons-152724069 et sa licence sont dans le manifeste du lot 4. Vérifier la fiche confirmée et sa source, puis ouvrir une promenade depuis la fiche. [Manifeste](data/lot-4/manifest.json) · [Demande et témoins](data/lot-6/recette-http-a.json)
-- Consulter le statut actuel des contributions et les parcours de remise dans le rapport. Pour arrêter les serveurs, utiliser Ctrl+C dans leurs consoles. Arrêter ensuite la base avec docker compose -p tourismo-lot8-a stop db. Le volume conserve la base. [État de la remise](docs/lot-8-remise.md)
-
-Le réseau est un pilote et les durées sont des estimations. Une ouverture inconnue concerne les horaires. Les réserves d’accès à Agdal, Qara et Héri es-Souani concernent les entrées et passages piétons. [Rapport réseau](docs/lot-6-promenades.md) · [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+- [Contrat API v1](docs/api-v1.md) et [OpenAPI sur l’instance locale](http://127.0.0.1:18960/docs).
+- [Recette, tests et restauration](docs/recette-locale.md) · [Contribution](CONTRIBUTING.md).
+- [Sources des données](docs/dataset-sources.md) · [Crédits et licences](docs/licences.md).
+- [Expériences et preuves historiques](docs/recherche.md). Le démarrage de la démo utilise les candidats gelés.

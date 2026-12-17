@@ -123,19 +123,17 @@ def show_photo(api):
     if result:
         if result["status"] == "unavailable":
             st.warning("Le modèle visuel est indisponible. Choisissez une fiche dans le catalogue.")
-        elif result["status"] == "uncertain" or not result["candidates"]:
-            st.warning("Identification incertaine. Vérifiez les propositions ou choisissez une autre fiche.")
+        elif result["status"] != "candidate" or len(result["candidates"]) != 1:
+            st.warning("Identification incertaine. Reprenez une photo nette du monument sous un autre angle.")
         else:
             st.info("Vérifiez le sujet avant de confirmer une fiche.")
-        if result["candidates"]:
             try:
                 names = {entry["id"]: entry["name"] for entry in api.get("/catalog")}
             except ApiError as error:
                 st.warning(str(error))
                 names = {}
-            for candidate in result["candidates"]:
-                identifier = candidate["id"]
-                st.button(f"Confirmer {names.get(identifier, identifier)}",
+            identifier = result["candidates"][0]["id"]
+            st.button(f"Confirmer {names.get(identifier, identifier)}",
                           key=f"candidate_{identifier}", on_click=open_entity,
                           args=(identifier,))
     st.button("Choisir une fiche manuellement", key="manual_catalog",

@@ -16,7 +16,7 @@ Interest = Literal["architecture", "histoire", "musees", "artisanat"]
 
 class Trip(BaseModel):
     departure: str
-    arrival: str
+    arrival: str = Field(default_factory=lambda data: data["departure"])
     day: date
     start: time
     hours: int = Field(ge=1, le=6)
@@ -34,8 +34,13 @@ def travel(edge, speed):
 
 
 def opening(place, origin, duration, budget):
-    # Exact date overrides avoid assuming recurring hours for Moroccan holidays.
+    if place.get("available") is False:
+        return [], False
     intervals = place.get("hours", {}).get(origin.date().isoformat())
+    if intervals is None:
+        if origin.weekday() in place.get("closed_weekdays", []):
+            return [], False
+        intervals = place.get("published_windows")
     if intervals is None:
         return ([(0, budget - duration)] if duration <= budget else []), True
     midnight = origin.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -52,10 +57,12 @@ def restrict_starts(variable, ranges):
 
 
 def verify(trip, origin, ordered, visits, paths, places, arrival_start=None):
-    elapsed = 0
+    elapsed = meters = 0
     geometry = []
     steps = []
-    warnings = []
+    warnings = [f"Accès à confirmer pour {places[key]['name']}."
+                for key in dict.fromkeys([trip.departure, *ordered, trip.arrival])
+                if places[key].get("confirm_access")]
     previous = trip.departure
     used = set()
     for index, identifier in enumerate([*ordered, trip.arrival]):
@@ -64,9 +71,10 @@ def verify(trip, origin, ordered, visits, paths, places, arrival_start=None):
         edge = paths.get(previous, {}).get(identifier)
         if edge is None:
             raise ValueError("Chemin absent")
+        meters += edge["meters"]
         walking = travel(edge, trip.speed)
         arrived = elapsed + walking
-        visiting = not terminal or trip.arrival in trip.required
+        visiting = not terminal or (trip.arrival in trip.required and identifier not in used)
         started = (arrived if arrival_start is None else arrival_start) if terminal else visits[index]
         duration = place["minutes"] if visiting else 0
         if visiting:
@@ -79,7 +87,17 @@ def verify(trip, origin, ordered, visits, paths, places, arrival_start=None):
         if started < arrived:
             raise ValueError("Heure de visite avant arrivée")
         elapsed = started + duration
+        matches = sorted(set(trip.interests).intersection(place["interests"]))
+        if not visiting:
+            reason = "Retour au départ." if identifier == trip.departure else "Arrivée choisie."
+        elif identifier in trip.required:
+            reason = "Visite obligatoire."
+        elif matches:
+            reason = "Selon vos centres d’intérêt — " + ", ".join(matches).replace("musees", "musées") + "."
+        else:
+            reason = "Visite compatible avec le temps disponible."
         steps.append({
+            "reason": reason,
             "id": identifier, "name": place["name"], "position": place["position"],
             "walk": walking, "wait": started - arrived, "visit": duration,
             "start": (origin + timedelta(minutes=started)).isoformat(),
@@ -89,18 +107,25 @@ def verify(trip, origin, ordered, visits, paths, places, arrival_start=None):
         previous = identifier
     if set(trip.required) - used or elapsed > trip.hours * 60:
         raise ValueError("Étapes imposées ou budget violés")
-    if not used:
-        warnings.append("Le parcours proposé relie directement le départ à l’arrivée.")
-    return {"status": "ok", "steps": steps, "minutes": elapsed, "geometry": geometry,
+    if not used - {trip.departure}:
+        raise ValueError("Aucune autre visite.")
+    return {"status": "ok", "steps": steps, "minutes": elapsed, "meters": round(meters, 2), "geometry": geometry,
             "warnings": warnings, "departure_position": places[trip.departure]["position"]}
 
 
 def plan(trip, network=None, strategy="personalized"):
-    if network is None:
-        network = read_json(DATA / "network.json", {})
+    try:
+        return solve(trip, network if network is not None else read_json(DATA / "network.json", {}), strategy)
+    except (InterruptedError, TimeoutError):
+        return failure("no_solution", "Calcul interrompu.")
+    except (OSError, KeyError, TypeError, ValueError, AttributeError, OverflowError):
+        return failure("unavailable", "Réseau piéton illisible ou incomplet.")
+
+
+def solve(trip, network, strategy):
     places = network.get("places", {})
     paths = network.get("paths", {})
-    if not places:
+    if not places or not paths or not any(paths.values()):
         return failure("unavailable", "Le réseau piéton doit être préparé.")
     requested = {trip.departure, trip.arrival, *trip.required}
     if requested - places.keys() or trip.start.tzinfo or trip.start.second or trip.start.microsecond:
@@ -111,6 +136,12 @@ def plan(trip, network=None, strategy="personalized"):
     budget = trip.hours * 60
     if origin.hour * 60 + origin.minute + budget > 1440:
         return failure("invalid", "La promenade doit se terminer le jour du départ.")
+    if origin.replace(fold=1).utcoffset() != origin.utcoffset() or (
+        origin + timedelta(minutes=budget)
+    ).utcoffset() != origin.utcoffset():
+        return failure("invalid", "Choisissez une plage sans changement d’heure.")
+    if strategy == "personalized":
+        return exhaustive(trip, origin, places, paths, budget)
     direct = paths.get(trip.departure, {}).get(trip.arrival)
     if direct is None:
         return failure("infeasible", "Aucun chemin piéton ne relie le départ et l’arrivée dans le réseau.")
@@ -171,8 +202,14 @@ def plan(trip, network=None, strategy="personalized"):
         routing.AddVariableMinimizedByFinalizer(variable)
         if identifier not in trip.required:
             matches = len(set(trip.interests).intersection(places[identifier]["interests"]))
-            penalty = 8 + 80 * matches if strategy == "personalized" and trip.interests else 40
+            penalty = 8 + 80 * matches if strategy == "ortools" and trip.interests else 40
             routing.AddDisjunction([index], penalty)
+    if trip.arrival not in trip.required or trip.arrival == trip.departure:
+        active = [routing.ActiveVar(manager.NodeToIndex(i)) for i, key in enumerate(candidates, 1)
+                  if key != trip.departure]
+        if not active:
+            return failure("infeasible", "Aucune autre visite accessible.")
+        routing.solver().Add(routing.solver().Sum(active) >= 1)
     end = clock.CumulVar(routing.End(0))
     if arrival_windows is not None:
         restrict_starts(end, arrival_windows)
@@ -202,3 +239,52 @@ def plan(trip, network=None, strategy="personalized"):
         return verify(trip, origin, order, starts, paths, places, arrival_start)
     except ValueError:
         return failure("invalid_solution", "Erreur technique lors de la vérification du parcours calculé.")
+
+
+def exhaustive(trip, origin, places, paths, budget):
+    start, end = trip.departure, trip.arrival
+    required = set(trip.required)
+    interests = set(trip.interests)
+    windows = {key: sorted(opening(place, origin, place["minutes"], budget)[0])
+               for key, place in places.items()}
+    relevant = {key for key, place in places.items() if not interests or interests.intersection(place["interests"])}
+    costs = {(a, b): travel(edge, trip.speed) for a, links in paths.items() for b, edge in links.items()}
+    choices = sorted(key for key in places if key not in (start, end) and windows[key])
+    terminal_visit = end != start and end in required
+    best = None
+
+    def earliest(key, at):
+        return next((max(lo, at) for lo, hi in windows[key] if at <= hi), None)
+
+    def search(last, elapsed, walked, order, starts, count):
+        nonlocal best
+        back = costs.get((last, end))
+        if back is not None and elapsed + back <= budget and not required.difference(order, {end}):
+            finish = earliest(end, elapsed + back) if terminal_visit else elapsed + back
+            if finish is not None and (terminal_visit or any(key != start for key in order)):
+                candidate = (-count, walked + back, order, starts, finish)
+                if best is None or candidate < best:
+                    best = candidate
+        for key in choices:
+            if key in order or (last, key) not in costs:
+                continue
+            walk = costs[last, key]
+            if elapsed + walk + places[key]["minutes"] > budget:
+                continue
+            visit = earliest(key, elapsed + walk)
+            if visit is not None:
+                search(key, visit + places[key]["minutes"], walked + walk,
+                       order + (key,), starts + (visit,), count + (key in relevant))
+
+    if start in required:
+        first = earliest(start, 0)
+        if first is not None:
+            search(start, first + places[start]["minutes"], 0, (start,), (first,), 0)
+    else:
+        search(start, 0, 0, (), (), 0)
+    if best is None:
+        return failure("infeasible", "Aucune autre visite compatible avec le budget, les chemins et les horaires.")
+    try:
+        return verify(trip, origin, best[2], best[3], paths, places, best[4])
+    except ValueError:
+        return failure("invalid_solution", "Échec de vérification de la promenade.")

@@ -131,5 +131,5 @@ def test_each_catalog_entity_and_its_proof_fields(identifier, monkeypatch):
     for fact in entity["facts"]:
         assert fact["text"] and fact["passage"] and fact["url"].startswith("https://")
     if identifier == "zellige":
-        assert entity["related"] == ["dar-jamai"]
+        assert entity["related"] == ["dar-jamai", "bou-inania"]
         assert any(f["url"] == "https://fnm.ma/museums/37" for f in entity["facts"])

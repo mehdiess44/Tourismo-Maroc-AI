@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = {
     "vision.onnx": (89117001, "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"),
-    "vision.json": (390058, "d7fa92bb991efed4f3f22325de02eabb7a49f65eb41531a2bf4438c6dacd1434"),
+    "vision.json": (390091, "c8ee0a6dd01d3d7c9692b66ff6cebdc9adbbe01f279bdb4321a1654c7821e3db"),
 }
 
 

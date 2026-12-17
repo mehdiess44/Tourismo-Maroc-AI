@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430">
+<rect width="100%" height="100%" fill="white"/>
+<path d="M78.0,30 V360 M78,360.0 H690" stroke="#d7dde5" stroke-width="1"/>
+<text x="78.0" y="382" text-anchor="middle" font-size="12">0%</text>
+<text x="66" y="364.0" text-anchor="end" font-size="12">0%</text>
+<path d="M200.4,30 V360 M78,294.0 H690" stroke="#d7dde5" stroke-width="1"/>
+<text x="200.4" y="382" text-anchor="middle" font-size="12">20%</text>
+<text x="66" y="298.0" text-anchor="end" font-size="12">20%</text>
+<path d="M322.8,30 V360 M78,228.0 H690" stroke="#d7dde5" stroke-width="1"/>
+<text x="322.8" y="382" text-anchor="middle" font-size="12">40%</text>
+<text x="66" y="232.0" text-anchor="end" font-size="12">40%</text>
+<path d="M445.2,30 V360 M78,162.0 H690" stroke="#d7dde5" stroke-width="1"/>
+<text x="445.2" y="382" text-anchor="middle" font-size="12">60%</text>
+<text x="66" y="166.0" text-anchor="end" font-size="12">60%</text>
+<path d="M567.6,30 V360 M78,96.0 H690" stroke="#d7dde5" stroke-width="1"/>
+<text x="567.6" y="382" text-anchor="middle" font-size="12">80%</text>
+<text x="66" y="100.0" text-anchor="end" font-size="12">80%</text>
+<path d="M690.0,30 V360 M78,30.0 H690" stroke="#d7dde5" stroke-width="1"/>
+<text x="690.0" y="382" text-anchor="middle" font-size="12">100%</text>
+<text x="66" y="34.0" text-anchor="end" font-size="12">100%</text>
+<path d="M78,30 V360 H690" fill="none" stroke="#263445" stroke-width="2"/>
+<path d="M457.4,30.0 L481.9,40.0 L481.9,30.0 L506.4,39.4 L518.6,39.2 L518.6,48.3 L530.9,56.8 L530.9,38.9 L543.1,38.7 L543.1,64.7 L543.1,47.4 L555.4,55.4 L555.4,72.3 L555.4,46.9 L567.6,54.7 L567.6,63.0 L567.6,46.5 L579.8,54.1 L579.8,70.2 L579.8,62.2 L592.1,69.3 L592.1,61.4 L604.3,68.4 L616.6,75.0 L616.6,67.5 L628.8,81.3 L628.8,66.7 L641.0,87.4 L641.0,73.0 L641.0,65.9 L641.0,80.2 L653.3,93.2 L653.3,79.1 L653.3,72.1 L665.5,85.0 L665.5,78.1 L677.8,90.6 L677.8,83.9 L690.0,89.4" fill="none" stroke="#1876d2" stroke-width="2"/>
+<circle cx="457.4" cy="30.0" r="4" fill="#167d5a" opacity=".8"><title>Couverture 62.0%, précision 100.0%, FA inconnues 0</title></circle>
+<circle cx="481.9" cy="40.0" r="4" fill="#167d5a" opacity=".8"><title>Couverture 66.0%, précision 97.0%, FA inconnues 0</title></circle>
+<circle cx="481.9" cy="30.0" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 66.0%, précision 100.0%, FA inconnues 1</title></circle>
+<circle cx="506.4" cy="39.4" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 70.0%, précision 97.1%, FA inconnues 1</title></circle>
+<circle cx="518.6" cy="39.2" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 72.0%, précision 97.2%, FA inconnues 3</title></circle>
+<circle cx="518.6" cy="48.3" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 72.0%, précision 94.4%, FA inconnues 2</title></circle>
+<circle cx="530.9" cy="56.8" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 74.0%, précision 91.9%, FA inconnues 2</title></circle>
+<circle cx="530.9" cy="38.9" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 74.0%, précision 97.3%, FA inconnues 4</title></circle>
+<circle cx="543.1" cy="38.7" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 76.0%, précision 97.4%, FA inconnues 6</title></circle>
+<circle cx="543.1" cy="64.7" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 76.0%, précision 89.5%, FA inconnues 2</title></circle>
+<circle cx="543.1" cy="47.4" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 76.0%, précision 94.7%, FA inconnues 3</title></circle>
+<circle cx="555.4" cy="55.4" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 78.0%, précision 92.3%, FA inconnues 3</title></circle>
+<circle cx="555.4" cy="72.3" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 78.0%, précision 87.2%, FA inconnues 2</title></circle>
+<circle cx="555.4" cy="46.9" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 78.0%, précision 94.9%, FA inconnues 5</title></circle>
+<circle cx="567.6" cy="54.7" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 80.0%, précision 92.5%, FA inconnues 5</title></circle>
+<circle cx="567.6" cy="63.0" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 80.0%, précision 90.0%, FA inconnues 3</title></circle>
+<circle cx="567.6" cy="46.5" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 80.0%, précision 95.0%, FA inconnues 6</title></circle>
+<circle cx="579.8" cy="54.1" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 82.0%, précision 92.7%, FA inconnues 6</title></circle>
+<circle cx="579.8" cy="70.2" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 82.0%, précision 87.8%, FA inconnues 3</title></circle>
+<circle cx="579.8" cy="62.2" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 82.0%, précision 90.2%, FA inconnues 5</title></circle>
+<circle cx="592.1" cy="69.3" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 84.0%, précision 88.1%, FA inconnues 5</title></circle>
+<circle cx="592.1" cy="61.4" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 84.0%, précision 90.5%, FA inconnues 6</title></circle>
+<circle cx="604.3" cy="68.4" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 86.0%, précision 88.4%, FA inconnues 6</title></circle>
+<circle cx="616.6" cy="75.0" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 88.0%, précision 86.4%, FA inconnues 7</title></circle>
+<circle cx="616.6" cy="67.5" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 88.0%, précision 88.6%, FA inconnues 9</title></circle>
+<circle cx="628.8" cy="81.3" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 90.0%, précision 84.4%, FA inconnues 7</title></circle>
+<circle cx="628.8" cy="66.7" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 90.0%, précision 88.9%, FA inconnues 11</title></circle>
+<circle cx="641.0" cy="87.4" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 92.0%, précision 82.6%, FA inconnues 8</title></circle>
+<circle cx="641.0" cy="73.0" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 92.0%, précision 87.0%, FA inconnues 12</title></circle>
+<circle cx="641.0" cy="65.9" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 92.0%, précision 89.1%, FA inconnues 14</title></circle>
+<circle cx="641.0" cy="80.2" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 92.0%, précision 84.8%, FA inconnues 11</title></circle>
+<circle cx="653.3" cy="93.2" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 94.0%, précision 80.9%, FA inconnues 9</title></circle>
+<circle cx="653.3" cy="79.1" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 94.0%, précision 85.1%, FA inconnues 12</title></circle>
+<circle cx="653.3" cy="72.1" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 94.0%, précision 87.2%, FA inconnues 14</title></circle>
+<circle cx="665.5" cy="85.0" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 96.0%, précision 83.3%, FA inconnues 12</title></circle>
+<circle cx="665.5" cy="78.1" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 96.0%, précision 85.4%, FA inconnues 14</title></circle>
+<circle cx="677.8" cy="90.6" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 98.0%, précision 81.6%, FA inconnues 13</title></circle>
+<circle cx="677.8" cy="83.9" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 98.0%, précision 83.7%, FA inconnues 14</title></circle>
+<circle cx="690.0" cy="89.4" r="4" fill="#cc7a00" opacity=".8"><title>Couverture 100.0%, précision 82.0%, FA inconnues 18</title></circle>
+<circle cx="457.4" cy="30.0" r="8" fill="#cf3131" stroke="white" stroke-width="2"><title>Candidat V2 retenu</title></circle>
+<rect x="281.1" y="25.0" width="10" height="10" fill="#5f6874"><title>V1 Top-2</title></rect>
+<text x="384.0" y="412" text-anchor="middle" font-size="14">Couverture des monuments connus</text>
+<text transform="translate(20 195.0) rotate(-90)" text-anchor="middle" font-size="14">Précision parmi les réponses</text>
+</svg>

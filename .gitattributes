@@ -11,3 +11,7 @@ data/lot-6/scenarios.json text eol=crlf
 data/lot-8/vision-b-all-models.json text eol=crlf
 workspace-data/lot-4/prepared-b-common/*.json text eol=crlf
 data/lot-8/*-worker.log -text whitespace=cr-at-eol
+
+configs/vision-meknes-*.json text eol=lf
+# V2 was sealed with CRLF; Git keeps the blob normalized to LF.
+configs/vision-meknes-ridge-v2.json text eol=crlf

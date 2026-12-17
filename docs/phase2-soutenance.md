@@ -1,0 +1,7 @@
+﻿# Soutenance — CLIP Meknès (synthèse)
+
+**Candidat CPU expérimental, non prêt à généraliser.** Huit monuments, galerie de 123 exemples d'entraînement. Comparaison de max, moyenne top2, moyenne top3 et centroïde normalisé, calibration exhaustive sur 70 validations (50 connues, 20 inconnues). Top2 reste le candidat prudent: précision des réponses 100 %, aucune fausse acceptation inconnue, couverture connue 34 % et minimale par classe 16,7 %. L’objectif de 70 % pour chaque monument échoue.
+
+Une passe test de 63 images a malheureusement été lancée avant le gel complet. Conservée comme exploration, elle donne 12 réponses sur 43 connues, 1 fausse acceptation sur 20 inconnues et au moins une identification correcte pour 3 des 8 sites. Cette mesure n'est pas indépendante; elle ne démontre pas la généralisation. Une future évaluation exige un nouveau test par groupes/auteurs inédits, après gel préalable du code et de la configuration.
+
+Latence validation CPU mesurée: prétraitement et appel ONNX, médiane 92 ms, p95 107 ms après vérification et décodage local, hors upload; CPUExecutionProvider, 2 threads intra-op et 1 inter-op. La parité réelle FastAPI/rapport est vérifiée sur les 70 validations (0 divergence), avec une tolérance `1e-7` sur les seuils float32. Test exploratoire historique: latence médiane 102 ms, p95 125 ms selon son autre chronométrage. Runtime candidat activé seulement par `TOURISMO_VISION_CANDIDATE`; supprimer cette variable et redémarrer FastAPI pour revenir au comportement historique. Aucun poids de production remplacé.
